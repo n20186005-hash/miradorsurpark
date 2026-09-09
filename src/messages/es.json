@@ -1,31 +1,35 @@
 {
   "meta": {
-    "title": "Mirador Del Sur Joaquín Balaguer Park | Mirador Sur",
-    "description": "Explora el Mirador Del Sur Joaquín Balaguer Park en Santo Domingo, República Dominicana. Un hermoso parque urbano con paisajes espectaculares y ricas instalaciones recreativas."
+    "title": "Parque Mirador Sur Santo Domingo: Horarios, Ruta 6km y Actividades",
+    "description": "Descubre el Parque Mirador Sur en Santo Domingo. Consulta horarios actualizados, ruta de 6 km para ciclismo, zona de picnic, áreas para perros y qué hacer hoy."
   },
   "header": {
     "home": "Inicio",
     "gallery": "Galería",
     "reviews": "Reseñas",
     "map": "Mapa",
-    "backToHome": "Volver al Inicio"
+    "faq": "Preguntas Frecuentes",
+    "sources": "Fuentes",
+    "backToHome": "Volver al Inicio",
+    "activities": "Actividades"
   },
   "hero": {
-    "title": "Mirador Del Sur Joaquín Balaguer Park",
-    "subtitle": "Mirador Sur · República Dominicana",
+    "title": "Mirador Del Sur Joaquín Balaguer Park (Santo Domingo)",
+    "subtitle": "Mirador Sur · Santo Domingo, República Dominicana",
     "rating": "4.7",
-    "reviewCount": "19,271",
+    "reviewCount": "19,352",
     "hours": "Parque Urbano",
-    "openMaps": "Ver Ubicación"
+    "openMaps": "Ver Ubicación",
+    "imgAlt": "Mirador Del Sur Joaquín Balaguer Park (Mirador Sur): vista principal en Santo Domingo, República Dominicana"
   },
   "intro": {
-    "title": "Explora el Mirador Del Sur Joaquín Balaguer Park",
-    "description": "El Mirador Del Sur Joaquín Balaguer Park (también conocido como Mirador Sur) se encuentra en la Av. Anacaona en Santo Domingo, República Dominicana. Es un hermoso parque urbano con amplias áreas verdes, senderos para caminar e instalaciones recreativas, lo que lo convierte en un lugar favorito de esparcimiento para locales y turistas. Con su hermoso ambiente y conveniente ubicación, el parque se ha convertido en un importante espacio público en Santo Domingo.",
+    "title": "Sobre el Mirador Del Sur Joaquín Balaguer Park (Mirador Sur)",
+    "description": "Bienvenido al Mirador Del Sur Joaquín Balaguer Park, conocido por los capitalinos simplemente como Mirador Sur (Parque Mirador Sur). Se encuentra al sur de Santo Domingo (Distrito Nacional), República Dominicana, sobre los acantilados de piedra caliza que se asoman al mar Caribe. Inaugurado en 1970 como el primer gran parque ecológico de la capital, combina amplias áreas verdes, senderos y una extensa zona costera elevada con vistas abiertas al Caribe.\n\nAdemás de ser un espacio público esencial de la capital, el parque esconde bajo sus colinas una red de cuevas naturales de piedra caliza, algunas de las cuales albergan restaurantes singulares; su famosa Avenida de la Salud es el punto de encuentro de corredores, ciclistas y patinadores locales.\n\nAl visitar el Mirador Sur, puede combinar fácilmente el paseo con otros hitos de la misma franja costera del Distrito Nacional, como el Acuario Nacional y el Faro a Colón, y completar así un recorrido por la costa sur de Santo Domingo.",
     "visitGuide": {
       "title": "Consejos de Visita",
       "items": [
-        "El parque está abierto de martes a viernes y lunes de 08:00 a 17:00",
-        "El parque está cerrado los sábados y domingos, por favor planifique su visita en consecuencia",
+        "El acceso es libre: Mirador Sur es un gran parque urbano abierto; la oficina de administración (Gobernación) atiende de lunes a viernes de 08:00 a 17:00",
+        "Los fines de semana la oficina y algunos servicios oficiales descansan, pero las áreas verdes del parque siguen siendo accesibles",
         "Se recomienda usar calzado cómodo para caminar",
         "Lleva una cámara para capturar la belleza del parque y las vistas de la ciudad",
         "Lleva suficiente agua y protector solar"
@@ -53,7 +57,7 @@
     "supplementsTitle": "Consejos Adicionales de Visita",
     "supplements": [
       "Se recomienda visitar durante el día cuando la luz es mejor para la fotografía.",
-      "Preste atención a los horarios de apertura del parque y evite visitar los sábados y domingos.",
+      "Si visita en fin de semana, tenga en cuenta que algunos servicios oficiales del parque pueden no estar disponibles; lleve su propia agua.",
       "Por favor, proteja el ambiente del parque y llévese su basura."
     ]
   },
@@ -97,20 +101,22 @@
     "petFriendly": "Mascotas permitidas",
     "petFriendlyValue": "Se admiten perros (Parque que admite mascotas)",
     "tickets": "Entradas",
-    "ticketsValue": "Entrada gratuita"
+    "ticketsValue": "Entrada gratuita",
+    "trailLength": "Longitud del parque",
+    "trailLengthValue": "≈ 6 km (recorrido de ida y vuelta ~12 km)"
   },
   "hours": {
     "title": "Horarios de Apertura",
-    "outdoor": "Horario del Parque",
-    "outdoorTime": "Martes a viernes y lunes 08:00–17:00",
-    "lighthouse": "Días Cerrado",
+    "outdoor": "Oficina de Administración (Gobernación)",
+    "outdoorTime": "Lunes a viernes 08:00–17:00",
+    "lighthouse": "Fines de semana",
     "summer": "Sábados y domingos",
-    "summerTime": "El parque está cerrado, no abierto al público",
-    "winter": "Hora Recomendada de Visita",
-    "winterTime": "Mañana o temprano por la tarde de martes a viernes y lunes",
+    "summerTime": "La oficina y parte de los servicios oficiales descansan; las áreas verdes del parque permanecen abiertas como espacio urbano público",
+    "winter": "Horario Recomendado de Visita",
+    "winterTime": "Primera hora de la mañana o últimas horas de la tarde, cuando la Avenida de la Salud está más animada y la luz es mejor",
     "warning": "Notas Importantes",
-    "warningTime": "Se recomienda verificar la información más reciente antes de visitar",
-    "tip": "Las visitas diurnas ofrecen la mejor experiencia"
+    "warningTime": "Mirador Sur es un gran parque urbano abierto y gratuito. Verifique siempre las condiciones actuales antes de su visita",
+    "tip": "Las visitas diurnas ofrecen la mejor experiencia, especialmente al amanecer y al atardecer sobre el Caribe"
   },
   "tickets": {
     "title": "Información Importante",
@@ -231,7 +237,187 @@
   "mapSection": {
     "title": "Ubicación y Mapa",
     "subtitle": "Av. Anacaona &, Santo Domingo, República Dominicana",
-    "openMaps": "Ver en Google Maps"
+    "openMaps": "Ver en Google Maps",
+    "authorityText": "Para información oficial y actualizada sobre el parque, consulte el sitio web del Ayuntamiento del Distrito Nacional:",
+    "authorityLinkLabel": "Página oficial: Gobernación Parque Mirador Sur",
+    "authorityUrl": "https://adn.gob.do/3442-2/"
+  },
+  "breadcrumb": {
+    "ariaLabel": "Ubicación del Mirador Del Sur Joaquín Balaguer Park (Santo Domingo · República Dominicana)",
+    "items": [
+      {
+        "label": "Mirador Del Sur Joaquín Balaguer Park"
+      },
+      {
+        "label": "Santo Domingo"
+      },
+      {
+        "label": "Distrito Nacional"
+      },
+      {
+        "label": "República Dominicana"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes (FAQ)",
+    "subtitle": "Respuestas útiles para planificar su visita al Mirador Del Sur Joaquín Balaguer Park (Mirador Sur)",
+    "items": [
+      {
+        "q": "¿Dónde se encuentra el Mirador Del Sur Joaquín Balaguer Park?",
+        "a": "El Mirador Del Sur Joaquín Balaguer Park (Mirador Sur) se ubica junto a la Av. Anacaona, al sur de Santo Domingo (Distrito Nacional), República Dominicana, sobre los acantilados de piedra caliza que miran al mar Caribe."
+      },
+      {
+        "q": "¿La entrada al Mirador Sur es gratuita?",
+        "a": "Sí. Mirador Sur es un parque urbano público de acceso gratuito; las oficinas de administración del parque (Gobernación) atienden de lunes a viernes de 08:00 a 17:00. Consulte siempre la información vigente en el lugar."
+      },
+      {
+        "q": "¿Se permiten mascotas en el parque?",
+        "a": "Sí. Mirador Sur admite mascotas: puede pasear a su perro siempre que lo lleve con correa y recoja sus desechos."
+      },
+      {
+        "q": "¿Qué actividades se pueden hacer en Mirador Sur?",
+        "a": "Los visitantes corren, montan bicicleta y patinan por la famosa Avenida de la Salud, caminan por los senderos del acantilado con vistas al mar Caribe, hacen picnic en el césped y exploran las cuevas naturales de piedra caliza del parque."
+      },
+      {
+        "q": "¿Cuál es el mejor momento para visitar el parque?",
+        "a": "La primera hora de la mañana y el atardecer son los momentos preferidos: los locales corren y pedalean por la Avenida de la Salud y las vistas de la puesta de sol sobre el Caribe y Santo Domingo son espectaculares."
+      },
+      {
+        "q": "¿Cómo llegar al Mirador Del Sur Joaquín Balaguer Park?",
+        "a": "El acceso principal está en la Av. Anacaona, al sur de Santo Domingo. Se puede llegar en taxi o transporte por aplicación, en coche particular (hay zonas de aparcamiento cercanas) o en transporte público local."
+      },
+      {
+        "q": "¿Qué otros lugares se pueden visitar cerca de Mirador Sur?",
+        "a": "En la misma zona costera del Distrito Nacional se pueden visitar el Acuario Nacional y el Faro a Colón, o continuar por el Malecón, el bulevar costero de Santo Domingo."
+      },
+      {
+        "q": "¿Cuál es el horario del Mirador Sur?",
+        "a": "Mirador Sur es un parque urbano de acceso público: sus áreas verdes y senderos permanecen abiertos como espacio urbano, mientras que la oficina de administración (Gobernación) atiende de lunes a viernes de 08:00 a 17:00. Verifique siempre las condiciones del día en el lugar."
+      },
+      {
+        "q": "¿Cuántos kilómetros tiene el recorrido del Mirador Sur?",
+        "a": "El parque se extiende a lo largo de aproximadamente 6 km. Quienes corren o montan bicicleta suelen completar el recorrido de ida y vuelta por la Avenida de la Salud, alrededor de 12 km en total."
+      },
+      {
+        "q": "¿Se puede hacer picnic o ir con niños al parque?",
+        "a": "Sí. Hay amplias zonas de césped donde las familias hacen picnic y espacios tranquilos para pasear con niños. Cerca de las entradas se encuentran puestos de comida; recuerde llevarse su basura."
+      }
+    ]
+  },
+  "sources": {
+    "title": "Fuentes y Referencias",
+    "intro": "Esta guía es un proyecto informativo turístico independiente de terceros. El contenido se elaboró y contrastó a partir de las siguientes fuentes oficiales y públicas.",
+    "lastUpdatedLabel": "Última actualización",
+    "lastUpdated": "9 de septiembre de 2026",
+    "photoCreditTitle": "Créditos de las imágenes",
+    "photoCredit": "Todas las imágenes que se muestran en este sitio web son propiedad y están protegidas por los derechos de autor de sus fotógrafos originales."
+  },
+  "facilities": {
+    "title": "Servicios y Comodidades",
+    "subtitle": "Qué encontrar en el parque y en sus alrededores",
+    "intro": "El parque se ubica en una zona urbana consolidada al sur de Santo Domingo. Enumeramos únicamente los tipos de servicios disponibles en el parque y su entorno, sin recomendar marcas ni negocios concretos.",
+    "neutralNote": "Lista neutra e informativa: solo se mencionan tipos de servicio, nunca establecimientos ni marcas específicas.",
+    "items": [
+      {
+        "name": "Baños públicos (WC)",
+        "desc": "Hay módulos de aseo en distintos puntos del parque, sobre todo cerca de las entradas principales. Conviene llevar papel higiénico y gel desinfectante."
+      },
+      {
+        "name": "Estacionamiento",
+        "desc": "No hay grandes aparcamientos dentro del parque; suele estacionarse en las calles cercanas a las entradas, respetando siempre la señalización y las zonas habilitadas."
+      },
+      {
+        "name": "Restaurantes y puestos de comida",
+        "desc": "En el parque y sus alrededores se encuentran restaurantes, puestos y cafeterías. Varios locales se ubican dentro de las cuevas naturales de piedra caliza, un rasgo muy característico."
+      },
+      {
+        "name": "Alojamiento",
+        "desc": "Hoteles, hostales y apartamentos turísticos de diversas categorías se localizan en el parque y en el resto del Distrito Nacional."
+      },
+      {
+        "name": "Supermercados y tiendas",
+        "desc": "En los alrededores hay supermercados, colmados y comercios donde comprar agua, bebidas, snacks y artículos de primera necesidad."
+      },
+      {
+        "name": "Gasolineras y carga eléctrica",
+        "desc": "Estaciones de servicio en las vías principales cercanas ofrecen combustible y, en varios casos, puntos de carga para vehículos eléctricos."
+      },
+      {
+        "name": "Cajeros automáticos (ATM)",
+        "desc": "Se recomienda llevar algo de efectivo; hay cajeros automáticos en los bancos y centros comerciales de la zona."
+      },
+      {
+        "name": "Farmacias y asistencia médica",
+        "desc": "Farmacias y centros de salud básicos se encuentran en el entorno urbano del parque. Ante una emergencia, llame al 911."
+      }
+    ]
+  },
+  "weather": {
+    "title": "El Tiempo en Mirador Sur",
+    "subtitle": "Previsión de hoy y consejos útiles para el paseo",
+    "note": "Datos meteorológicos orientativos para la zona del parque. Las condiciones del Caribe pueden cambiar con rapidez; consulte también su fuente meteorológica habitual.",
+    "error": "En este momento no se puede mostrar la previsión del tiempo. Por favor, inténtelo de nuevo más tarde.",
+    "currentLabel": "Ahora",
+    "feels": "Sensación",
+    "humidity": "Humedad",
+    "wind": "Viento",
+    "precipChance": "Prob. de lluvia",
+    "precipNow": "Lluvia ahora",
+    "uv": "UV hoy",
+    "kmh": "km/h",
+    "today": "Hoy",
+    "weekTitle": "Previsión para los próximos días",
+    "codes": {
+      "clear": "Despejado",
+      "partly": "Parcialmente nublado",
+      "overcast": "Nublado",
+      "fog": "Niebla",
+      "drizzle": "Llovizna",
+      "rain": "Lluvia",
+      "heavy": "Lluvia intensa",
+      "snow": "Nieve",
+      "showers": "Chubascos",
+      "thunder": "Tormenta"
+    },
+    "advice": {
+      "labels": {
+        "risk": "Aviso de riesgo",
+        "outfit": "Qué ponerse",
+        "plan": "Cómo organizar el paseo",
+        "gear": "Llevar en la mochila"
+      },
+      "risk": {
+        "alert": "{name}: aviso meteorológico activo. Si puede, ajuste su itinerario y evite las zonas de riesgo; siga las indicaciones de las autoridades.",
+        "thunder": "Riesgo de tormenta eléctrica: evite zonas abiertas y elevadas, y no se refugie bajo los árboles hasta que pase.",
+        "heavy": "Lluvia intensa: evite las zonas bajas y los hoyos del terreno; la piedra caliza y los senderos estarán resbaladizos.",
+        "gale": "Viento fuerte: aléjese de las cornisas, de los árboles grandes y del borde del acantilado; en la parte alta del parque sopla con más fuerza.",
+        "fog": "Niebla: visibilidad reducida en los senderos; camine con precaución y, si conduce, hágalo despacio."
+      },
+      "outfit": {
+        "raincoat": "Hay lluvia o viento: mejor una chaqueta impermeable ligera que un paraguas.",
+        "hot": "Hace calor: elija ropa ligera y transpirable.",
+        "cold": "Temperaturas bajas: abríguese con chaqueta y bufanda.",
+        "layers": "Hay bastante diferencia de temperatura entre el día y la noche: lleve una chaqueta ligera para ponérsela o quitársela."
+      },
+      "plan": {
+        "thunder": "Tormenta eléctrica: posponga la salida al aire libre y espere en un lugar seguro a que pase.",
+        "heavy": "Lluvia intensa: mejor posponer el paseo al aire libre; algunas zonas del parque pueden cerrarse temporalmente.",
+        "chance": "Hay un {p}% de probabilidad de lluvia: lleve paraguas y tenga previsto un lugar cubierto.",
+        "light": "Lluvia ligera: el piso estará mojado y resbaladizo; use calzado con buen agarre.",
+        "gale": "Viento fuerte: evite los senderos elevados y las praderas abiertas; algunas actividades podrían suspenderse.",
+        "clear": "Día despejado: ideal para pasear y descansar sobre el césped; cerca del atardecer la luz es muy agradable.",
+        "overcast": "Nublado con luz suave: buen momento para caminar durante horas y hacer fotos sin sol fuerte."
+      },
+      "gear": {
+        "uv": "Protector solar, gafas de sol y gorra",
+        "water": "Agua para hidratarse",
+        "umbrella": "Paraguas plegable",
+        "raincoat": "Impermeable",
+        "cold": "Prenda de abrigo"
+      },
+      "plain": "Sin avisos especiales hoy: es un buen día para visitar el parque."
+    }
   },
   "footer": {
     "rights": "© 2026 Mirador Del Sur Joaquín Balaguer Park. Todos los derechos reservados.",
@@ -261,11 +447,12 @@
         "url": "https://www.godominicanrepublic.com/"
       }
     },
-    "disclaimer": "Este sitio web es un proyecto independiente de información turística de terceros. No tenemos afiliación con el gobierno local u otras instituciones oficiales."
+    "disclaimer": "Este sitio web es un proyecto independiente de información turística de terceros. No tenemos afiliación con el gobierno local u otras instituciones oficiales.",
+    "photoCredit": "Todas las imágenes que se muestran en este sitio web son propiedad y están protegidas por los derechos de autor de sus fotógrafos originales."
   },
   "privacy": {
     "title": "Política de Privacidad",
-    "lastUpdated": "Última actualización: junio de 2026",
+    "lastUpdated": "Última actualización: septiembre de 2026",
     "sections": [
       {
         "heading": "1. Información que Recopilamos",
@@ -277,7 +464,7 @@
       },
       {
         "heading": "3. Servicios de Terceros",
-        "content": "Nuestro sitio web puede utilizar servicios de terceros como Google Maps (para mapas integrados y datos de ubicación), Google Analytics (para análisis de tráfico) y Unsplash (para imágenes). Estos servicios tienen sus propias políticas de privacidad."
+        "content": "Nuestro sitio web puede utilizar servicios de terceros como Google Maps (para mapas integrados y datos de ubicación) y Google Analytics (para análisis de tráfico). Las imágenes mostradas en el sitio se alojan en nuestros propios servidores y su propiedad y derechos de autor pertenecen a sus fotógrafos originales. Estos servicios tienen sus propias políticas de privacidad."
       },
       {
         "heading": "4. Sus Derechos",
@@ -287,7 +474,7 @@
   },
   "terms": {
     "title": "Términos de Servicio",
-    "lastUpdated": "Última actualización: junio de 2026",
+    "lastUpdated": "Última actualización: septiembre de 2026",
     "sections": [
       {
         "heading": "1. Aceptación de los Términos",
@@ -303,7 +490,7 @@
       },
       {
         "heading": "4. Propiedad Intelectual",
-        "content": "El diseño y el contenido original de este sitio web están protegidos por derechos de autor. Las imágenes provienen de Unsplash y se utilizan bajo licencia. El uso de datos de Google Maps cumple con los términos de servicio de Google."
+        "content": "El diseño y el contenido original de este sitio web están protegidos por derechos de autor. Las imágenes mostradas son propiedad y están protegidas por los derechos de autor de sus fotógrafos originales. El uso de datos de Google Maps cumple con los términos de servicio de Google."
       },
       {
         "heading": "5. Limitación de Responsabilidad",
@@ -313,7 +500,7 @@
   },
   "cookieSettings": {
     "title": "Configuración de Cookies",
-    "description": "Última actualización: junio de 2026\n\nUtilizamos cookies para mejorar su experiencia de navegación. Puede gestionar sus preferencias a continuación.",
+    "description": "Última actualización: septiembre de 2026\n\nUtilizamos cookies para mejorar su experiencia de navegación. Puede gestionar sus preferencias a continuación.",
     "essential": {
       "title": "Cookies Esenciales",
       "description": "Estas cookies son esenciales para el funcionamiento correcto del sitio web y no se pueden deshabilitar.",
@@ -385,5 +572,27 @@
     ],
     "guideTitle": "Consejo de Guía para Visitantes",
     "guideContent": "Al visitar, puede ingresar al parque por la entrada principal en la Av. Anacaona; luego camine por el parque y disfrute del paisaje verde y el ambiente de esparcimiento; si tiene tiempo suficiente, puede descansar en las áreas recreativas y experimentar la vida urbana local. Finalmente, explore el paisaje urbano de Santo Domingo alrededor del parque y sienta el encanto de la capital dominicana."
+  },
+  "activities": {
+    "title": "Qué Hacer en Mirador Sur",
+    "subtitle": "Actividades para mascotas, deporte y picnic",
+    "intro": "Pulmón verde del sur de Santo Domingo, Mirador Sur combina rutas para el deporte, zonas para mascotas y grandes áreas de césped para el picnic, todo con vistas abiertas al mar Caribe.",
+    "items": [
+      {
+        "name": "Área para Perros (Dog-Friendly)",
+        "desc": "Mirador Sur es uno de los parques favoritos de Santo Domingo para pasear mascotas: amplias zonas verdes y senderos donde caminar con su perro. Es un parque abierto, por lo que los perros deben ir con correa.",
+        "tip": "Lleve bolsas para recoger los desechos y agua para su mascota."
+      },
+      {
+        "name": "Ciclismo, Correr y Patinar",
+        "desc": "La Avenida de la Salud, corredor central del parque de aproximadamente 6 km, es el circuito favorito de ciclistas, corredores y patinadores locales, especialmente a primera hora y al atardecer.",
+        "tip": "Si desea montar en bicicleta, conviene llevar la suya o confirmar en el lugar las opciones de alquiler cercanas."
+      },
+      {
+        "name": "Picnic y Tiempo en Familia",
+        "desc": "El parque ofrece grandes zonas de césped para hacer picnic y espacios tranquilos para pasear con niños; cerca de las entradas hay puestos de comida y cafeterías.",
+        "tip": "Traiga una manta y llévese su basura para cuidar el parque."
+      }
+    ]
   }
 }

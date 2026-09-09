@@ -71,6 +71,9 @@ export default function CookieSettingsClient() {
 
   function handleSave() {
     localStorage.setItem('cookiePrefs', JSON.stringify({ analytics, preferences, marketing }));
+    document.dispatchEvent(
+      new CustomEvent('consent-updated', { detail: { analytics, preferences, marketing } })
+    );
     setSaved(true);
     setTimeout(() => setSaved(false), 2000);
   }
@@ -80,6 +83,9 @@ export default function CookieSettingsClient() {
     setPreferences(false);
     setMarketing(false);
     localStorage.setItem('cookiePrefs', JSON.stringify({ analytics: false, preferences: false, marketing: false }));
+    document.dispatchEvent(
+      new CustomEvent('consent-updated', { detail: { analytics: false, preferences: false, marketing: false } })
+    );
     setSaved(true);
     setTimeout(() => setSaved(false), 2000);
   }

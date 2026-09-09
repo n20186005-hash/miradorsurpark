@@ -10,7 +10,8 @@ export default function Hero() {
       <div className="absolute inset-0">
         <img
           src="/gallery/mirador-del-sur-joaquin-balaguer-park (1).jpg"
-          alt="Mirador Del Sur Joaquín Balaguer Park"
+          alt={t('imgAlt')}
+          fetchPriority="high"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0" style={{ background: 'var(--hero-overlay)' }} />

@@ -1,31 +1,35 @@
 {
   "meta": {
-    "title": "Mirador Del Sur Joaquín Balaguer Park | Mirador Sur",
-    "description": "Explore Mirador Del Sur Joaquín Balaguer Park in Santo Domingo, Dominican Republic. A beautiful urban park with spectacular scenery and rich recreational facilities."
+    "title": "Mirador Sur Park Santo Domingo: Hours, Dog Area & Biking Trail",
+    "description": "Visit Mirador Sur Park in Santo Domingo. Features a 6 km outdoor trail for biking, running, dog-friendly areas, picnic spots, and kids' playgrounds."
   },
   "header": {
     "home": "Home",
     "gallery": "Gallery",
     "reviews": "Reviews",
     "map": "Map",
-    "backToHome": "Back to Home"
+    "faq": "FAQ",
+    "sources": "Sources",
+    "backToHome": "Back to Home",
+    "activities": "Activities"
   },
   "hero": {
-    "title": "Mirador Del Sur Joaquín Balaguer Park",
-    "subtitle": "Mirador Sur · Dominican Republic",
+    "title": "Mirador Del Sur Joaquín Balaguer Park (Santo Domingo)",
+    "subtitle": "Mirador Sur · Santo Domingo, Dominican Republic",
     "rating": "4.7",
-    "reviewCount": "19,271",
+    "reviewCount": "19,352",
     "hours": "Urban Park",
-    "openMaps": "View Location"
+    "openMaps": "View Location",
+    "imgAlt": "Mirador Del Sur Joaquín Balaguer Park (Mirador Sur) – main view in Santo Domingo, Dominican Republic"
   },
   "intro": {
-    "title": "Explore Mirador Del Sur Joaquín Balaguer Park",
-    "description": "Mirador Del Sur Joaquín Balaguer Park (also known as Mirador Sur) is located on Av. Anacaona in Santo Domingo, Dominican Republic. It is a beautiful urban park featuring spacious green areas, walking paths, and recreational facilities, making it a favorite leisure spot for both locals and tourists. With its beautiful environment and convenient location, the park has become an important public space in Santo Domingo.",
+    "title": "About Mirador Del Sur Joaquín Balaguer Park (Mirador Sur)",
+    "description": "Welcome to Mirador Del Sur Joaquín Balaguer Park, widely known to the locals simply as Mirador Sur (Parque Mirador Sur). It sits on the limestone cliffs of the southern coast of Santo Domingo (Distrito Nacional), Dominican Republic, overlooking the Caribbean Sea. Opened in 1970 as the capital's first large ecological park, it offers vast green areas, walking paths and an elevated coastal strip with open views over the Caribbean.\n\nMore than just an essential public space of the capital, the park hides a network of natural limestone caves beneath its hills, some of which house distinctive restaurants; its famous Avenida de la Salud (Health Avenue) is the meeting point of local runners, cyclists and skaters.\n\nWhen visiting Mirador Sur, you can easily combine the trip with other landmarks along the same coastal district, such as the Acuario Nacional (National Aquarium) and the Faro a Colón (Columbus Lighthouse), turning it into a full tour of Santo Domingo's southern coast.",
     "visitGuide": {
       "title": "Visiting Tips",
       "items": [
-        "Park is open Tuesday to Friday and Monday 08:00–17:00",
-        "Park is closed on Saturdays and Sundays, please plan your visit accordingly",
+        "Free access: Mirador Sur is a large open urban park; the management office (Gobernación) is open Monday to Friday 08:00–17:00",
+        "On weekends the office and some official services rest, but the park's green areas remain accessible",
         "Comfortable walking shoes are recommended",
         "Bring a camera to capture the park's beauty and city views",
         "Carry enough water and sunscreen"
@@ -53,7 +57,7 @@
     "supplementsTitle": "Additional Tour Tips",
     "supplements": [
       "It's recommended to visit during the day when the light is best for photography.",
-      "Pay attention to the park's opening hours and avoid visiting on Saturdays and Sundays.",
+      "If you visit on a weekend, note that some official park services may be unavailable – bring your own water.",
       "Please protect the park environment and take your trash with you."
     ]
   },
@@ -97,20 +101,22 @@
     "petFriendly": "Pet Friendly",
     "petFriendlyValue": "Dogs allowed (Pet-friendly park)",
     "tickets": "Tickets",
-    "ticketsValue": "Free admission"
+    "ticketsValue": "Free admission",
+    "trailLength": "Park length",
+    "trailLengthValue": "About 6 km (out-and-back route around 12 km)"
   },
   "hours": {
     "title": "Opening Hours",
-    "outdoor": "Park Opening Hours",
-    "outdoorTime": "Tuesday to Friday and Monday 08:00–17:00",
-    "lighthouse": "Closed Days",
+    "outdoor": "Management Office (Gobernación)",
+    "outdoorTime": "Monday to Friday 08:00–17:00",
+    "lighthouse": "Weekends",
     "summer": "Saturdays and Sundays",
-    "summerTime": "Park is closed, not open to the public",
+    "summerTime": "The office and some official services rest, but the park's green areas remain open as a public urban space",
     "winter": "Recommended Visiting Time",
-    "winterTime": "Morning or early afternoon on Tuesday to Friday and Monday",
+    "winterTime": "Early morning or late afternoon, when the Avenida de la Salud is liveliest and the light is best",
     "warning": "Important Notes",
-    "warningTime": "Recommended to verify latest information before visiting",
-    "tip": "Daytime visits offer the best experience"
+    "warningTime": "Mirador Sur is a large open urban park with free access. Always check current conditions before your visit",
+    "tip": "Daytime visits offer the best experience, especially at sunrise and sunset over the Caribbean"
   },
   "tickets": {
     "title": "Important Information",
@@ -231,7 +237,187 @@
   "mapSection": {
     "title": "Location & Map",
     "subtitle": "Av. Anacaona &, Santo Domingo, Dominican Republic",
-    "openMaps": "View on Google Maps"
+    "openMaps": "View on Google Maps",
+    "authorityText": "For official, up-to-date park information, visit the Ayuntamiento del Distrito Nacional (Santo Domingo City Hall) website:",
+    "authorityLinkLabel": "Official page: Gobernación Parque Mirador Sur (Mirador Sur Park Administration)",
+    "authorityUrl": "https://adn.gob.do/3442-2/"
+  },
+  "breadcrumb": {
+    "ariaLabel": "Location of Mirador Del Sur Joaquín Balaguer Park (Santo Domingo · Dominican Republic)",
+    "items": [
+      {
+        "label": "Mirador Del Sur Joaquín Balaguer Park"
+      },
+      {
+        "label": "Santo Domingo"
+      },
+      {
+        "label": "Distrito Nacional"
+      },
+      {
+        "label": "Dominican Republic"
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQ about Mirador Sur",
+    "subtitle": "Quick answers for planning your visit to Mirador Del Sur Joaquín Balaguer Park (Mirador Sur)",
+    "items": [
+      {
+        "q": "Where is Mirador Del Sur Joaquín Balaguer Park located?",
+        "a": "Mirador Del Sur Joaquín Balaguer Park (Mirador Sur) is located along Av. Anacaona in Santo Domingo (Distrito Nacional), Dominican Republic, on the limestone cliffs overlooking the Caribbean Sea."
+      },
+      {
+        "q": "Is Mirador Sur free to visit?",
+        "a": "Yes. Mirador Sur is a free public urban park. The park's administration office (Gobernación) is open Monday to Friday from 08:00 to 17:00. Always check current conditions at the site before you go."
+      },
+      {
+        "q": "Is Mirador Del Sur Joaquín Balaguer Park dog friendly?",
+        "a": "Yes, dogs are welcome at Mirador Sur. Please keep your pet on a leash and clean up after it."
+      },
+      {
+        "q": "What can I do at Mirador Sur?",
+        "a": "Visitors jog, cycle and skate along the famous Avenida de la Salud (Health Avenue), walk the cliff-top paths with Caribbean Sea views, picnic on the lawns and explore the park's natural limestone caves."
+      },
+      {
+        "q": "When is the best time to visit Mirador Sur?",
+        "a": "Early morning and late afternoon are the most popular times: locals run and cycle along the Avenida de la Salud, and the sunset views over the Caribbean and the city of Santo Domingo are spectacular."
+      },
+      {
+        "q": "How do I get to Mirador Del Sur Joaquín Balaguer Park?",
+        "a": "The main access is from Av. Anacaona, south of Santo Domingo. You can reach it by taxi or ride-share, by car (parking is available nearby), or by local public transport."
+      },
+      {
+        "q": "What other places can I visit near Mirador Sur?",
+        "a": "Along the same coastal district you can also visit the Acuario Nacional (National Aquarium) and the Faro a Colón (Columbus Lighthouse), or continue along the Malecón seafront boulevard."
+      },
+      {
+        "q": "What are the opening hours of Mirador Sur?",
+        "a": "Mirador Sur is a public urban park: its green areas and trails stay open as urban space, while the park administration office (Gobernación) is open Monday to Friday from 08:00 to 17:00. Always check current conditions on the day of your visit."
+      },
+      {
+        "q": "How many kilometres is the route at Mirador Sur?",
+        "a": "The park stretches for approximately 6 km. Runners and cyclists usually complete an out-and-back route along the Avenida de la Salud, around 12 km in total."
+      },
+      {
+        "q": "Can you picnic or go with children to the park?",
+        "a": "Yes. There are large grassy areas where families picnic and quiet spaces to stroll with children. Food stalls can be found near the entrances; remember to take your rubbish with you."
+      }
+    ]
+  },
+  "sources": {
+    "title": "Sources & References",
+    "intro": "This guide is an independent third-party travel information project. The content was compiled and cross-checked against the following official and public sources.",
+    "lastUpdatedLabel": "Last updated",
+    "lastUpdated": "September 9, 2026",
+    "photoCreditTitle": "Photo credits",
+    "photoCredit": "All photos displayed on this website are the property and copyright of their original photographers."
+  },
+  "facilities": {
+    "title": "Facilities & Services",
+    "subtitle": "What to find at and around the park",
+    "intro": "The park lies in a consolidated urban area south of Santo Domingo. We only list the types of services available in the park and its surroundings, without recommending specific brands or businesses.",
+    "neutralNote": "Neutral, informative list: only service types are mentioned, never specific establishments or brands.",
+    "items": [
+      {
+        "name": "Public restrooms (WC)",
+        "desc": "Restroom blocks are available at different points of the park, mainly near the main entrances. Carrying your own tissue and hand sanitizer is advisable."
+      },
+      {
+        "name": "Parking",
+        "desc": "There is no large parking lot inside the park; visitors usually park on nearby streets around the entrances, always following local signage and marked areas."
+      },
+      {
+        "name": "Restaurants & food stalls",
+        "desc": "Restaurants, food stalls and cafeterias can be found in and around the park. Several establishments are located inside the natural limestone caves, a distinctive feature."
+      },
+      {
+        "name": "Accommodation",
+        "desc": "Hotels, hostels and vacation rentals of different categories are available in the area and across the Distrito Nacional."
+      },
+      {
+        "name": "Supermarkets & shops",
+        "desc": "Supermarkets, corner stores (colmados) and shops around the park sell water, drinks, snacks and daily essentials."
+      },
+      {
+        "name": "Gas stations & EV charging",
+        "desc": "Service stations on the nearby main roads offer fuel and, in several cases, charging points for electric vehicles."
+      },
+      {
+        "name": "ATMs",
+        "desc": "It is advisable to carry some cash; ATMs are available at banks and shopping centres in the area."
+      },
+      {
+        "name": "Pharmacies & medical care",
+        "desc": "Pharmacies and basic health facilities exist around the park. In an emergency, call 911."
+      }
+    ]
+  },
+  "weather": {
+    "title": "Weather at Mirador Sur",
+    "subtitle": "Today's outlook and practical tips for your visit",
+    "note": "Advisory weather data for the park area. Caribbean conditions can change quickly, so also check your usual weather source before you go.",
+    "error": "The weather forecast is not available right now. Please try again later.",
+    "currentLabel": "Now",
+    "feels": "Feels like",
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "precipChance": "Rain chance",
+    "precipNow": "Rain now",
+    "uv": "UV today",
+    "kmh": "km/h",
+    "today": "Today",
+    "weekTitle": "Forecast for the coming days",
+    "codes": {
+      "clear": "Clear",
+      "partly": "Partly cloudy",
+      "overcast": "Cloudy",
+      "fog": "Fog",
+      "drizzle": "Drizzle",
+      "rain": "Rain",
+      "heavy": "Heavy rain",
+      "snow": "Snow",
+      "showers": "Showers",
+      "thunder": "Thunderstorm"
+    },
+    "advice": {
+      "labels": {
+        "risk": "Risk alert",
+        "outfit": "What to wear",
+        "plan": "Plan your walk",
+        "gear": "Pack in your bag"
+      },
+      "risk": {
+        "alert": "{name}: a weather warning is active. If possible, adjust your itinerary and avoid high-risk areas; follow the authorities' guidance.",
+        "thunder": "Risk of thunderstorms: stay away from open high areas and do not shelter under trees until it passes.",
+        "heavy": "Heavy rain: avoid low-lying areas and ground hollows; the limestone and paths will be slippery.",
+        "gale": "Strong winds: keep away from cliff edges, large trees and the terrace rim — winds are stronger on the park's high ground.",
+        "fog": "Fog: reduced visibility on the trails; walk carefully and drive slowly."
+      },
+      "outfit": {
+        "raincoat": "Rain or wind expected: a light waterproof jacket is better than an umbrella.",
+        "hot": "Hot weather: wear light, breathable clothing.",
+        "cold": "Cool temperatures: dress warmly with a jacket and scarf.",
+        "layers": "There is a big day-to-night temperature swing: bring a light layer you can add or remove."
+      },
+      "plan": {
+        "thunder": "Thunderstorms: postpone outdoor plans and wait somewhere safe until it passes.",
+        "heavy": "Heavy rain: better to postpone the outdoor walk; some park areas may close temporarily.",
+        "chance": "There is a {p}% chance of rain: bring an umbrella and plan for a covered spot.",
+        "light": "Light rain: the ground will be wet and slippery; wear shoes with good grip.",
+        "gale": "Strong winds: avoid the elevated trails and open lawns; some activities could be suspended.",
+        "clear": "Clear skies: a great day for strolling and resting on the grass; the light is lovely around sunset.",
+        "overcast": "Cloudy with soft light: good for long walks and photos without harsh sun."
+      },
+      "gear": {
+        "uv": "Sunscreen, sunglasses and a hat",
+        "water": "Water to stay hydrated",
+        "umbrella": "Folding umbrella",
+        "raincoat": "Rain jacket",
+        "cold": "A warm layer"
+      },
+      "plain": "No special warnings today: it is a good day to visit the park."
+    }
   },
   "footer": {
     "rights": "© 2026 Mirador Del Sur Joaquín Balaguer Park. All rights reserved.",
@@ -261,11 +447,12 @@
         "url": "https://www.godominicanrepublic.com/"
       }
     },
-    "disclaimer": "This website is an independent third-party travel information project. We have no affiliation with local government or other official institutions."
+    "disclaimer": "This website is an independent third-party travel information project. We have no affiliation with local government or other official institutions.",
+    "photoCredit": "All photos displayed on this website are the property and copyright of their original photographers."
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last Updated: June 2026",
+    "lastUpdated": "Last Updated: September 2026",
     "sections": [
       {
         "heading": "1. Information We Collect",
@@ -277,7 +464,7 @@
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies."
+        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data) and Google Analytics (for traffic analysis). Images displayed on this site are hosted on our own servers and remain the property and copyright of their original photographers. These services have their own privacy policies."
       },
       {
         "heading": "4. Your Rights",
@@ -287,7 +474,7 @@
   },
   "terms": {
     "title": "Terms of Service",
-    "lastUpdated": "Last Updated: June 2026",
+    "lastUpdated": "Last Updated: September 2026",
     "sections": [
       {
         "heading": "1. Acceptance of Terms",
@@ -303,7 +490,7 @@
       },
       {
         "heading": "4. Intellectual Property",
-        "content": "The design and original content of this website are protected by copyright. Images are sourced from Unsplash and used under license. The use of Google Maps data complies with Google's terms of service."
+        "content": "The design and original content of this website are protected by copyright. Displayed images remain the property and copyright of their original photographers. The use of Google Maps data complies with Google's terms of service."
       },
       {
         "heading": "5. Limitation of Liability",
@@ -313,7 +500,7 @@
   },
   "cookieSettings": {
     "title": "Cookie Settings",
-    "description": "Last Updated: June 2026\n\nWe use cookies to improve your browsing experience. You can manage your preferences below.",
+    "description": "Last Updated: September 2026\n\nWe use cookies to improve your browsing experience. You can manage your preferences below.",
     "essential": {
       "title": "Essential Cookies",
       "description": "These cookies are essential for the website to function properly and cannot be disabled.",
@@ -385,5 +572,27 @@
     ],
     "guideTitle": "Visitor Guide Tip",
     "guideContent": "When visiting, you can enter the park from the main entrance on Av. Anacaona; then stroll through the park and enjoy the green landscape and leisure atmosphere; if you have enough time, you can rest in the recreational areas and experience the local urban life. Finally, explore the urban scenery of Santo Domingo around the park and feel the charm of the Dominican capital."
+  },
+  "activities": {
+    "title": "Things to Do at Mirador Sur",
+    "subtitle": "Dog-friendly areas, sports and picnics",
+    "intro": "The green lung of southern Santo Domingo, Mirador Sur combines sports routes, pet-friendly zones and large picnic lawns, all with open views over the Caribbean Sea.",
+    "items": [
+      {
+        "name": "Dog-Friendly Areas",
+        "desc": "Mirador Sur is one of Santo Domingo's favourite parks for walking pets, with wide lawns and paths for a stroll with your dog. It is an open park, so dogs should stay on a leash.",
+        "tip": "Bring waste bags and some water for your pet."
+      },
+      {
+        "name": "Biking, Running & Skating",
+        "desc": "The Avenida de la Salud, the park’s central corridor of roughly 6 km, is the favourite circuit of local cyclists, runners and skaters, especially in the early morning and at sunset.",
+        "tip": "Bring your own bike or confirm rental options on site."
+      },
+      {
+        "name": "Picnic & Family Time",
+        "desc": "The park has large grassy areas for picnics and quiet spots to relax with children; food stalls and cafés can be found near the entrances.",
+        "tip": "Bring a picnic blanket and take your rubbish with you."
+      }
+    ]
   }
 }

@@ -6,10 +6,57 @@ export default function Intro() {
   const messages = useMessages() as any;
   const items: string[] = messages?.intro?.visitGuide?.items || [];
   const alsoKnownAsItems: string[] = messages?.intro?.alsoKnownAs?.items || [];
+  const bc = messages?.breadcrumb as any;
+  const bcItems: { label: string }[] = bc?.items || [];
+  const bcAria = (bc?.ariaLabel as string) || '';
+
+  const breadcrumbLd = bcItems.length
+    ? JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: bcItems.map((item, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: item.label,
+        })),
+      })
+    : null;
 
   return (
     <section className="section-padding">
       <div className="max-w-4xl mx-auto">
+        {bcItems.length > 0 && (
+          <nav aria-label={bcAria} className="mb-6">
+            <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
+              {bcItems.map((item, i) => (
+                <li key={i} className="flex items-center gap-x-2">
+                  {i > 0 && (
+                    <span aria-hidden="true" style={{ color: 'var(--text-muted)' }}>
+                      ›
+                    </span>
+                  )}
+                  <span
+                    style={{
+                      color:
+                        i === bcItems.length - 1
+                          ? 'var(--text-primary)'
+                          : 'var(--text-muted)',
+                      fontWeight: i === bcItems.length - 1 ? 600 : 400,
+                    }}
+                  >
+                    {item.label}
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
+        {breadcrumbLd && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: breadcrumbLd }}
+          />
+        )}
         <h2
           className="font-display text-3xl sm:text-4xl font-semibold mb-6"
           style={{ color: 'var(--text-primary)' }}

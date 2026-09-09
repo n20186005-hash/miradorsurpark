@@ -26,14 +26,14 @@ export default function MapEmbed() {
             This is for visual cleanliness only. Google's Terms of Service apply.
           */}
           <iframe
-            src="https://maps.google.com/maps?q=Mirador+Del+Sur+Joaquín+Balaguer+Park,+Santo+Domingo,+Dominican+Republic&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6727.102058187116!2d-69.9603658!3d18.4419883!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ea5618b4880205f%3A0x5cd885200983b5c6!2sMirador%20Del%20Sur%20Joaqu%C3%ADn%20Balaguer%20Park!5e1!3m2!1szh-CN!2s!4v1788949309093!5m2!1szh-CN!2s"
             width="100%"
             height="450"
             style={{ border: 0 }}
             allowFullScreen
             loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            title="Google Maps - Mirador Del Sur Joaquín Balaguer Park"
+            referrerPolicy="strict-origin-when-cross-origin"
+            title="Google Maps - Mirador Del Sur Joaquín Balaguer Park, Santo Domingo"
           />
         </div>
 
@@ -52,6 +52,27 @@ export default function MapEmbed() {
             </svg>
             {t('openMaps')}
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+        </div>
+
+        {/* Official authority link */}
+        <div className="mt-6 text-center">
+          <p className="text-sm" style={{ color: 'var(--text-muted)' }}>
+            {t('authorityText')}
+          </p>
+          <a
+            href={t('authorityUrl')}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 mt-2 text-sm font-medium hover:underline"
+            style={{ color: 'var(--accent)' }}
+          >
+            {t('authorityLinkLabel')}
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
               <polyline points="15 3 21 3 21 9" />
               <line x1="10" y1="14" x2="21" y2="3" />

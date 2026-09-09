@@ -1,26 +1,30 @@
 {
   "meta": {
-    "title": "Parque Mirador Sur (Mirador Del Sur Joaquín Balaguer Park) | 圣多明戈的城市绿肺与天然海景台",
-    "description": "探索 Parque Mirador Sur，圣多明戈首个大型生态休闲公园。建于石灰岩悬崖高台之上，可俯瞰加勒比海风光，地下隐藏天然溶洞，是体验自然与城市文化交融的绝佳去处。"
+    "title": "Mirador Sur 公园（圣多明哥）指南：开放时间、6公里路线与活动",
+    "description": "了解圣多明哥 Mirador Sur 公园（Parque Mirador Sur）：查询开放时间、约6公里骑行跑步路线、野餐区、宠物友好区与今日游玩建议。"
   },
   "header": {
     "home": "首页",
     "gallery": "图库",
     "reviews": "评价",
     "map": "地图",
-    "backToHome": "返回首页"
+    "faq": "常见问题",
+    "sources": "资料来源",
+    "backToHome": "返回首页",
+    "activities": "活动"
   },
   "hero": {
-    "title": "Parque Mirador Sur (Mirador Del Sur Joaquín Balaguer Park)",
-    "subtitle": "圣多明戈的城市绿肺与天然海景台",
+    "title": "Mirador Del Sur Joaquín Balaguer Park（Mirador Sur · 圣多明戈）",
+    "subtitle": "圣多明戈的滨海城市公园 · 俯瞰加勒比海的城市绿肺",
     "rating": "4.7",
-    "reviewCount": "19,271",
+    "reviewCount": "19,352",
     "hours": "城市公园 / 自然休闲区",
-    "openMaps": "查看位置"
+    "openMaps": "查看位置",
+    "imgAlt": "Mirador Del Sur Joaquín Balaguer Park（Mirador Sur）圣多明戈公园主景"
   },
   "intro": {
-    "title": "探索 Parque Mirador Sur",
-    "description": "Mirador Del Sur Joaquín Balaguer Park（常被当地人简称为 Mirador Sur）是圣多明戈首个大型生态休闲公园，于1970年落成。公园巧妙地建于巨大的石灰岩悬崖高台之上，不仅拥有葱郁的绿地和茂密的植被，还能让游客在此俯瞰壮丽的加勒比海（Caribbean Sea）风光。\n\n这里不仅是多米尼加首都重要的公共空间，其地下更隐藏着错综复杂的天然溶洞网络，部分洞穴甚至被改造成了极具特色的顶级餐厅，是体验圣多明戈自然与城市文化交融的绝佳去处。",
+    "title": "探索 Mirador Del Sur Joaquín Balaguer Park（Mirador Sur）",
+    "description": "欢迎来到 Mirador Del Sur Joaquín Balaguer Park——被圣多明戈市民简称为 Mirador Sur（Parque Mirador Sur）的滨海城市公园。它位于多米尼加共和国（República Dominicana）首都圣多明戈（Santo Domingo）南部，行政上属于国家特区（Distrito Nacional），坐落在俯瞰加勒比海（Caribbean Sea）的石灰岩悬崖高台之上。公园于1970年落成，是圣多明戈首个大型生态休闲公园，拥有绵延的滨海开放空间与葱郁的绿地植被。\n\n这里不仅是多米尼加首都重要的公共空间：公园地下隐藏着错综复杂的天然溶洞网络，部分洞穴被改造成了极具特色的餐厅；著名的健康大道（Avenida de la Salud）则是当地跑步、骑行与轮滑爱好者的聚集地。\n\n到访 Mirador Sur 时，还可顺路探访同一滨海地带的周边地标，例如国家水族馆（Acuario Nacional）与哥伦布灯塔（Faro a Colón），把圣多明戈南部的海岸风光串成一次完整的旅程。",
     "visitGuide": {
       "title": "游览建议",
       "items": [
@@ -45,8 +49,10 @@
     "title": "建议游览路线",
     "overview": "探索 Parque Mirador Sur 的推荐路线：",
     "steps": [
-      "清晨活力路线：从 Av. Anacaona 侧的主入口进入 👉 带着您的爱犬在草坪漫步 👉 沿着高台步道欣赏加勒比海晨景 👉 在健康大道与当地市民一起体验晨跑氛围。",
-      "午后休闲路线：下午抵达公园 👉 探索悬崖周边的自然景观与雕塑 👉 在休闲区域野餐 👉 傍晚时分前往公园周边的洞穴餐厅体验独特的加勒比美食。"
+      "从 Av. Anacaona 一侧的主入口进入公园，先查看园区导览图并了解各开放区域。",
+      "沿高台步道与林间小径漫步，欣赏加勒比海景、葱郁绿地以及园内的雕塑作品。",
+      "在草坪与休闲区稍作休息或野餐，感受当地市民的日常（清晨与傍晚时段人气最旺）。",
+      "到健康大道体验晨跑或傍晚散步，离开前在山崖观景点拍下公园全景与城市天际线。"
     ],
     "supplementsTitle": "游览补充建议",
     "supplements": [
@@ -78,7 +84,7 @@
   "basicInfo": {
     "title": "核心标签 (Quick Facts)",
     "officialName": "正式名称",
-    "officialNameValue": "Parque Mirador Sur (Mirador Del Sur Joaquín Balaguer Park)",
+    "officialNameValue": "Mirador Del Sur Joaquín Balaguer Park（Mirador Sur）",
     "type": "景点类型",
     "typeValue": "城市公园 / 自然休闲区",
     "country": "国家",
@@ -95,7 +101,9 @@
     "petFriendly": "宠物准入",
     "petFriendlyValue": "允许带狗（宠物友好型公园）",
     "tickets": "门票信息",
-    "ticketsValue": "免费开放"
+    "ticketsValue": "免费开放",
+    "trailLength": "公园长度",
+    "trailLengthValue": "约 6 公里（往返全程约 12 公里）"
   },
   "hours": {
     "title": "开放时间与游览建议 (Visitor Info)",
@@ -144,7 +152,7 @@
     "title": "精彩照片",
     "subtitle": "Mirador Del Sur Joaquín Balaguer Park 的魅力风光",
     "captions": [
-      "公园全景",
+      "Mirador Del Sur Joaquín Balaguer Park（Mirador Sur）主景",
       "绿化景观",
       "休闲区域",
       "公园风貌",
@@ -229,7 +237,187 @@
   "mapSection": {
     "title": "地图位置",
     "subtitle": "Av. Anacaona &, Santo Domingo, 多米尼加共和国",
-    "openMaps": "在 Google Maps 查看位置"
+    "openMaps": "在 Google Maps 查看位置",
+    "authorityText": "关于公园的官方信息与最新动态，请查阅圣多明戈国家特区市政府（Ayuntamiento del Distrito Nacional）网站：",
+    "authorityLinkLabel": "官方页面：Gobernación Parque Mirador Sur（Mirador Sur 公园管理处）",
+    "authorityUrl": "https://adn.gob.do/3442-2/"
+  },
+  "breadcrumb": {
+    "ariaLabel": "Mirador Del Sur Joaquín Balaguer Park 地理位置（圣多明戈 · 多米尼加共和国）",
+    "items": [
+      {
+        "label": "Mirador Del Sur Joaquín Balaguer Park"
+      },
+      {
+        "label": "圣多明戈"
+      },
+      {
+        "label": "国家特区（Distrito Nacional）"
+      },
+      {
+        "label": "多米尼加共和国"
+      }
+    ]
+  },
+  "faq": {
+    "title": "常见问题 FAQ",
+    "subtitle": "前往 Mirador Del Sur Joaquín Balaguer Park（Mirador Sur）的常见问题解答",
+    "items": [
+      {
+        "q": "Mirador Del Sur Joaquín Balaguer Park 在哪里？",
+        "a": "Mirador Del Sur Joaquín Balaguer Park（Mirador Sur）位于多米尼加共和国圣多明戈（国家特区 Distrito Nacional）南部、Av. Anacaona 旁的石灰岩高台之上，可俯瞰加勒比海。"
+      },
+      {
+        "q": "进入 Mirador Sur 需要门票吗？",
+        "a": "不需要。Mirador Sur 是免费开放的公共城市公园，无需购票即可进入园区绿地；公园官方管理处（Gobernación）的办公时间为周一至周五 08:00–17:00，具体请以现场公告为准。"
+      },
+      {
+        "q": "公园允许携带宠物吗？",
+        "a": "允许。Mirador Sur 是宠物友好型公园，可携带狗狗入内；请为爱犬使用牵引绳，并随手清理排泄物。"
+      },
+      {
+        "q": "在 Mirador Sur 可以体验哪些活动？",
+        "a": "可以在著名的健康大道（Avenida de la Salud）跑步、骑行与轮滑，沿高台步道欣赏加勒比海景，在草坪上野餐或遛狗，还可探访公园地下的天然石灰岩溶洞。"
+      },
+      {
+        "q": "什么时间游览 Mirador Sur 最佳？",
+        "a": "清晨与傍晚最受欢迎：当地市民常在健康大道晨跑与骑行，黄昏时在高台上可欣赏加勒比海与圣多明戈城市天际线的日落景色。"
+      },
+      {
+        "q": "如何前往 Mirador Del Sur Joaquín Balaguer Park？",
+        "a": "主入口位于圣多明戈南部的 Av. Anacaona。可乘出租车或网约车前往，也可自驾（周边有停车区域）或乘坐当地公共交通。"
+      },
+      {
+        "q": "Mirador Sur 周边还有哪些地方可以顺路游览？",
+        "a": "在同一滨海地带可顺路参观国家水族馆（Acuario Nacional）与哥伦布灯塔（Faro a Colón），或沿 Malecón 海滨大道继续观光。"
+      },
+      {
+        "q": "Mirador Sur 公园的开放时间是？",
+        "a": "Mirador Sur 是免费开放的市政公园：园内绿地与步道作为公共空间通常持续开放，公园管理处（Gobernación）办公时间为周一至周五 08:00–17:00。出行当天请以现场实际情况为准。"
+      },
+      {
+        "q": "Mirador Sur 公园的步道有多长？",
+        "a": "公园沿线长约 6 公里。跑步与骑行爱好者通常沿 Avenida de la Salud（健康大道）完成往返路线，全程约 12 公里。"
+      },
+      {
+        "q": "可以在公园野餐或带孩子前往吗？",
+        "a": "可以。公园拥有大片适合野餐的草坪，也有适合带孩子散步的安静区域；入口附近有小吃摊点。请记得随手带走垃圾。"
+      }
+    ]
+  },
+  "sources": {
+    "title": "资料来源与参考",
+    "intro": "本指南为独立的第三方旅游信息科普项目。页面内容主要依据下列官方与公开资料来源整理和交叉核对。",
+    "lastUpdatedLabel": "内容最后更新",
+    "lastUpdated": "2026年9月9日",
+    "photoCreditTitle": "图片产权声明",
+    "photoCredit": "本网站所展示的所有图片，其产权及版权均归原摄影者所有。"
+  },
+  "facilities": {
+    "title": "园区服务与周边配套",
+    "subtitle": "游览时能参考的实用信息",
+    "intro": "公园位于圣多明戈南部成熟城区。以下仅按类别列出公园内及周边的服务类型，不推荐任何具体商户或品牌，保持中立客观。",
+    "neutralNote": "中立信息清单：仅提及服务类型，不涉及具体商家或品牌。",
+    "items": [
+      {
+        "name": "公共卫生间（WC）",
+        "desc": "公园多处、尤其是主要入口附近设有公共卫生间。建议自备纸巾与免洗洗手液。"
+      },
+      {
+        "name": "停车",
+        "desc": "园内没有大型停车场，游客通常在入口附近的街道停车，请遵守当地标线与限停区域。"
+      },
+      {
+        "name": "餐厅与小吃摊",
+        "desc": "园内及周边有餐厅、小吃摊与咖啡馆，其中部分店铺位于天然石灰岩溶洞内，是当地特色体验。"
+      },
+      {
+        "name": "住宿",
+        "desc": "公园周边及国家特区其他区域提供各档次酒店、旅馆与旅游公寓。"
+      },
+      {
+        "name": "超市与便利店",
+        "desc": "周边有超市、社区小卖部（colmados）等商店，可购买饮用水、饮料、零食与日用必需品。"
+      },
+      {
+        "name": "加油站与电动车充电",
+        "desc": "附近主干道设有加油站，部分站点提供电动车充电桩。"
+      },
+      {
+        "name": "ATM 取款机",
+        "desc": "建议随身携带少量现金；区域内的银行与购物中心设有取款机。"
+      },
+      {
+        "name": "药房与医疗服务",
+        "desc": "公园周边分布着药房与基础医疗机构；紧急情况请拨打 911。"
+      }
+    ]
+  },
+  "weather": {
+    "title": "公园天气",
+    "subtitle": "今日天气与实用的游园建议",
+    "note": "数据为公园区域的指导性天气信息。加勒比天气变化较快，出行前也请留意当地常用天气来源。",
+    "error": "暂时无法获取天气预报，请稍后再试。",
+    "currentLabel": "当前",
+    "feels": "体感",
+    "humidity": "湿度",
+    "wind": "风速",
+    "precipChance": "降水概率",
+    "precipNow": "当前降雨",
+    "uv": "今日紫外线",
+    "kmh": "km/h",
+    "today": "今天",
+    "weekTitle": "未来 7 日预报",
+    "codes": {
+      "clear": "晴朗",
+      "partly": "多云",
+      "overcast": "阴天",
+      "fog": "有雾",
+      "drizzle": "毛毛雨",
+      "rain": "雨",
+      "heavy": "强降雨",
+      "snow": "降雪",
+      "showers": "阵雨",
+      "thunder": "雷暴"
+    },
+    "advice": {
+      "labels": {
+        "risk": "风险提醒",
+        "outfit": "出行穿搭",
+        "plan": "游玩安排",
+        "gear": "随身物品"
+      },
+      "risk": {
+        "alert": "{name}：当前有气象预警。如条件允许请调整行程、远离风险区域，并留意官方指引。",
+        "thunder": "谨防雷雨：避免在开阔高地停留，雷雨期间不要在大树下避雨，请等待天气好转。",
+        "heavy": "强降雨：尽量避开低洼地带与地面坑洞，石灰岩与步道都会变得湿滑。",
+        "gale": "大风天气：远离岩壁边缘、大树与高台护栏，公园高处风力更强。",
+        "fog": "有雾：步道能见度较低，请放慢脚步，驾车出行务必减速。"
+      },
+      "outfit": {
+        "raincoat": "有降雨或大风：建议穿轻便防水外套，比带雨伞更实用。",
+        "hot": "天气炎热：建议穿轻薄透气的衣物。",
+        "cold": "气温偏低：注意保暖，带好外套与围巾。",
+        "layers": "昼夜温差较大：建议备一件薄外套，方便随时增减。"
+      },
+      "plan": {
+        "thunder": "雷雨天气：建议推迟户外行程，待在安全室内等待天气好转。",
+        "heavy": "强降雨：建议改期户外游览，园内部分区域可能临时关闭。",
+        "chance": "降水概率约 {p}%：记得带伞，并留意园内可避雨的场所。",
+        "light": "有小雨：路面会湿滑，请穿防滑鞋并放慢脚步。",
+        "gale": "大风：避免在高台步道与空旷草坪久留，部分户外活动可能暂停。",
+        "clear": "天气晴朗：很适合在公园漫步、草坪休息，日落前后光线也很宜人。",
+        "overcast": "阴天光线柔和：适合长时间散步，也不怕阳光暴晒，拍照很出片。"
+      },
+      "gear": {
+        "uv": "防晒霜、墨镜与遮阳帽",
+        "water": "足量饮用水",
+        "umbrella": "折叠伞",
+        "raincoat": "防水外套",
+        "cold": "保暖衣物"
+      },
+      "plain": "今天没有特殊天气提醒，是游览公园的好日子。"
+    }
   },
   "footer": {
     "rights": "© 2026 Mirador Del Sur Joaquín Balaguer Park. 保留所有权利。",
@@ -259,11 +447,12 @@
         "url": "https://www.godominicanrepublic.com/"
       }
     },
-    "disclaimer": "本网站是一个独立的第三方旅游资讯项目。我们与当地政府或其他官方机构没有任何关联。"
+    "disclaimer": "本网站是一个独立的第三方旅游资讯项目。我们与当地政府或其他官方机构没有任何关联。",
+    "photoCredit": "本网站所展示的所有图片，其产权及版权均归原摄影者所有。"
   },
   "privacy": {
     "title": "隐私政策",
-    "lastUpdated": "最后更新时间：2026年6月",
+    "lastUpdated": "最后更新时间：2026年9月",
     "sections": [
       {
         "heading": "1. 我们收集的信息",
@@ -275,7 +464,7 @@
       },
       {
         "heading": "3. 第三方服务",
-        "content": "我们的网站可能会使用第三方服务，例如谷歌地图（用于嵌入式地图和位置数据）、谷歌分析（用于流量分析）和 Unsplash（用于图片）。这些服务均有各自的隐私政策。"
+        "content": "我们的网站可能会使用第三方服务，例如谷歌地图（用于嵌入式地图和位置数据）和谷歌分析（用于流量统计）。网站展示的图片均存放于本站服务器，其产权及版权归原摄影者所有。这些服务均有各自的隐私政策。"
       },
       {
         "heading": "4. 您的权利",
@@ -285,7 +474,7 @@
   },
   "terms": {
     "title": "服务条款",
-    "lastUpdated": "最后更新时间：2026年6月",
+    "lastUpdated": "最后更新时间：2026年9月",
     "sections": [
       {
         "heading": "1. 接受条款",
@@ -301,7 +490,7 @@
       },
       {
         "heading": "4. 知识产权",
-        "content": "本网站设计和原创内容受版权保护。图片来自 Unsplash，并已获得其许可。Google 地图数据的使用符合 Google 的服务条款。"
+        "content": "本网站设计和原创内容受版权保护。本网站所展示的图片产权及版权均归原摄影者所有。Google 地图数据的使用符合 Google 的服务条款。"
       },
       {
         "heading": "5. 责任限制",
@@ -311,7 +500,7 @@
   },
   "cookieSettings": {
     "title": "Cookie 设置",
-    "description": "最后更新时间：2026年6月\n\n我们使用 Cookie 来改善您的浏览体验。您可以在下方管理您的偏好设置。",
+    "description": "最后更新时间：2026年9月\n\n我们使用 Cookie 来改善您的浏览体验。您可以在下方管理您的偏好设置。",
     "essential": {
       "title": "必要 Cookie",
       "description": "这些 Cookie 对于网站正常运行至关重要，无法禁用。",
@@ -383,5 +572,27 @@
     ],
     "guideTitle": "游客导览建议",
     "guideContent": "游客在参观时，可以从 Av. Anacaona 主入口进入公园；随后在公园内漫步，欣赏绿化景观和休闲氛围；如果您有充足的时间，可以在休闲区域休息，感受当地的城市生活。最后在公园周边探索圣多明戈的城市风光，感受多米尼加首都的魅力。"
+  },
+  "activities": {
+    "title": "Mirador Sur 公园怎么玩",
+    "subtitle": "宠物友好、运动与野餐",
+    "intro": "作为圣多明哥南部的城市绿肺，Mirador Sur 将运动路线、宠物友好区与大面积野餐草坪融为一体，并可远眺开阔的加勒比海。",
+    "items": [
+      {
+        "name": "宠物友好区域",
+        "desc": "Mirador Sur 是圣多明哥最受遛狗者欢迎的公园之一：宽阔草坪与步道适合带狗狗散步。公园为开放式场地，请为爱犬系好牵引绳。",
+        "tip": "请携带拾便袋，并为宠物备好饮用水。"
+      },
+      {
+        "name": "骑行、跑步与滑板",
+        "desc": "贯穿公园的 Avenida de la Salud（健康大道）长约 6 公里，是当地骑行、跑步与滑板爱好者最爱的线路，清晨与日落时分尤其热闹。",
+        "tip": "建议自带自行车，或在现场确认周边是否提供租赁。"
+      },
+      {
+        "name": "野餐与亲子时光",
+        "desc": "公园拥有大片适合野餐的草坪，也有适合带孩子散步的安静区域；入口附近设有小吃摊与咖啡馆。",
+        "tip": "自带野餐垫，并随手带走垃圾，共同爱护公园。"
+      }
+    ]
   }
 }
