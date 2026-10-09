@@ -12,7 +12,7 @@ export const viewport: Viewport = {
   themeColor: '#3a7a8d',
 };
 
-const baseUrl = 'https://miradorsurpark.com';
+const baseUrl = 'https://www.miradorsurpark.com';
 const heroImage = `${baseUrl}/gallery/mirador-del-sur-joaquin-balaguer-park%20(1).jpg`;
 
 const zhUrl = `${baseUrl}/zh`;
@@ -34,7 +34,7 @@ export async function generateMetadata({
   const localeMap: Record<string, string> = {
     zh: 'zh_CN',
     en: 'en_US',
-    es: 'es_MX',
+    es: 'es_DO',
   };
 
   return {
@@ -43,7 +43,7 @@ export async function generateMetadata({
     alternates: {
       canonical: selfUrl,
       languages: {
-        es: esUrl,
+        'es-DO': esUrl,
         en: enUrl,
         zh: zhUrl,
         'x-default': esUrl,
@@ -53,8 +53,8 @@ export async function generateMetadata({
       title: messages.meta.title,
       description: messages.meta.description,
       url: selfUrl,
-      siteName: 'Mirador Del Sur Joaquín Balaguer Park',
-      locale: localeMap[locale] || 'es_MX',
+      siteName: 'Parque Mirador Sur',
+      locale: localeMap[locale] || 'es_DO',
       type: 'website',
       images: [
         {
@@ -110,13 +110,13 @@ export default async function LocaleLayout({
         '@type': 'WebSite',
         '@id': `${baseUrl}/#website`,
         url: baseUrl,
-        name: 'Mirador Del Sur Joaquín Balaguer Park',
+        name: 'Parque Mirador Sur',
         description: messages.meta.description as string,
       },
       {
         '@type': 'Organization',
         '@id': `${baseUrl}/#organization`,
-        name: 'Mirador Del Sur Joaquín Balaguer Park',
+        name: 'Parque Mirador Sur',
         url: baseUrl,
         logo: {
           '@type': 'ImageObject',
@@ -133,16 +133,17 @@ export default async function LocaleLayout({
         isPartOf: { '@id': `${baseUrl}/#website` },
         about: { '@id': `${baseUrl}/#attraction` },
         datePublished: '2026-09-09',
-        dateModified: '2026-09-09',
+        dateModified: '2026-10-09',
       },
       {
         '@type': ['TouristAttraction', 'Park'],
         '@id': `${baseUrl}/#attraction`,
-        name: 'Mirador Del Sur Joaquín Balaguer Park',
+        name: 'Parque Mirador Sur',
         alternateName: [
           'Mirador Sur',
-          'Parque Mirador Sur',
-          'Mirador Del Sur Joaquín Balaguer Park (Santo Domingo)',
+          'Mirador Del Sur Joaquín Balaguer Park',
+          'Parque Mirador Sur Dr. Joaquín Balaguer',
+          'Parque Mirador Sur (Santo Domingo)',
         ],
         description: messages.meta.description as string,
         url: baseUrl,
@@ -166,20 +167,6 @@ export default async function LocaleLayout({
           'https://maps.app.goo.gl/cvGCS5qR3JAJubzo6',
           'https://adn.gob.do/3442-2/',
         ],
-        openingHoursSpecification: {
-          '@type': 'OpeningHoursSpecification',
-          dayOfWeek: [
-            'Monday',
-            'Tuesday',
-            'Wednesday',
-            'Thursday',
-            'Friday',
-            'Saturday',
-            'Sunday',
-          ],
-          opens: '00:00',
-          closes: '23:59',
-        },
         amenityFeature: [
           {
             '@type': 'LocationFeatureSpecification',
@@ -197,12 +184,6 @@ export default async function LocaleLayout({
             value: true,
           },
         ],
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.7',
-          reviewCount: '19352',
-          bestRating: '5',
-        },
         touristType: ['Park', 'Urban park'],
       },
     ],

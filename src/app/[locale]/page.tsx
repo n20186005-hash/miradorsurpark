@@ -16,6 +16,7 @@ import Reviews from '@/components/Reviews';
 import FAQSection from '@/components/FAQSection';
 import SourcesSection from '@/components/SourcesSection';
 import MapEmbed from '@/components/MapEmbed';
+import TopicLinks from '@/components/TopicLinks';
 import Footer from '@/components/Footer';
 
 export default async function HomePage({
@@ -35,6 +36,7 @@ export default async function HomePage({
         <BasicInfo />
         <HistoryTimeline />
         <RouteSection />
+        <TopicLinks />
         <HoursSection />
         <WeatherSection locale={locale} />
         <TicketsSection />

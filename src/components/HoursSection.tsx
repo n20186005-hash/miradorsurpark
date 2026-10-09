@@ -18,12 +18,12 @@ export default function HoursSection() {
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-          <TimeCard title={t('outdoor')} time={t('outdoorTime')} iconKey="outdoor" />
-          <TimeCard title={t('lighthouse')} time={t('summer')} timeValue={t('summerTime')} iconKey="lighthouse" />
+          <TimeCard title={t('office')} time={t('officeTime')} timeValue={t('officeNote')} iconKey="outdoor" />
+          <TimeCard title={t('park')} time={t('parkTime')} timeValue={t('parkNote')} iconKey="lighthouse" />
         </div>
 
         <div className="mb-6">
-          <TimeCard title={t('winter')} time={t('winterTime')} iconKey="calendar" />
+          <TimeCard title={t('best')} time={t('bestTime')} iconKey="calendar" />
         </div>
 
         <div

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Parque Mirador Sur Santo Domingo: Horarios, Ruta 6km y Actividades",
-    "description": "Descubre el Parque Mirador Sur en Santo Domingo. Consulta horarios actualizados, ruta de 6 km para ciclismo, zona de picnic, áreas para perros y qué hacer hoy."
+    "title": "Parque Mirador Sur (Santo Domingo): Horarios, Ruta y Mapa",
+    "description": "Descubre el Parque Mirador Sur en Santo Domingo: ubicación, cómo llegar, ruta de 6 km, actividades y horarios. Consulta el mapa antes de tu visita."
   },
   "header": {
     "home": "Inicio",
@@ -14,7 +14,7 @@
     "activities": "Actividades"
   },
   "hero": {
-    "title": "Mirador Del Sur Joaquín Balaguer Park (Santo Domingo)",
+    "title": "Parque Mirador Sur (Dr. Joaquín Balaguer) – Santo Domingo",
     "subtitle": "Mirador Sur · Santo Domingo, República Dominicana",
     "rating": "4.7",
     "reviewCount": "19,352",
@@ -84,7 +84,7 @@
   "basicInfo": {
     "title": "Información Básica",
     "officialName": "Nombre Oficial",
-    "officialNameValue": "Mirador Del Sur Joaquín Balaguer Park (Mirador Sur)",
+    "officialNameValue": "Parque Mirador Sur Dr. Joaquín Balaguer (conocido como Mirador Sur)",
     "type": "Tipo de atracción",
     "typeValue": "Parque Urbano",
     "country": "País",
@@ -106,17 +106,18 @@
     "trailLengthValue": "≈ 6 km (recorrido de ida y vuelta ~12 km)"
   },
   "hours": {
-    "title": "Horarios de Apertura",
-    "outdoor": "Oficina de Administración (Gobernación)",
-    "outdoorTime": "Lunes a viernes 08:00–17:00",
-    "lighthouse": "Fines de semana",
-    "summer": "Sábados y domingos",
-    "summerTime": "La oficina y parte de los servicios oficiales descansan; las áreas verdes del parque permanecen abiertas como espacio urbano público",
-    "winter": "Horario Recomendado de Visita",
-    "winterTime": "Primera hora de la mañana o últimas horas de la tarde, cuando la Avenida de la Salud está más animada y la luz es mejor",
-    "warning": "Notas Importantes",
-    "warningTime": "Mirador Sur es un gran parque urbano abierto y gratuito. Verifique siempre las condiciones actuales antes de su visita",
-    "tip": "Las visitas diurnas ofrecen la mejor experiencia, especialmente al amanecer y al atardecer sobre el Caribe"
+    "title": "Horarios: parque y oficina administrativa",
+    "office": "Oficina administrativa (Gobernación)",
+    "officeTime": "Lunes a viernes, 08:00–17:00",
+    "officeNote": "Horario de atención de la administración del parque. Los servicios oficiales suelen descansar los fines de semana.",
+    "park": "Áreas verdes del parque",
+    "parkTime": "Abiertas como espacio urbano público",
+    "parkNote": "El horario exacto de apertura de las áreas verdes no ha sido verificado de forma independiente. Los visitantes acceden al parque como espacio público; confirme siempre las condiciones del día en el lugar.",
+    "best": "Mejor momento para visitar",
+    "bestTime": "Primera hora de la mañana o al atardecer, cuando la Avenida de la Salud está más animada y la luz sobre el Caribe es mejor.",
+    "warning": "Notas importantes",
+    "warningTime": "Mirador Sur es un parque urbano abierto y de acceso gratuito. Verifique siempre las condiciones actuales antes de su visita.",
+    "tip": "Las visitas diurnas ofrecen la mejor experiencia, especialmente al amanecer y al atardecer sobre el Caribe."
   },
   "tickets": {
     "title": "Información Importante",
@@ -152,87 +153,41 @@
     "title": "Fotos Impresionantes",
     "subtitle": "El Encanto del Mirador Del Sur Joaquín Balaguer Park",
     "captions": [
-      "Vista panorámica del parque",
-      "Paisaje verde",
-      "Área recreativa",
-      "Paisaje del parque",
-      "Paisaje natural",
-      "Senderos para caminatas",
-      "Vista de la ciudad",
-      "Características del parque",
-      "Ambiente de esparcimiento",
-      "Espacio verde",
-      "Cultura del parque",
-      "Vista completa del parque",
-      "Estilo de esparcimiento",
-      "Rastros naturales",
-      "Paisaje cultural",
-      "Paisaje natural",
-      "Paisaje del parque",
-      "Instalaciones recreativas",
-      "Ambiente verde",
-      "Belleza del parque",
-      "Parque urbano",
-      "Espacio de esparcimiento",
-      "Estilo natural"
+      "Vista panorámica del Parque Mirador Sur sobre el Caribe",
+      "Avenida de la Salud: carril para correr y ciclismo",
+      "Zona de picnic sobre el césped del parque",
+      "Acantilados de piedra caliza junto al mar Caribe",
+      "Paisaje natural de la costa sur de Santo Domingo",
+      "Senderos peatonales sobre el acantilado",
+      "Vista de la ciudad de Santo Domingo desde el parque",
+      "Área de esparcimiento al aire libre",
+      "Ambiente local de corredores y ciclistas",
+      "Espacio verde urbano del Mirador Sur",
+      "Encuentro comunitario en el parque",
+      "Vista completa del Mirador Sur y el Caribe",
+      "Estilo de vida al aire libre en Santo Domingo",
+      "Vegetación natural en los senderos del parque",
+      "Paisaje cultural dominicano junto al mar",
+      "Colinas naturales del parque",
+      "Vista del parque y la línea costera",
+      "Instalaciones recreativas junto al acantilado",
+      "Entorno verde del Mirador Sur",
+      "Belleza del parque urbano al atardecer",
+      "Parque urbano con vistas abiertas al Caribe",
+      "Espacio de esparcimiento familiar",
+      "Estilo natural de la costa de Santo Domingo"
     ],
     "viewAll": "Ver más fotos en Google Maps",
     "showAllPhotos": "Mostrar Todas las Fotos"
   },
   "reviews": {
-    "title": "Reseñas de Visitantes",
-    "declaration": "La información de las reseñas se puede ver a través de Google Maps (enlace externo).",
-    "moreReviews": "Ver Más Reseñas en Google Maps",
-    "items": [
-      {
-        "name": "Carlos Rivera",
-        "date": "hace 2 meses",
-        "rating": 5,
-        "text": "Un lugar lleno de belleza natural en la ciudad. El follaje del parque es hermoso, muy recomendable para todos los turistas que aman los paseos de esparcimiento."
-      },
-      {
-        "name": "María González",
-        "date": "hace 3 semanas",
-        "rating": 5,
-        "text": "Parque urbano asombroso. El ambiente es muy hermoso. Este es un importante espacio recreativo público en Santo Domingo."
-      },
-      {
-        "name": "Juan Pérez",
-        "date": "hace 1 mes",
-        "rating": 4,
-        "text": "Lugar muy interesante para acercarse a la naturaleza y la vida urbana. Se recomiendan las visitas diurnas cuando la luz es mejor."
-      },
-      {
-        "name": "Ana Torres",
-        "date": "hace más de 6 meses",
-        "rating": 5,
-        "text": "Una parte importante de la vida urbana de Santo Domingo. El paisaje del parque es conmovedor, un lugar imprescindible en la ciudad."
-      },
-      {
-        "name": "Roberto Silva",
-        "date": "hace 2 años",
-        "rating": 4,
-        "text": "Excelente experiencia de parque urbano. El follaje es maravilloso, y hay muchos paisajes urbanos cerca."
-      },
-      {
-        "name": "Sofía Méndez",
-        "date": "hace más de 6 meses",
-        "rating": 5,
-        "text": "Hermoso parque, lleno del encanto de las ciudades dominicanas. El paisaje es inolvidable, definitivamente vale la pena visitarlo."
-      },
-      {
-        "name": "Miguel Herrera",
-        "date": "hace 3 meses",
-        "rating": 4,
-        "text": "Lugar urbano interesante. Experimente la vida local de cerca, recomiendo proteger el ambiente."
-      },
-      {
-        "name": "Laura Vargas",
-        "date": "hace 1 mes",
-        "rating": 5,
-        "text": "Gema urbana de Santo Domingo. Este parque es un lugar importante para comprender la cultura urbana dominicana, definitivamente vale la pena experimentarlo."
-      }
-    ]
+    "title": "Opiniones de los visitantes",
+    "declaration": "Mostramos únicamente la calificación agregada verificada de Google Maps. No publicamos reseñas individuales inventadas; las experiencias reales están en la ficha oficial.",
+    "snapshotLabel": "Calificación agregada",
+    "snapshotNote": "Las opiniones individuales de los visitantes se encuentran en Google Maps. Este sitio refleja solo la calificación agregada, comprobada en octubre de 2026.",
+    "source": "Google Maps",
+    "verified": "Verificado en octubre de 2026",
+    "moreReviews": "Ver reseñas en Google Maps"
   },
   "mapSection": {
     "title": "Ubicación y Mapa",
@@ -545,8 +500,8 @@
     "rejectAll": "Rechazar Todas"
   },
   "officialManagement": {
-    "title": "Acerca del Mirador Del Sur Joaquín Balaguer Park",
-    "text": "El Mirador Del Sur Joaquín Balaguer Park es un famoso parque urbano en Santo Domingo, que cuenta con hermosos paisajes verdes y un rico valor recreativo. Está dirigido y mantenido por el Ayuntamiento del Distrito Nacional de Santo Domingo."
+    "title": "Acerca del Parque Mirador Sur",
+    "text": "El Parque Mirador Sur Dr. Joaquín Balaguer (conocido popularmente como Mirador Sur) es un famoso parque urbano en Santo Domingo, que cuenta con hermosos paisajes verdes y un rico valor recreativo. En septiembre de 2026, el Ayuntamiento del Distrito Nacional de Santo Domingo lo inauguró oficialmente con ese nombre. El parque está dirigido y mantenido por el Ayuntamiento del Distrito Nacional."
   },
   "historyTimeline": {
     "title": "Cronología Histórica",
@@ -568,6 +523,12 @@
         "title": "Siglo XXI: Hitos Urbanos",
         "plaque": "Identidad Urbana (Espacio Público)",
         "description": "Al entrar en el siglo XXI, con su hermoso ambiente y conveniente ubicación, ha atraído a más turistas y se ha convertido en un importante espacio público urbano en Santo Domingo."
+      },
+      {
+        "year": "2026",
+        "title": "2026: Nombre oficial del municipio",
+        "plaque": "Reconocimiento Institucional",
+        "description": "En septiembre de 2026, el Ayuntamiento del Distrito Nacional de Santo Domingo inauguró oficialmente el parque con el nombre Parque Mirador Sur Dr. Joaquín Balaguer, refrendando su importancia como espacio público de la capital."
       }
     ],
     "guideTitle": "Consejo de Guía para Visitantes",
@@ -594,5 +555,54 @@
         "tip": "Traiga una manta y llévese su basura para cuidar el parque."
       }
     ]
+  },
+  "recorrido": {
+    "metaTitle": "Ruta de 6 km del Mirador Sur: longitud, inicio y cómo llegar",
+    "metaDescription": "Todo sobre la ruta del Mirador Sur en Santo Domingo: 6 km de recorrido por la Avenida de la Salud, puntos de entrada, diferencias entre caminar y montar en bicicleta, y cómo llegar.",
+    "homeLabel": "Inicio",
+    "heroTitle": "Ruta y kilómetros del Mirador Sur",
+    "heroSubtitle": "El corredor de la Avenida de la Salud, paso a paso",
+    "intro": "La ruta principal del Mirador Sur es la Avenida de la Salud, un corredor central de aproximadamente 6 km que recorre el parque de un extremo a otro. Corredores, ciclistas y patinadores locales lo usan a diario, especialmente al amanecer y al atardecer. A continuación te explicamos su longitud, dónde comienza y cómo llegar.",
+    "factsTitle": "Datos de la ruta",
+    "facts": {
+      "length": "Longitud del recorrido",
+      "lengthValue": "≈ 6 km",
+      "roundTrip": "Ida y vuelta",
+      "roundTripValue": "≈ 12 km",
+      "corridor": "Corredor principal",
+      "corridorValue": "Avenida de la Salud",
+      "surface": "Superficie",
+      "surfaceValue": "Asfalto y acera",
+      "use": "Uso habitual",
+      "useValue": "Correr, ciclismo y patinaje"
+    },
+    "startEndTitle": "Inicio, final y puntos de acceso",
+    "startEnd": "El recorrido arranca en la entrada principal sobre la Av. Anacaona, al sur de Santo Domingo, y sigue la Avenida de la Salud a lo largo del acantilado. No es un circuito cerrado: puedes entrar y salir por varios accesos a lo largo de la Av. Anacaona, por lo que la distancia real depende de dónde comiences y termines.",
+    "walkCycleTitle": "Caminar vs. en bicicleta",
+    "walkCycle": "A pie, un tramo sencillo de la Avenida de la Salud ronda los 6 km de ida. En bicicleta, lo habitual es completar el recorrido de ida y vuelta por la misma avenida, unos 12 km en total. Quienes patinan también comparten el corredor, así que mantén la derecha y respeta el flujo.",
+    "getThereTitle": "Cómo llegar al Mirador Sur",
+    "getThere": {
+      "airport": "Desde el Aeropuerto Internacional Las Américas (SDQ)",
+      "airportText": "Queda a unos 30–40 minutos en coche o taxi. Toma la autopista hacia Santo Domingo y dirígete a la Av. Anacaona, al sur de la ciudad.",
+      "center": "Desde el centro de Santo Domingo",
+      "centerText": "El parque está a pocos minutos en coche o aplicación de transporte desde la Zona Colonial y el Malecón. Indica «Mirador Sur» o «Av. Anacaona» en tu navegador.",
+      "car": "En coche",
+      "carText": "Hay zonas para estacionar en las calles cercanas a las entradas. Llega temprano los fines de semana, cuando la afluencia es mayor.",
+      "transit": "Transporte público",
+      "transitText": "Líneas de transporte público llegan cerca de la Av. Anacaona; baja en el tramo del parque y camina hasta la entrada más cercana."
+    },
+    "faqTitle": "Preguntas frecuentes sobre la ruta",
+    "faq": [
+      { "q": "¿Cuántos kilómetros tiene el recorrido del Mirador Sur?", "a": "El parque se extiende a lo largo de aproximadamente 6 km. Quienes corren o montan en bicicleta suelen completar el recorrido de ida y vuelta por la Avenida de la Salud, unos 12 km en total." },
+      { "q": "¿Dónde comienza la ruta?", "a": "Arranca en la entrada principal sobre la Av. Anacaona, al sur de Santo Domingo, y sigue la Avenida de la Salud. Puedes entrar por varios accesos a lo largo de la avenida." },
+      { "q": "¿Se puede recorrer en bicicleta?", "a": "Sí. La Avenida de la Salud es el corredor favorito de ciclistas, corredores y patinadores. El recorrido de ida y vuelta ronda los 12 km; lleva tu propia bicicleta o confirma opciones de alquiler en el lugar." },
+      { "q": "¿Cómo llegar al Mirador Sur en transporte público?", "a": "Líneas de transporte público llegan cerca de la Av. Anacaona; baja en el tramo del parque y camina hasta la entrada más cercana. En coche o aplicación de transporte, indica «Mirador Sur» o «Av. Anacaona»." }
+    ],
+    "backHome": "Volver al inicio"
+  },
+  "topicLink": {
+    "title": "Explora la ruta del parque",
+    "desc": "Longitud, inicio y cómo llegar a la Avenida de la Salud.",
+    "cta": "Ver ruta y kilómetros"
   }
 }

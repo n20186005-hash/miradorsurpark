@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Mirador Sur Park Santo Domingo: Hours, Dog Area & Biking Trail",
-    "description": "Visit Mirador Sur Park in Santo Domingo. Features a 6 km outdoor trail for biking, running, dog-friendly areas, picnic spots, and kids' playgrounds."
+    "title": "Mirador Sur Park, Santo Domingo | Hours, Trails & Map",
+    "description": "Plan your visit to Mirador Sur Park in Santo Domingo. Explore the walking and cycling route, location, visiting hours, free admission and park map."
   },
   "header": {
     "home": "Home",
@@ -14,7 +14,7 @@
     "activities": "Activities"
   },
   "hero": {
-    "title": "Mirador Del Sur Joaquín Balaguer Park (Santo Domingo)",
+    "title": "Mirador Sur Park (Santo Domingo)",
     "subtitle": "Mirador Sur · Santo Domingo, Dominican Republic",
     "rating": "4.7",
     "reviewCount": "19,352",
@@ -84,7 +84,7 @@
   "basicInfo": {
     "title": "Basic Information",
     "officialName": "Official Name",
-    "officialNameValue": "Mirador Del Sur Joaquín Balaguer Park (Mirador Sur)",
+    "officialNameValue": "Parque Mirador Sur Dr. Joaquín Balaguer (known as Mirador Sur)",
     "type": "Attraction Type",
     "typeValue": "Urban Park",
     "country": "Country",
@@ -106,17 +106,18 @@
     "trailLengthValue": "About 6 km (out-and-back route around 12 km)"
   },
   "hours": {
-    "title": "Opening Hours",
-    "outdoor": "Management Office (Gobernación)",
-    "outdoorTime": "Monday to Friday 08:00–17:00",
-    "lighthouse": "Weekends",
-    "summer": "Saturdays and Sundays",
-    "summerTime": "The office and some official services rest, but the park's green areas remain open as a public urban space",
-    "winter": "Recommended Visiting Time",
-    "winterTime": "Early morning or late afternoon, when the Avenida de la Salud is liveliest and the light is best",
-    "warning": "Important Notes",
-    "warningTime": "Mirador Sur is a large open urban park with free access. Always check current conditions before your visit",
-    "tip": "Daytime visits offer the best experience, especially at sunrise and sunset over the Caribbean"
+    "title": "Hours: park & administrative office",
+    "office": "Administrative office (Gobernación)",
+    "officeTime": "Monday to Friday, 08:00–17:00",
+    "officeNote": "Opening hours of the park administration. Some official services usually rest on weekends.",
+    "park": "Park green areas",
+    "parkTime": "Open as a public urban space",
+    "parkNote": "The exact opening hours of the green areas have not been independently verified. Visitors access the park as a public space; always confirm the day's conditions on site.",
+    "best": "Best time to visit",
+    "bestTime": "Early morning or at sunset, when the Avenida de la Salud is liveliest and the light over the Caribbean is best.",
+    "warning": "Important notes",
+    "warningTime": "Mirador Sur is an open urban park with free access. Always check current conditions before your visit.",
+    "tip": "Daytime visits offer the best experience, especially at sunrise and sunset over the Caribbean."
   },
   "tickets": {
     "title": "Important Information",
@@ -152,87 +153,41 @@
     "title": "Stunning Photos",
     "subtitle": "The Charm of Mirador Del Sur Joaquín Balaguer Park",
     "captions": [
-      "Park panoramic view",
-      "Green landscape",
-      "Recreational area",
-      "Park scenery",
-      "Natural landscape",
-      "Walking paths",
-      "City view",
-      "Park features",
-      "Leisure atmosphere",
-      "Green space",
-      "Park culture",
-      "Full park view",
-      "Leisure style",
-      "Natural traces",
-      "Cultural landscape",
-      "Natural scenery",
-      "Park landscape",
-      "Recreational facilities",
-      "Green environment",
-      "Park beauty",
-      "Urban park",
-      "Leisure space",
-      "Natural style"
+      "Panoramic view of Mirador Sur Park over the Caribbean",
+      "Avenida de la Salud: running and cycling path",
+      "Picnic lawn in the park",
+      "Limestone cliffs above the Caribbean Sea",
+      "Natural coastal scenery of southern Santo Domingo",
+      "Walking trails along the cliff top",
+      "View of Santo Domingo city from the park",
+      "Open-air recreation area",
+      "Local runners and cyclists on the path",
+      "Urban green space at Mirador Sur",
+      "Community gathering in the park",
+      "Full view of Mirador Sur and the Caribbean",
+      "Outdoor lifestyle in Santo Domingo",
+      "Natural vegetation trails in the park",
+      "Dominican coastal culture by the sea",
+      "Natural hillside landscape of the park",
+      "Park view over the coastline",
+      "Recreational facilities by the cliff",
+      "Green surroundings of Mirador Sur",
+      "Urban park beauty at sunset",
+      "Urban park with open Caribbean views",
+      "Family recreation space",
+      "Natural coastal style of Santo Domingo"
     ],
     "viewAll": "View more photos on Google Maps",
     "showAllPhotos": "Show All Photos"
   },
   "reviews": {
     "title": "Visitor Reviews",
-    "declaration": "Review information can be viewed via Google Maps (external link).",
-    "moreReviews": "View More Reviews on Google Maps",
-    "items": [
-      {
-        "name": "Carlos Rivera",
-        "date": "2 months ago",
-        "rating": 5,
-        "text": "A place full of natural beauty in the city. The park's greenery is beautiful, highly recommended for all tourists who love leisure walks."
-      },
-      {
-        "name": "María González",
-        "date": "3 weeks ago",
-        "rating": 5,
-        "text": "Amazing urban park. The environment is very beautiful. This is an important public recreational space in Santo Domingo."
-      },
-      {
-        "name": "Juan Pérez",
-        "date": "1 month ago",
-        "rating": 4,
-        "text": "Very interesting place to get close to nature and city life. Daytime visits recommended when the light is best."
-      },
-      {
-        "name": "Ana Torres",
-        "date": "Over 6 months ago",
-        "rating": 5,
-        "text": "An important part of Santo Domingo's urban life. The park's scenery is touching, a must-visit place in the city."
-      },
-      {
-        "name": "Roberto Silva",
-        "date": "2 years ago",
-        "rating": 4,
-        "text": "Great urban park experience. The greenery is wonderful, and there are many city landscapes nearby."
-      },
-      {
-        "name": "Sofía Méndez",
-        "date": "Over 6 months ago",
-        "rating": 5,
-        "text": "Beautiful park, full of the charm of Dominican cities. The scenery is unforgettable, definitely worth a visit."
-      },
-      {
-        "name": "Miguel Herrera",
-        "date": "3 months ago",
-        "rating": 4,
-        "text": "Interesting urban park. Experience local life up close, recommend protecting the environment."
-      },
-      {
-        "name": "Laura Vargas",
-        "date": "1 month ago",
-        "rating": 5,
-        "text": "Urban gem of Santo Domingo. This park is an important place to understand Dominican urban culture, definitely worth experiencing."
-      }
-    ]
+    "declaration": "We show only the verified aggregate rating from Google Maps. We do not publish made-up individual reviews; real visitor experiences are on the official listing.",
+    "snapshotLabel": "Aggregate rating",
+    "snapshotNote": "Individual visitor reviews are available on Google Maps. This site reflects only the aggregate rating, checked in October 2026.",
+    "source": "Google Maps",
+    "verified": "Verified October 2026",
+    "moreReviews": "View reviews on Google Maps"
   },
   "mapSection": {
     "title": "Location & Map",
@@ -545,8 +500,8 @@
     "rejectAll": "Reject All"
   },
   "officialManagement": {
-    "title": "About Mirador Del Sur Joaquín Balaguer Park",
-    "text": "Mirador Del Sur Joaquín Balaguer Park is a famous urban park in Santo Domingo, featuring beautiful green landscapes and rich recreational value. It is managed and maintained by the Santo Domingo National District City Hall."
+    "title": "About Parque Mirador Sur",
+    "text": "Parque Mirador Sur Dr. Joaquín Balaguer (popularly known as Mirador Sur) is a famous urban park in Santo Domingo, featuring beautiful green landscapes and rich recreational value. In September 2026, the Santo Domingo National District City Hall officially inaugurated it under that name. It is managed and maintained by the City Hall."
   },
   "historyTimeline": {
     "title": "Historical Timeline",
@@ -568,6 +523,12 @@
         "title": "21st Century: Urban Landmark",
         "plaque": "Urban Identity (Public Space)",
         "description": "Entering the 21st century, with its beautiful environment and convenient location, it has attracted more tourists and become an important urban public space in Santo Domingo."
+      },
+      {
+        "year": "2026",
+        "title": "2026: Official municipal name",
+        "plaque": "Institutional recognition",
+        "description": "In September 2026, the Santo Domingo National District City Hall officially inaugurated the park under the name Parque Mirador Sur Dr. Joaquín Balaguer, reaffirming its role as a public space of the capital."
       }
     ],
     "guideTitle": "Visitor Guide Tip",
@@ -594,5 +555,54 @@
         "tip": "Bring a picnic blanket and take your rubbish with you."
       }
     ]
+  },
+  "recorrido": {
+    "metaTitle": "Mirador Sur 6 km Route: length, start & how to get there",
+    "metaDescription": "Everything about the Mirador Sur route in Santo Domingo: the 6 km Avenida de la Salud corridor, entry points, walking vs cycling, and how to get there.",
+    "homeLabel": "Home",
+    "heroTitle": "Mirador Sur Route & Kilometres",
+    "heroSubtitle": "The Avenida de la Salud corridor, step by step",
+    "intro": "The main route through Mirador Sur is the Avenida de la Salud, a central corridor of roughly 6 km that runs the length of the park. Local runners, cyclists and skaters use it daily, especially at sunrise and sunset. Here is its length, where it starts, and how to get there.",
+    "factsTitle": "Route facts",
+    "facts": {
+      "length": "Route length",
+      "lengthValue": "About 6 km",
+      "roundTrip": "Out and back",
+      "roundTripValue": "About 12 km",
+      "corridor": "Main corridor",
+      "corridorValue": "Avenida de la Salud",
+      "surface": "Surface",
+      "surfaceValue": "Pavement and sidewalk",
+      "use": "Typical use",
+      "useValue": "Running, cycling, skating"
+    },
+    "startEndTitle": "Start, finish & access points",
+    "startEnd": "The route begins at the main entrance on Av. Anacaona, south of Santo Domingo, and follows the Avenida de la Salud along the cliff. It is not a closed loop: you can enter and exit at several access points along Av. Anacaona, so the distance you cover depends on where you start and finish.",
+    "walkCycleTitle": "Walking vs. cycling",
+    "walkCycle": "On foot, a single stretch of the Avenida de la Salud is about 6 km one way. By bike, the usual routine is an out-and-back along the same avenue, around 12 km in total. Skaters share the corridor too, so keep right and respect the flow.",
+    "getThereTitle": "How to get to Mirador Sur",
+    "getThere": {
+      "airport": "From Las Américas International Airport (SDQ)",
+      "airportText": "About 30–40 minutes by car or taxi. Take the highway toward Santo Domingo and head to Av. Anacaona, south of the city.",
+      "center": "From downtown Santo Domingo",
+      "centerText": "The park is a few minutes by car or ride-share from the Zona Colonial and the Malecón. Enter “Mirador Sur” or “Av. Anacaona” in your navigation app.",
+      "car": "By car",
+      "carText": "Street parking is available near the entrances. Arrive early on weekends, when attendance is highest.",
+      "transit": "Public transport",
+      "transitText": "Public transport lines stop near Av. Anacaona; get off along the park stretch and walk to the nearest entrance."
+    },
+    "faqTitle": "Frequently asked questions about the route",
+    "faq": [
+      { "q": "How many kilometres is the Mirador Sur route?", "a": "The park stretches for approximately 6 km. Runners and cyclists usually complete an out-and-back route along the Avenida de la Salud, around 12 km in total." },
+      { "q": "Where does the route start?", "a": "It starts at the main entrance on Av. Anacaona, south of Santo Domingo, and follows the Avenida de la Salud. You can enter at several access points along the avenue." },
+      { "q": "Can you do it by bike?", "a": "Yes. The Avenida de la Salud is the favourite corridor for cyclists, runners and skaters. The out-and-back is about 12 km; bring your own bike or confirm rental options on site." },
+      { "q": "How do I get to Mirador Sur by public transport?", "a": "Public transport lines stop near Av. Anacaona; get off along the park stretch and walk to the nearest entrance. By car or ride-share, enter “Mirador Sur” or “Av. Anacaona”." }
+    ],
+    "backHome": "Back to home"
+  },
+  "topicLink": {
+    "title": "Explore the park route",
+    "desc": "Length, start point and how to reach the Avenida de la Salud.",
+    "cta": "View route & kilometres"
   }
 }

@@ -84,7 +84,7 @@
   "basicInfo": {
     "title": "核心标签 (Quick Facts)",
     "officialName": "正式名称",
-    "officialNameValue": "Mirador Del Sur Joaquín Balaguer Park（Mirador Sur）",
+    "officialNameValue": "Parque Mirador Sur Dr. Joaquín Balaguer（简称 Mirador Sur）",
     "type": "景点类型",
     "typeValue": "城市公园 / 自然休闲区",
     "country": "国家",
@@ -106,17 +106,18 @@
     "trailLengthValue": "约 6 公里（往返全程约 12 公里）"
   },
   "hours": {
-    "title": "开放时间与游览建议 (Visitor Info)",
-    "outdoor": "官方管理处",
-    "outdoorTime": "周一至周五：08:00 – 17:00",
-    "lighthouse": "休息日",
-    "summer": "周六及周日",
-    "summerTime": "管理处及部分官方服务设施休息",
-    "winter": "游览提示",
-    "winterTime": "作为大型开放式城市空间，公园依然可以享受自然绿地",
-    "warning": "💡 本地人贴士 (Local Insider Tip)",
-    "warningTime": "虽然谷歌地图显示的官方营业时间在周末关闭且仅限白天，但 Mirador Sur 作为一个大型开放式城市空间，其著名的“健康大道”（Avenida de la Salud）在清晨和周末依然是当地市民跑步、骑行和遛狗的黄金地段。如果您计划在周末前往，依然可以享受公园的自然绿地，但请注意周边官方服务设施可能暂停营运。",
-    "tip": "清晨和傍晚是游览的最佳时段，尤其是漫步高台步道欣赏海景。"
+    "title": "开放时间：公园与管理处 (Hours: park & office)",
+    "office": "官方管理处 (Gobernación)",
+    "officeTime": "周一至周五：08:00 – 17:00",
+    "officeNote": "公园管理处的办公时间；部分官方服务设施通常在周末休息。",
+    "park": "公园绿地区域",
+    "parkTime": "作为城市公共空间开放",
+    "parkNote": "绿地区域的准确开放时间尚未经独立核实。游客以公共空间形式进入公园，请务必在到访当天现场确认实际状况。",
+    "best": "最佳游览时段",
+    "bestTime": "清晨或日落时分，健康大道（Avenida de la Salud）最为热闹，加勒比海上的光线也最迷人。",
+    "warning": "重要提示",
+    "warningTime": "Mirador Sur 是一座开放式城市公园，免费向公众开放。出行前请务必确认最新情况。",
+    "tip": "白天游览体验最佳，尤其是清晨与黄昏时分俯瞰海景。"
   },
   "tickets": {
     "title": "注意事项",
@@ -152,87 +153,41 @@
     "title": "精彩照片",
     "subtitle": "Mirador Del Sur Joaquín Balaguer Park 的魅力风光",
     "captions": [
-      "Mirador Del Sur Joaquín Balaguer Park（Mirador Sur）主景",
-      "绿化景观",
-      "休闲区域",
-      "公园风貌",
-      "自然景观",
-      "步行小径",
-      "城市风光",
-      "公园特色",
-      "休闲氛围",
-      "绿色空间",
-      "公园文化",
-      "全貌景色",
-      "休闲风格",
-      "自然痕迹",
-      "文化景观",
-      "自然风光",
-      "公园景观",
-      "休闲设施",
-      "绿色环境",
-      "公园美景",
-      "城市公园",
-      "休闲空间",
-      "自然风貌"
+      "Mirador Sur 公园俯瞰加勒比海的全景",
+      "健康大道（Avenida de la Salud）：跑步与骑行道",
+      "公园草地野餐区",
+      "俯瞰加勒比海的石灰岩悬崖",
+      "圣多明戈南部的自然海岸风光",
+      "悬崖顶部的步行小径",
+      "从公园眺望圣多明戈市区",
+      "户外休闲活动区",
+      "当地跑步与骑行爱好者的日常",
+      "Mirador Sur 的城市绿地",
+      "公园里的社区聚会",
+      "Mirador Sur 与加勒比海的全景",
+      "圣多明戈的户外生活方式",
+      "公园内的自然植被小径",
+      "海滨的多米尼加文化风情",
+      "公园山丘的自然景观",
+      "俯瞰海岸线的公园景色",
+      "悬崖边的休闲设施",
+      "Mirador Sur 的绿意环境",
+      "黄昏时分的城市公园美景",
+      "拥有开阔加勒比海景的城市公园",
+      "家庭休闲空间",
+      "圣多明戈的自然海岸风貌"
     ],
     "viewAll": "在 Google Maps 查看更多照片",
     "showAllPhotos": "显示全部照片"
   },
   "reviews": {
     "title": "游客评价",
-    "declaration": "评价信息可透过 Google Maps 查看（外部链接）。",
-    "moreReviews": "在 Google Maps 查看更多评价",
-    "items": [
-      {
-        "name": "Carlos Rivera",
-        "date": "2个月前",
-        "rating": 5,
-        "text": "一个充满自然美景的城市公园。公园的绿化非常漂亮，强烈推荐给所有喜欢休闲散步的游客。"
-      },
-      {
-        "name": "María González",
-        "date": "3周前",
-        "rating": 5,
-        "text": "令人惊叹的城市公园。环境非常优美，这里是圣多明戈重要的公共休闲空间。"
-      },
-      {
-        "name": "Juan Pérez",
-        "date": "1个月前",
-        "rating": 4,
-        "text": "非常有趣的地方，可以亲近自然和城市生活。建议白天前往，那时候光线最好。"
-      },
-      {
-        "name": "Ana Torres",
-        "date": "半年多前",
-        "rating": 5,
-        "text": "圣多明戈城市生活的重要组成部分。公园的景色令人感动，这里是当地必去的地方。"
-      },
-      {
-        "name": "Roberto Silva",
-        "date": "2年前",
-        "rating": 4,
-        "text": "很好的城市公园体验。绿化非常精彩，周边还有很多城市景观。"
-      },
-      {
-        "name": "Sofía Méndez",
-        "date": "半年多前",
-        "rating": 5,
-        "text": "美丽的公园，充满了多米尼加城市的魅力。景色令人难忘，一定要来体验。"
-      },
-      {
-        "name": "Miguel Herrera",
-        "date": "3个月前",
-        "rating": 4,
-        "text": "有趣的城市公园。可以近距离感受当地生活，建议保护环境。"
-      },
-      {
-        "name": "Laura Vargas",
-        "date": "1个月前",
-        "rating": 5,
-        "text": "圣多明戈的城市瑰宝。这个公园是了解多米尼加城市文化的重要场所，一定要来体验。"
-      }
-    ]
+    "declaration": "我们仅展示来自 Google Maps 的已核实综合评分，不发布虚构的逐条评价；真实游客体验请见官方 Google Maps 页面。",
+    "snapshotLabel": "综合评分",
+    "snapshotNote": "逐条游客评价可在 Google Maps 查看。本站点仅反映综合评分，已于 2026 年 10 月核实。",
+    "source": "Google Maps",
+    "verified": "已于 2026 年 10 月核实",
+    "moreReviews": "在 Google Maps 查看评价"
   },
   "mapSection": {
     "title": "地图位置",
@@ -545,8 +500,8 @@
     "rejectAll": "拒绝一切"
   },
   "officialManagement": {
-    "title": "关于 Mirador Del Sur Joaquín Balaguer Park",
-    "text": "Mirador Del Sur Joaquín Balaguer Park 是圣多明戈的著名城市公园，拥有优美的绿化景观和丰富的休闲价值，由圣多明戈国家特区市政府管理与运营维护。"
+    "title": "关于 Parque Mirador Sur",
+    "text": "Parque Mirador Sur Dr. Joaquín Balaguer（通称 Mirador Sur）是圣多明戈的著名城市公园，拥有优美的绿化景观和丰富的休闲价值。2026 年 9 月，圣多明戈国家特区市政厅正式以该名称为其揭牌，由市政厅管理与维护。"
   },
   "historyTimeline": {
     "title": "发展与地质特征",
@@ -568,6 +523,12 @@
         "title": "天然溶洞网络",
         "plaque": "自然与城市交融",
         "description": "公园地下隐藏着错综复杂的天然溶洞网络，部分洞穴甚至被改造成了极具特色的顶级餐厅，是体验多米尼加独特地形魅力的绝佳去处。"
+      },
+      {
+        "year": "2026",
+        "title": "2026 年：市政正式命名",
+        "plaque": "机构认可",
+        "description": "2026 年 9 月，圣多明戈国家特区市政厅正式以「Parque Mirador Sur Dr. Joaquín Balaguer」为名为此公园揭牌，确认其作为首都公共空间的重要地位。"
       }
     ],
     "guideTitle": "游客导览建议",
@@ -594,5 +555,54 @@
         "tip": "自带野餐垫，并随手带走垃圾，共同爱护公园。"
       }
     ]
+  },
+  "recorrido": {
+    "metaTitle": "Mirador Sur 6 公里路线：长度、起点与交通方式",
+    "metaDescription": "关于圣多明戈 Mirador Sur 路线的全部信息：约 6 公里的健康大道（Avenida de la Salud）步道、入口位置、步行与骑行区别，以及如何抵达。",
+    "homeLabel": "首页",
+    "heroTitle": "Mirador Sur 的路线与公里数",
+    "heroSubtitle": "健康大道（Avenida de la Salud）步道详解",
+    "intro": "Mirador Sur 的主要路线是贯穿公园的健康大道（Avenida de la Salud），这条中央步道长约 6 公里。当地跑步、骑行与轮滑爱好者每天都会使用，尤其在清晨与黄昏。以下说明其长度、起点与抵达方式。",
+    "factsTitle": "路线数据",
+    "facts": {
+      "length": "路线长度",
+      "lengthValue": "约 6 公里",
+      "roundTrip": "往返距离",
+      "roundTripValue": "约 12 公里",
+      "corridor": "主要步道",
+      "corridorValue": "Avenida de la Salud（健康大道）",
+      "surface": "路面",
+      "surfaceValue": "沥青与步道",
+      "use": "常见用途",
+      "useValue": "跑步、骑行、轮滑"
+    },
+    "startEndTitle": "起点、终点与入口",
+    "startEnd": "路线始于圣多明戈南部 Av. Anacaona 的主入口，沿健康大道延伸至悬崖边。它并非闭合环线：你可从 Av. Anacaona 沿线的多个入口进出，因此实际路程取决于你的起止点。",
+    "walkCycleTitle": "步行 vs. 骑行",
+    "walkCycle": "步行时，健康大道单程约 6 公里。骑行则通常沿同一大道往返，总计约 12 公里。轮滑者也共用此步道，请靠右并礼让通行。",
+    "getThereTitle": "如何抵达 Mirador Sur",
+    "getThere": {
+      "airport": "从拉斯美洲国际机场（SDQ）",
+      "airportText": "驾车或打车约 30–40 分钟。沿高速公路前往圣多明戈，再前往城南的 Av. Anacaona。",
+      "center": "从圣多明戈市中心",
+      "centerText": "从殖民城（Zona Colonial）与滨海大道（Malecón）驾车或叫车仅需几分钟。在导航中输入「Mirador Sur」或「Av. Anacaona」即可。",
+      "car": "自驾",
+      "carText": "入口附近街道可停车。周末人流量大，建议尽早抵达。",
+      "transit": "公共交通",
+      "transitText": "多条公交线路停靠 Av. Anacaona 附近；在公园路段下车后步行至最近的入口。"
+    },
+    "faqTitle": "关于路线的常见问题",
+    "faq": [
+      { "q": "Mirador Sur 的路线有多少公里？", "a": "公园延伸约 6 公里。跑步与骑行者通常沿健康大道往返，总计约 12 公里。" },
+      { "q": "路线从哪里开始？", "a": "始于圣多明戈南部 Av. Anacaona 的主入口，沿健康大道延伸。你可从大道沿线的多个入口进入。" },
+      { "q": "可以骑自行车吗？", "a": "可以。健康大道是骑行、跑步与轮滑爱好者最爱的步道。往返约 12 公里；请自带自行车或现场确认租赁。" },
+      { "q": "如何搭乘公共交通抵达 Mirador Sur？", "a": "多条公交线路停靠 Av. Anacaona 附近；在公园路段下车后步行至最近入口。自驾或叫车时，输入「Mirador Sur」或「Av. Anacaona」即可。" }
+    ],
+    "backHome": "返回首页"
+  },
+  "topicLink": {
+    "title": "探索公园路线",
+    "desc": "健康大道的长度、起点与抵达方式。",
+    "cta": "查看路线与公里数"
   }
 }

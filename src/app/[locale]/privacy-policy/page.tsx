@@ -8,7 +8,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const baseUrl = 'https://miradorsurpark.com';
+  const baseUrl = 'https://www.miradorsurpark.com';
   const zhUrl = `${baseUrl}/zh/privacy-policy`;
   const enUrl = `${baseUrl}/en/privacy-policy`;
   const esUrl = `${baseUrl}/es/privacy-policy`;
@@ -20,10 +20,11 @@ export async function generateMetadata({
       languages: {
         'zh': zhUrl,
         'en': enUrl,
-        'es': esUrl,
-        'x-default': zhUrl,
+        'es-DO': esUrl,
+        'x-default': esUrl,
       },
     },
+    robots: { index: false, follow: true },
   };
 }
 
