@@ -3,8 +3,7 @@
 import { useLocale, useTranslations } from 'next-intl';
 import { nearbyPath } from '@/data/nearby-path';
 import { nearbyCopy } from '@/data/nearby-copy';
-import type { Locale } from '@/i18n/routing';
-import { Link } from '@/i18n/routing';
+import { Link, type Locale } from '@/i18n/routing';
 
 export default function TopicLinks() {
   const t = useTranslations('topicLink');
@@ -31,9 +30,6 @@ export default function TopicLinks() {
             <p className="text-sm" style={{ color: 'var(--text-muted)' }}>
               {t('desc')}
             </p>
-            <a href={nearbyPath(locale)} className="inline-block mt-3 text-sm font-medium underline underline-offset-4" style={{ color: 'var(--accent)' }}>
-              {nearbyCopy[locale].title}
-            </a>
           </div>
           <Link
             href="/recorrido-kilometros"
@@ -57,6 +53,13 @@ export default function TopicLinks() {
               <polyline points="12 5 19 12 12 19" />
             </svg>
           </Link>
+        </div>
+        <div className="rounded-2xl p-6 sm:p-8 mt-6" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)', boxShadow: 'var(--card-shadow)' }}>
+          <h2 className="font-display text-xl sm:text-2xl font-semibold mb-2">{nearbyCopy[locale].title}</h2>
+          <p className="text-sm mb-3" style={{ color: 'var(--text-muted)' }}>{nearbyCopy[locale].description}</p>
+          <a href={nearbyPath(locale)} className="inline-block text-sm font-medium underline underline-offset-4" style={{ color: 'var(--accent)' }}>
+            {nearbyCopy[locale].directory}
+          </a>
         </div>
       </div>
     </section>

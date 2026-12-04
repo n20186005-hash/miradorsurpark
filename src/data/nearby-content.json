@@ -1,0 +1,496 @@
+{
+  "parque-iberoamerica": {
+    "next": "palacio-de-bellas-artes",
+    "history": {
+      "es": "Los senderos del antiguo zoológico conectan las áreas de descanso con el anfiteatro Nuryn Sanlley; el relieve y la sombra cambian al bajar hacia las gradas.",
+      "en": "Paths through the former zoo connect the resting areas to the Nuryn Sanlley amphitheatre; the slope and shade change as you descend towards the seats.",
+      "zh": "原动物园的步道如今串起休憩区与努林·桑莱剧场，往看台下行时可留意地势和树荫的变化。"
+    },
+    "camera": {
+      "es": "Encuadra las gradas y el arbolado desde el sendero superior.",
+      "en": "Frame the seats and trees together from the upper path.",
+      "zh": "从上方步道把阶梯看台与树冠一起收入画面。"
+    }
+  },
+  "jardin-botanico": {
+    "next": "zoologico-nacional",
+    "history": {
+      "es": "El jardín lleva el nombre del botánico Rafael María Moscoso. Sus colecciones de plantas y el jardín japonés permiten comparar formas distintas de organizar la vegetación.",
+      "en": "Named for botanist Rafael María Moscoso, the garden offers contrasting ways of arranging plants in its collections and Japanese garden.",
+      "zh": "植物园以植物学家拉斐尔·玛丽亚·莫斯科索命名。可对照植物收藏区和日式庭园的栽植方式。"
+    },
+    "camera": {
+      "es": "Busca un encuadre lateral del puente que incluya la orilla y su reflejo.",
+      "en": "Try a side view of the bridge with the bank and its reflection in frame.",
+      "zh": "从桥侧取景，将水岸和倒影一起拍进去。"
+    }
+  },
+  "zoologico-nacional": {
+    "next": "jardin-botanico",
+    "history": {
+      "es": "El parque zoológico se organiza en recintos: observa dónde se refugian los animales y lee cada panel antes de cambiar de zona.",
+      "en": "The zoo is organised into enclosures. Look for the animals’ sheltered areas and read each sign before moving on.",
+      "zh": "动物园按展区组织参观。每到一处先读标牌，再观察动物爱在哪些位置避阴。"
+    },
+    "camera": {
+      "es": "Fotografía desde la distancia permitida y utiliza el zoom para evitar acercarte al recinto.",
+      "en": "Photograph from the allowed viewing distance and use zoom for a closer frame.",
+      "zh": "在规定的观赏位置拍摄，用变焦拉近画面。"
+    }
+  },
+  "palacio-de-bellas-artes": {
+    "next": "plaza-de-la-cultura",
+    "history": {
+      "es": "El palacio forma parte de la vida escénica de la capital. Su pórtico de columnas marca el paso de la avenida al recinto cultural.",
+      "en": "Part of the capital’s performing-arts scene, the palace uses a columned portico to mark the transition from avenue to cultural venue.",
+      "zh": "这座美术宫服务于首都的表演艺术，入口柱廊把繁忙大道与场馆内部连接起来。"
+    },
+    "camera": {
+      "es": "Desde el espacio público frente al acceso, centra el pórtico y deja sitio para las escalinatas.",
+      "en": "From the public approach, centre the portico and leave room for the steps.",
+      "zh": "站在入口前的公共区域，居中拍柱廊，下方留出阶梯。"
+    }
+  },
+  "plaza-de-la-cultura": {
+    "next": "museo-de-arte-moderno",
+    "history": {
+      "es": "La explanada articula museos y Teatro Nacional en un conjunto cultural. Ubicar las entradas antes de empezar evita cruzar de nuevo toda la plaza.",
+      "en": "A central esplanade links museums and the National Theatre. Locating the entrances first can save a second crossing of the plaza.",
+      "zh": "开阔的文化广场串联国家剧院与多座博物馆。先辨认入口，可少走一次横穿广场的回头路。"
+    },
+    "camera": {
+      "es": "Incluye la explanada en primer plano y una de las sedes como fondo, desde una zona peatonal.",
+      "en": "Frame the esplanade in the foreground and one of the venues behind it from the pedestrian area.",
+      "zh": "站在步行区域，以广场为前景、选一座场馆作背景。"
+    }
+  },
+  "museo-del-hombre-dominicano": {
+    "next": "museo-de-historia-natural",
+    "history": {
+      "es": "Las colecciones arqueológicas y etnográficas muestran cómo se estudia la vida de los pueblos de la isla a través de objetos cotidianos.",
+      "en": "Archaeological and ethnographic collections show how everyday objects help researchers understand the island’s peoples.",
+      "zh": "考古与民族志展藏通过日常器物，呈现研究者如何了解岛上不同人群的生活。"
+    },
+    "camera": {
+      "es": "En las salas que permitan fotos, incluye el rótulo junto a la pieza para recordar su contexto.",
+      "en": "Where photography is permitted, include the object’s label to keep its context.",
+      "zh": "在允许拍照的展厅，把展签与展品一起拍下来。"
+    }
+  },
+  "museo-de-arte-moderno": {
+    "next": "museo-del-hombre-dominicano",
+    "history": {
+      "es": "Las exposiciones permiten seguir distintos lenguajes del arte dominicano; compara formatos y materiales antes de mirar las fechas.",
+      "en": "The exhibitions trace different approaches in Dominican art. Compare formats and materials before looking at the dates.",
+      "zh": "展览呈现多米尼加艺术的不同表达。可先比较作品的大小与媒材，再看创作年份。"
+    },
+    "camera": {
+      "es": "Usa la fachada como foto de referencia y sigue las reglas de cada sala para el interior.",
+      "en": "Use the façade as a reference shot and follow each gallery’s rules indoors.",
+      "zh": "用外立面拍一张到访照片，室内按各展厅规定拍摄。"
+    }
+  },
+  "museo-de-historia-natural": {
+    "next": "museo-del-hombre-dominicano",
+    "history": {
+      "es": "Las salas ponen en relación la geología y la biodiversidad de La Española. Las vitrinas de muestras ayudan a comparar formas y tamaños.",
+      "en": "The galleries connect Hispaniola’s geology and biodiversity. Specimen displays make it easier to compare shapes and sizes.",
+      "zh": "展厅把伊斯帕尼奥拉岛的地质与生物多样性联系起来，标本柜适合比较不同物种的形态与大小。"
+    },
+    "camera": {
+      "es": "Al fotografiar una vitrina autorizada, desplázate ligeramente a un lado para reducir los reflejos.",
+      "en": "For a permitted display shot, move slightly to one side to reduce glare.",
+      "zh": "允许拍展柜时，略站到侧面以减少玻璃反光。"
+    }
+  },
+  "museo-de-historia-y-geografia": {
+    "next": "museo-del-hombre-dominicano",
+    "history": {
+      "es": "El museo enlaza documentos y piezas con episodios de la historia nacional. Lee los mapas junto a sus fechas para situar los cambios territoriales.",
+      "en": "The museum ties documents and objects to Dominican history. Read maps alongside their dates to put territorial changes in context.",
+      "zh": "馆内用文献与实物串起国家历史。看地图时对应年代，有助理解疆域变化。"
+    },
+    "camera": {
+      "es": "Para conservar el contexto de un documento, incluye el encabezado de la vitrina cuando se permita fotografiar.",
+      "en": "Where photography is allowed, include the display heading to keep a document in context.",
+      "zh": "若允许拍照，把展柜标题与文献一起拍下，回看时容易理清背景。"
+    }
+  },
+  "faro-a-colon": {
+    "next": "parque-mirador-del-este",
+    "history": {
+      "es": "El monumento conmemorativo tiene planta de cruz y una silueta que se aprecia mejor desde lejos. Las salas interiores ofrecen una visita distinta del paseo exterior.",
+      "en": "The memorial’s cross-shaped plan and silhouette read best from a distance. Its galleries offer a different experience from the outdoor walk.",
+      "zh": "纪念建筑采用十字形平面，拉开距离更能看清轮廓。室内展厅与室外观赏各有侧重。"
+    },
+    "camera": {
+      "es": "Retrocede por la explanada pública para encuadrar el monumento sin cortar sus extremos.",
+      "en": "Step back across the public forecourt to avoid cropping the monument’s ends.",
+      "zh": "沿公共前庭后退取景，给建筑两端留足画幅。"
+    }
+  },
+  "los-tres-ojos": {
+    "next": "parque-mirador-del-este",
+    "history": {
+      "es": "Las lagunas ocupan cavidades de piedra caliza. Al descender cambian la luz y el ángulo desde el que se ven las paredes y el agua.",
+      "en": "The lagoons occupy limestone cavities. The light and angle on the water and rock walls change as you descend.",
+      "zh": "水潭位于石灰岩洞穴中，沿台阶下降时，潭面和洞壁的受光与视角都会变化。"
+    },
+    "camera": {
+      "es": "Desde un descanso habilitado, encuadra agua y roca sin detenerte en los escalones.",
+      "en": "Frame the water and rock from a designated landing, keeping the steps clear.",
+      "zh": "在可停留的平台把潭水与岩壁一并入镜，给台阶上的行人留出通道。"
+    }
+  },
+  "acuario-nacional": {
+    "next": "faro-a-colon",
+    "history": {
+      "es": "El túnel permite comparar cómo se ven los peces de frente, de lado y desde abajo, mientras las vitrinas acercan la observación de cada especie.",
+      "en": "The tunnel gives front, side and underside views of fish, while the tanks allow a closer look at individual species.",
+      "zh": "水下隧道可以从正面、侧面与下方观察鱼类，展缸则适合近看单个物种。"
+    },
+    "camera": {
+      "es": "Apaga el flash y espera a que el pez pase delante de una zona despejada del cristal.",
+      "en": "Turn flash off and wait for the fish to pass a clear part of the glass.",
+      "zh": "关闭闪光灯，等鱼游到玻璃前方视线开阔的位置再拍。"
+    }
+  },
+  "parque-colon": {
+    "next": "catedral-primada-de-america",
+    "history": {
+      "es": "La plaza reúne la estatua de Colón, la catedral y la entrada a El Conde. Sirve para leer cómo se conectan los espacios cívicos y religiosos de la Ciudad Colonial.",
+      "en": "The square brings together Columbus’s statue, the cathedral and the entrance to El Conde, showing how civic and religious spaces connect in the Colonial City.",
+      "zh": "广场把哥伦布雕像、大教堂和埃尔孔德街入口连在一起，可从这里看老城公共空间与宗教建筑的关系。"
+    },
+    "camera": {
+      "es": "Aléjate de la estatua hacia un borde de la plaza para incluir la catedral detrás.",
+      "en": "Move towards the edge of the square to frame the statue with the cathedral behind.",
+      "zh": "从雕像往广场边上退，试着把背后的大教堂一起拍入。"
+    }
+  },
+  "catedral-primada-de-america": {
+    "next": "parque-colon",
+    "history": {
+      "es": "La catedral forma parte del conjunto declarado Patrimonio Mundial. Desde fuera se aprecia la escala de la fábrica de piedra; al entrar, la nave y las capillas revelan el trazado interior.",
+      "en": "Part of the World Heritage site, the cathedral reveals the scale of its stonework from outside and its layout through the nave and chapels within.",
+      "zh": "大教堂属于世界遗产老城建筑群。外面可看石砌建筑的体量，入内再观察中殿与侧堂的空间布局。"
+    },
+    "camera": {
+      "es": "Desde el lado de la plaza, encuadra el muro de piedra junto a la actividad peatonal.",
+      "en": "From the square, frame the stone walls alongside pedestrian activity.",
+      "zh": "从广场一侧取景，把石墙和广场上的行人活动一起拍下来。"
+    }
+  },
+  "fortaleza-ozama": {
+    "next": "calle-las-damas",
+    "history": {
+      "es": "La fortaleza domina el acceso fluvial de la ciudad. La Torre del Homenaje y su relación con el patio ayudan a entender el carácter defensivo del conjunto.",
+      "en": "The fortress overlooks the river approach to the city. The Tower of Homage and courtyard show how the complex was organised for defence.",
+      "zh": "堡垒俯瞰城市的河道出入口。观察主塔和庭院的关系，就能看出整座建筑群的防御布局。"
+    },
+    "camera": {
+      "es": "Desde el patio, deja espacio alrededor de la torre para conservar su silueta.",
+      "en": "From the courtyard, leave space around the tower to show its silhouette.",
+      "zh": "在庭院拍主塔时，四周适当留白，保留塔楼的完整轮廓。"
+    }
+  },
+  "alcazar-de-colon": {
+    "next": "plaza-de-espana",
+    "history": {
+      "es": "La antigua residencia de Diego Colón y María de Toledo ocupa un borde de la plaza. Sus dos niveles de arcos definen el frente del palacio.",
+      "en": "The former residence of Diego Colón and María de Toledo stands at the edge of the square; two levels of arches define its front.",
+      "zh": "迭戈·哥伦布与玛丽亚·德托莱多的旧居坐落在广场边，两层拱廊构成最易辨认的正立面。"
+    },
+    "camera": {
+      "es": "Desde el otro lado de la explanada, mantén las líneas de las arcadas horizontales.",
+      "en": "From across the square, keep the arcades level in the frame.",
+      "zh": "从广场另一侧取景，把两层拱廊拍平。"
+    }
+  },
+  "museo-de-las-casas-reales": {
+    "next": "panteon-nacional",
+    "history": {
+      "es": "Los edificios alojaron funciones del gobierno colonial; el paso entre patios y salas ayuda a leer su distribución tras la conversión en museo.",
+      "en": "These buildings housed colonial government offices. Moving between courtyards and galleries helps reveal their layout after conversion into a museum.",
+      "zh": "这些建筑曾供殖民政府使用。博物馆的庭院与展厅仍能帮助辨认昔日官署的空间分布。"
+    },
+    "camera": {
+      "es": "Desde Las Damas, fotografía la esquina para incluir dos lados del volumen.",
+      "en": "From Las Damas, photograph the corner to show two sides of the building.",
+      "zh": "从贵妇街拍建筑转角，把两侧外墙纳入同一张照片。"
+    }
+  },
+  "panteon-nacional": {
+    "next": "museo-de-las-casas-reales",
+    "history": {
+      "es": "El mausoleo ocupa una antigua iglesia jesuita. Su nave conserva la escala de un templo mientras el uso actual explica el carácter solemne de la visita.",
+      "en": "The mausoleum occupies a former Jesuit church. The nave retains the scale of a religious building, while its current use lends the visit a solemn tone.",
+      "zh": "先贤祠由旧耶稣会教堂改造，中殿仍保留宗教建筑的尺度，如今的纪念用途为参观增添庄重感。"
+    },
+    "camera": {
+      "es": "Desde la acera de Las Damas, usa una toma vertical para mostrar portada y remate.",
+      "en": "From the Las Damas pavement, shoot vertically to include the entry and upper façade.",
+      "zh": "站在贵妇街人行道上竖拍，将大门和上部立面一起入镜。"
+    }
+  },
+  "calle-las-damas": {
+    "next": "fortaleza-ozama",
+    "history": {
+      "es": "La calle enlaza varias instituciones históricas junto al Ozama. Los cambios de alineación y de fachada se aprecian caminando entre la fortaleza y las Casas Reales.",
+      "en": "The street links historic institutions near the Ozama. Walking between the fortress and the Royal Houses reveals shifts in building lines and façades.",
+      "zh": "贵妇街串联奥萨马河边的多座历史机构。从堡垒走到王室官署，能看见不同建筑的退线和外墙变化。"
+    },
+    "camera": {
+      "es": "Encuadra la perspectiva de la calle desde un lateral, dejando paso a los peatones.",
+      "en": "Frame the street’s perspective from the side, leaving room for pedestrians.",
+      "zh": "从街边拍出街道的纵深，给路人留出走路空间。"
+    }
+  },
+  "plaza-de-espana": {
+    "next": "alcazar-de-colon",
+    "history": {
+      "es": "La explanada abre el tejido de calles coloniales frente al Alcázar. Su amplitud permite ver la relación entre la residencia, el pavimento y los portales.",
+      "en": "The esplanade opens up the fabric of colonial streets in front of the Alcázar and reveals the relationship between palace, paving and arcades.",
+      "zh": "西班牙广场在老城密集街巷中打开一片视野，可看清哥伦布宫、广场铺地和周边拱廊的关系。"
+    },
+    "camera": {
+      "es": "Encuadra el damero del pavimento desde un extremo como línea hacia el palacio.",
+      "en": "Use the paving’s pattern from one end of the square to lead the eye towards the palace.",
+      "zh": "从广场一端取景，用地面格纹把视线引向宫殿。"
+    }
+  },
+  "puerta-del-conde": {
+    "next": "parque-independencia",
+    "history": {
+      "es": "La puerta marca el paso de El Conde al recinto conmemorativo de la Independencia. Su arco de piedra se lee mejor al verlo desde ambos lados.",
+      "en": "The gate marks the transition from El Conde to the Independence memorial grounds. Its stone arch reads best from both sides.",
+      "zh": "孔德门连接埃尔孔德街与独立纪念区，从城门两侧对照能看清石拱构造。"
+    },
+    "camera": {
+      "es": "Colócate a un lado de El Conde y usa el arco para enmarcar lo que se ve al otro lado.",
+      "en": "Stand to one side of El Conde and use the arch to frame the view beyond.",
+      "zh": "站到埃尔孔德街一侧，将门洞当作画框拍摄另一侧的景物。"
+    }
+  },
+  "parque-independencia": {
+    "next": "puerta-del-conde",
+    "history": {
+      "es": "El parque articula dos hitos de la memoria nacional: la Puerta del Conde y el Altar de la Patria. El eje entre ambos marca el sentido ceremonial del paseo.",
+      "en": "The park links two landmarks of national remembrance: Puerta del Conde and the Altar of the Fatherland. The axis between them gives the walk its ceremonial character.",
+      "zh": "独立公园串联孔德门与祖国祭坛，两处国家纪念地标构成清晰的仪式中轴。"
+    },
+    "camera": {
+      "es": "Desde un lateral del paseo, usa las líneas del suelo para dirigir la mirada hacia el altar.",
+      "en": "From the side of the path, use the paving lines to lead the eye towards the altar.",
+      "zh": "从步道侧边取景，用地面铺装线条把视线引向祭坛。"
+    }
+  },
+  "puerta-de-la-misericordia": {
+    "next": "parque-independencia",
+    "history": {
+      "es": "El arco y el lienzo de muralla son parte de la memoria urbana de la independencia dominicana de 1844.",
+      "en": "The arch and surviving wall are part of the city’s memory of Dominican independence in 1844.",
+      "zh": "石拱和残存城墙见证了城市对 1844 年多米尼加独立事件的记忆。"
+    },
+    "camera": {
+      "es": "Desde la acera pública, incluye el muro contiguo para mostrar cómo se integra el arco.",
+      "en": "From the public pavement, include the adjoining wall to show how the arch fits into it.",
+      "zh": "从公共人行道把城门和相邻墙体一并拍下，呈现石拱与城墙的连接。"
+    }
+  },
+  "monasterio-de-san-francisco": {
+    "next": "hospital-san-nicolas-de-bari",
+    "history": {
+      "es": "Los restos del convento franciscano ocupan una pendiente en la cuadrícula colonial. El desnivel permite apreciar la altura de los muros que aún se conservan.",
+      "en": "The Franciscan monastery ruins occupy a slope in the colonial grid. The incline makes the height of the surviving walls easier to see.",
+      "zh": "方济各会修道院遗址坐落在殖民老城方格街网的坡地上，地势落差衬出残墙的高度。"
+    },
+    "camera": {
+      "es": "Desde Hostos, busca un ángulo bajo que conserve la pendiente y los arcos en el mismo cuadro.",
+      "en": "From Hostos, find a low angle that keeps the slope and arches in the same frame.",
+      "zh": "从奥斯托斯街低处取景，把坡度与拱券放在同一画面。"
+    }
+  },
+  "hospital-san-nicolas-de-bari": {
+    "next": "monasterio-de-san-francisco",
+    "history": {
+      "es": "El hospital figura entre las primeras instituciones de la Ciudad Colonial. Sus huecos y paños de muro conservan indicios de la distribución del edificio.",
+      "en": "The hospital was among the Colonial City’s early institutions. Its wall openings and masonry reveal traces of the building’s layout.",
+      "zh": "医院是殖民城区早期机构之一，遗留的门窗洞口和墙段还能看出部分旧建筑布局。"
+    },
+    "camera": {
+      "es": "Busca desde Hostos un punto donde las aberturas queden escalonadas en profundidad.",
+      "en": "From Hostos, find a view where the openings recede one behind another.",
+      "zh": "从奥斯托斯街找能依次拍进多排窗洞的角度。"
+    }
+  },
+  "convento-de-los-dominicos": {
+    "next": "casa-de-tostado",
+    "history": {
+      "es": "El conjunto dominico forma parte del paisaje religioso de la ciudad antigua. El relieve de la portada destaca dentro de la secuencia de fachadas de Padre Billini.",
+      "en": "The Dominican complex is part of the old city’s religious landscape. Its carved entrance stands out among the façades on Padre Billini.",
+      "zh": "多明我会建筑群是老城宗教景观的一部分。帕德雷比利尼街沿线，教堂入口的浮雕格外醒目。"
+    },
+    "camera": {
+      "es": "Desde el frente accesible, toma primero el conjunto y luego un detalle de la portada.",
+      "en": "From the public frontage, take a wide shot first, then a detail of the entrance.",
+      "zh": "在可停留的入口前方先拍整体，再单独取景拍门面浮雕。"
+    }
+  },
+  "iglesia-de-las-mercedes": {
+    "next": "monasterio-de-san-francisco",
+    "history": {
+      "es": "La iglesia introduce un volumen de piedra en la calle del mismo nombre. Compárala con las ruinas de San Francisco para ver dos estados distintos del patrimonio religioso.",
+      "en": "The stone church stands on the street of the same name. Compare it with the San Francisco ruins to see two different states of the city’s religious heritage.",
+      "zh": "慈悲圣母教堂的石砌体量立于同名街道。可与圣方济各修道院遗址对照，看老城宗教遗产的不同保存状态。"
+    },
+    "camera": {
+      "es": "Una toma vertical desde la acera permite incluir portada y parte superior del frente.",
+      "en": "A vertical frame from the pavement includes both the entrance and upper façade.",
+      "zh": "站在人行道竖拍，将入口及正立面的上方同时纳入画面。"
+    }
+  },
+  "casa-de-tostado": {
+    "next": "convento-de-los-dominicos",
+    "history": {
+      "es": "La casa muestra una escala doméstica dentro de la trama colonial. Su ventana geminada es una pista para mirar con detalle el frente de la vivienda.",
+      "en": "The house shows a domestic scale within the colonial street grid. Its paired window is a distinctive feature to look for on the façade.",
+      "zh": "托斯塔多故居展现了殖民老城里住宅建筑的尺度，外墙的双联窗是值得停下细看的细节。"
+    },
+    "camera": {
+      "es": "Desde la esquina pública, encuadra el volumen completo y toma después el detalle de la ventana.",
+      "en": "From the public corner, frame the whole house before taking a closer shot of the window.",
+      "zh": "从公共街角先拍完整建筑，再单独拍双联窗的细节。"
+    }
+  },
+  "museo-de-la-resistencia": {
+    "next": "puerta-del-conde",
+    "history": {
+      "es": "El museo reúne testimonios y documentos sobre la resistencia frente a la dictadura de Trujillo. Conviene seguir la cronología para situar a cada protagonista en su contexto.",
+      "en": "The museum gathers testimony and documents about resistance to the Trujillo dictatorship. Follow the chronology to understand each person in context.",
+      "zh": "馆内汇集反抗特鲁希略独裁统治的证词和档案，按时间线参观更容易理解各人物的处境。"
+    },
+    "camera": {
+      "es": "En las salas que permitan fotos, incluye el año del panel si quieres recordar la secuencia.",
+      "en": "Where photography is permitted, include the panel’s year as a reference for the sequence.",
+      "zh": "在允许拍照的展厅，把展板上的年代一起拍下，方便回顾时间线。"
+    }
+  },
+  "museo-del-ambar": {
+    "next": "parque-colon",
+    "history": {
+      "es": "El ámbar conserva inclusiones en resina fosilizada. Las piezas iluminadas permiten comparar cómo el color y la claridad revelan detalles diferentes.",
+      "en": "Amber preserves inclusions in fossilised resin. Illuminated pieces show how colour and clarity reveal different details.",
+      "zh": "琥珀是保存内含物的化石树脂。借助展柜灯光，可比较色泽和透明度不同的样本分别显出哪些细节。"
+    },
+    "camera": {
+      "es": "Si se permiten fotos, acerca el encuadre a una sola pieza y evita el reflejo frontal.",
+      "en": "If photos are permitted, frame one piece closely and avoid head-on glare.",
+      "zh": "如果允许拍照，选单块样本近拍，避开从正面照来的反光。"
+    }
+  },
+  "obelisco-macho": {
+    "next": "malecon-de-santo-domingo",
+    "history": {
+      "es": "El obelisco es un hito vertical situado entre la avenida costera y el Caribe. Desde el paseo se distingue su papel como referencia del Malecón.",
+      "en": "The obelisk is a vertical landmark beside the coastal avenue and the Caribbean. From the promenade it is easy to see how it anchors the waterfront skyline.",
+      "zh": "方尖碑立在滨海道路与加勒比海之间，从步道上能看出它在沿海天际线上的定位作用。"
+    },
+    "camera": {
+      "es": "Incluye una porción del mar desde el paseo, sin buscar el ángulo en la calzada.",
+      "en": "Include a strip of sea from the promenade and keep the shot off the roadway.",
+      "zh": "在滨海步道拍摄时留一线海景，始终站在人行空间取景。"
+    }
+  },
+  "palacio-nacional": {
+    "next": "palacio-de-bellas-artes",
+    "history": {
+      "es": "El Palacio Nacional es sede del Poder Ejecutivo. Su cúpula y su pórtico organizan una fachada de composición simétrica.",
+      "en": "The National Palace houses the executive branch. Its dome and portico anchor a symmetrical façade.",
+      "zh": "国家宫是行政部门办公地，圆顶和入口柱廊构成对称立面的视觉中心。"
+    },
+    "camera": {
+      "es": "Desde la vía pública, alinea la cúpula con el pórtico y deja libres los accesos.",
+      "en": "From the public street, align the dome and portico while keeping entrances clear.",
+      "zh": "在公共道路上让圆顶和柱廊对齐，给出入口留足通行空间。"
+    }
+  },
+  "estadio-quisqueya": {
+    "next": "plaza-de-la-cultura",
+    "history": {
+      "es": "El estadio forma parte de la historia del béisbol dominicano y recibe partidos de los clubes Licey y Escogido. La numeración de accesos orienta la llegada en días de juego.",
+      "en": "Part of Dominican baseball history, the stadium hosts Licey and Escogido games. Numbered entrances guide visitors on game days.",
+      "zh": "球场见证多米尼加棒球的发展，承办利塞与埃斯科希多的赛事。比赛日可按入口编号辨认进场位置。"
+    },
+    "camera": {
+      "es": "Desde la zona peatonal, incluye el nombre del estadio y deja espacio para la llegada de los aficionados.",
+      "en": "From the pedestrian area, include the stadium name and leave room in the frame for arriving fans.",
+      "zh": "从步行区把球场名称拍进去，也可留出一些画面给入场的球迷。"
+    }
+  },
+  "parque-mirador-del-este": {
+    "next": "faro-a-colon",
+    "history": {
+      "es": "Las zonas deportivas y los paseos arbolados muestran dos formas de usar el parque. Su ubicación permite enlazarlo con el Faro a Colón en una salida al este.",
+      "en": "Sports areas and tree-lined walks show two ways to use the park. Its location makes it easy to pair with the Columbus Lighthouse on an east-side outing.",
+      "zh": "运动设施与林荫步道呈现公园的两种用途。可把它与哥伦布灯塔排进同一趟东区行程。"
+    },
+    "camera": {
+      "es": "Usa la perspectiva de un sendero arbolado para mostrar la sombra y el recorrido.",
+      "en": "Use the perspective of a tree-lined path to show its shade and direction.",
+      "zh": "用林荫步道的纵深呈现树荫和游览走向。"
+    }
+  },
+  "malecon-de-santo-domingo": {
+    "next": "obelisco-macho",
+    "history": {
+      "es": "La avenida George Washington recorre el borde caribeño de la capital. El frente abierto al mar ofrece vistas distintas de las calles interiores de la Ciudad Colonial.",
+      "en": "Avenida George Washington follows the capital’s Caribbean edge. Its open seafront offers views distinct from the inland streets of the Colonial City.",
+      "zh": "乔治·华盛顿大道沿首都的加勒比海岸延伸，向海敞开的视野与殖民老城内部的街巷迥异。"
+    },
+    "camera": {
+      "es": "Busca desde una plaza una diagonal que combine pavimento, línea de costa y horizonte.",
+      "en": "From a plaza, frame a diagonal of paving, shoreline and horizon.",
+      "zh": "在海边广场找一条斜线，把铺地、岸线和海平线纳入同一画面。"
+    }
+  },
+  "plaza-de-la-bandera": {
+    "next": "parque-las-praderas",
+    "history": {
+      "es": "El arco y el despliegue de banderas convierten un cruce de grandes avenidas en un espacio de representación nacional.",
+      "en": "The arch and flags turn a major road junction into a national ceremonial landmark.",
+      "zh": "纪念拱门和成排旗杆使两条大道的交会处成为国家仪式地标。"
+    },
+    "camera": {
+      "es": "Desde un punto peatonal permitido, encuadra arco y banderas sin cruzar hacia la glorieta para tomar la foto.",
+      "en": "From a permitted pedestrian point, frame the arch and flags without crossing to the roundabout for the shot.",
+      "zh": "从开放的人行区域拍拱门和国旗，沿人行空间取景。"
+    }
+  },
+  "parque-nunez-de-caceres": {
+    "next": "parque-las-praderas",
+    "history": {
+      "es": "El agua estructura este parque urbano: siguiendo la orilla se aprecian los cambios entre bancos, vegetación y paseos.",
+      "en": "Water shapes this urban park. Following the edge reveals how benches, greenery and walking routes are arranged.",
+      "zh": "水面是这座城市公园布局的中心，沿水岸可看见长椅、绿化与步道如何交替分布。"
+    },
+    "camera": {
+      "es": "Desde el paseo, baja el encuadre para incluir el reflejo sin aproximarte al borde del agua.",
+      "en": "From the path, lower the frame to include the reflection while keeping back from the water’s edge.",
+      "zh": "从步道上压低取景画面拍倒影，与水边保持距离。"
+    }
+  },
+  "parque-las-praderas": {
+    "next": "parque-nunez-de-caceres",
+    "history": {
+      "es": "El parque combina senderos de barrio y espacios de juego. Sus recorridos cortos permiten alternar una vuelta bajo los árboles con una pausa en la zona recreativa.",
+      "en": "The park combines neighbourhood paths and play areas. Its short routes allow a loop under the trees and a break beside the recreation area.",
+      "zh": "公园融合社区步道与游乐空间。短路线适合先在树下走一圈，再到休闲区停留。"
+    },
+    "camera": {
+      "es": "Desde el sendero lateral, toma una vista amplia del arbolado y del área recreativa.",
+      "en": "From the side path, take a wide view of the greenery and recreation area.",
+      "zh": "从旁边的步道用广角拍林木与休闲区的整体布局。"
+    }
+  }
+}

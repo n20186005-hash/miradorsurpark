@@ -5,6 +5,7 @@ import { routing, type Locale } from '@/i18n/routing';
 import { baseUrl, mapsQuery, nearbyAlternates, nearbyPath, nearbyPlaces } from '@/data/nearby';
 import { nearbyCopy } from '@/data/nearby-copy';
 import { visitDetails } from '@/data/nearby-visit';
+import { editorialCopy, editorialDetails } from '@/data/nearby-editorial';
 import NearbyLayout, { nearbyCardStyle, nearbyHeading, nearbyLink, nearbyLinkStyle } from '@/components/NearbyLayout';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -50,10 +51,28 @@ export default async function NearbyDetail({ params }: Props) {
   const query = mapsQuery(place);
   const map = `https://www.google.com/maps/search/?api=1&query=${query}`;
   const directions = `https://www.google.com/maps/dir/?api=1&origin=Parque+Mirador+Sur+Santo+Domingo&destination=${query}`;
-  const group = nearbyPlaces.filter((entry) => entry.area === place.area);
-  const next = group[(group.findIndex((entry) => entry.slug === slug) + 1) % group.length];
+  const editorial = editorialCopy[locale];
+  const detail = editorialDetails[slug];
+  const next = getPlace(detail.next);
   const nextPath = nearbyPath(locale, next.slug);
+  const walkable = (place.area === 'old' && next.area === 'old')
+    || (place.address.startsWith('Plaza de la Cultura') && next.address.startsWith('Plaza de la Cultura'))
+    || (place.slug === 'plaza-de-la-cultura' && next.address.startsWith('Plaza de la Cultura'))
+    || place.slug === 'obelisco-macho';
+  const onward = `https://www.google.com/maps/dir/?api=1&origin=${query}&destination=${mapsQuery(next)}${walkable ? '&travelmode=walking' : ''}`;
+  const group = nearbyPlaces.filter((entry) => entry.area === place.area);
+  const related = group[(group.findIndex((entry) => entry.slug === slug) + 1) % group.length];
   const canonical = baseUrl + nearbyPath(locale, slug);
+  const nextLink = <a href={nextPath} className={nearbyLink} style={nearbyLinkStyle}>{next.name[locale]}</a>;
+  const questions = [...copy.questions.slice(0, 4), editorial.routeQuestion, editorial.cameraQuestion];
+  const answers = [
+    tip,
+    access,
+    area[1],
+    <a key="map" href={map} className={nearbyLink} style={nearbyLinkStyle}>{copy.reviewsLink}</a>,
+    nextLink,
+    detail.camera[locale],
+  ];
   const data = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -77,7 +96,7 @@ export default async function NearbyDetail({ params }: Props) {
         <a href={nearbyPath(locale)} className={nearbyLink} style={nearbyLinkStyle}>{copy.directory}</a>
         <h1 className="font-display text-3xl sm:text-5xl font-semibold mt-4 mb-3">{name}</h1>
         <p className="text-lg leading-relaxed mb-4">{guide}</p>
-        <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{copy.map}</a>
+        <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{editorial.map.replace('{name}', name)}</a>
       </div>
       {place.image && (
         <figure>
@@ -87,6 +106,21 @@ export default async function NearbyDetail({ params }: Props) {
           </figcaption>
         </figure>
       )}
+      <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
+        <h2 className={nearbyHeading}>{editorial.about}</h2>
+        <p className="leading-relaxed">{detail.history[locale]}</p>
+        {visit?.operator && (
+          <p className="mt-3">
+            <span className="font-semibold mr-2">{copy.operator}</span>
+            <a href={visit.website} className={nearbyLink} style={nearbyLinkStyle}>{visit.operator[locale]}</a>
+          </p>
+        )}
+        <div className="mt-5 border-t pt-5" style={{ borderColor: 'var(--border-color)' }}>
+          <h3 className="font-display text-xl font-semibold mb-2">{editorial.park}</h3>
+          <p className="leading-relaxed mb-2">{editorial.parkText}</p>
+          <a href="https://adn.gob.do/3442-2/" className={nearbyLink} style={nearbyLinkStyle}>{editorial.parkOffice}</a>
+        </div>
+      </section>
       <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
         <h2 className={nearbyHeading}>{copy.basics}</h2>
         <dl className="space-y-4">
@@ -103,14 +137,30 @@ export default async function NearbyDetail({ params }: Props) {
       <section>
         <h2 className={nearbyHeading}>{copy.transport}</h2>
         <p className="mb-3">{area[1]}</p>
-        <a href={directions} className={nearbyLink} style={nearbyLinkStyle}>{copy.directions}</a>
+        <a href={directions} className={nearbyLink} style={nearbyLinkStyle}>{editorial.directions.replace('{name}', name)}</a>
       </section>
       <section>
         <h2 className={nearbyHeading}>{copy.route}</h2>
         <ol className="list-decimal pl-6 space-y-2">
-          <li>{copy.first}</li><li>{guide}</li><li>{tip}</li>
-          <li>{copy.last} <a href={nextPath} className={nearbyLink} style={nearbyLinkStyle}>{next.name[locale]}</a></li>
+          <li>{copy.first} <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{editorial.map.replace('{name}', name)}</a></li>
+          <li>{tip}</li>
+          <li>
+            {copy.last} {nextLink}
+            <a href={onward} className={`block mt-1 ${nearbyLink}`} style={nearbyLinkStyle}>
+              {(walkable ? editorial.walk : editorial.onward).replace('{name}', next.name[locale])}
+            </a>
+          </li>
         </ol>
+        {related.slug !== next.slug && (
+          <p className="mt-4">
+            <span className="mr-2">{copy.next}</span>
+            <a href={nearbyPath(locale, related.slug)} className={nearbyLink} style={nearbyLinkStyle}>{related.name[locale]}</a>
+          </p>
+        )}
+      </section>
+      <section>
+        <h2 className={nearbyHeading}>{editorial.camera}</h2>
+        <p>{detail.camera[locale]}</p>
       </section>
       <section>
         <h2 className={nearbyHeading}>{copy.reviews}</h2>
@@ -119,11 +169,10 @@ export default async function NearbyDetail({ params }: Props) {
       <section>
         <h2 className={nearbyHeading}>{copy.faq}</h2>
         <div className="space-y-3">
-          {[tip, access, area[1], <a key="map" href={map} className={nearbyLink} style={nearbyLinkStyle}>{copy.reviewsLink}</a>,
-            <a key="next" href={nextPath} className={nearbyLink} style={nearbyLinkStyle}>{next.name[locale]}</a>].map((answer, index) => (
-            <details key={copy.questions[index]} className="rounded-xl p-5" style={nearbyCardStyle}>
-              <summary className="cursor-pointer font-medium">{copy.questions[index]}</summary>
-              <div className="mt-2">{answer}</div>
+          {questions.map((question, index) => (
+            <details key={question} className="rounded-xl p-5" style={nearbyCardStyle}>
+              <summary className="cursor-pointer font-medium">{question}</summary>
+              <div className="mt-2">{answers[index]}</div>
             </details>
           ))}
         </div>
