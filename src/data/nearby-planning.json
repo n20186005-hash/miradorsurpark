@@ -1,0 +1,344 @@
+{
+  "parque-iberoamerica": {
+    "kind": "garden",
+    "minutes": "35–60",
+    "plan": {
+      "es": "Empieza por el acceso de Bolívar y guarda el anfiteatro para el final, así puedes volver por el sendero alto si vas con poco tiempo.",
+      "en": "Use the Bolívar entrance and leave the amphitheatre for last, so you can return along the upper path on a short visit.",
+      "zh": "从玻利瓦尔大道进园，把露天剧场留到后半程。时间紧可从上方步道折返。"
+    }
+  },
+  "jardin-botanico": {
+    "kind": "garden",
+    "minutes": "90–150",
+    "plan": {
+      "es": "Da prioridad al jardín japonés si dispones de una hora. Con más tiempo, combina el puente con un sector de colecciones y sus rótulos botánicos.",
+      "en": "Prioritise the Japanese garden if you have an hour. With more time, pair the bridge with one collection area and its plant labels.",
+      "zh": "只有一小时就优先逛日式庭园。时间宽裕时，拍完小桥再选一片植物收藏区细读标牌。"
+    }
+  },
+  "zoologico-nacional": {
+    "kind": "wildlife",
+    "minutes": "90–150",
+    "plan": {
+      "es": "Escoge con los niños los recintos que más les interesen antes de salir del acceso y deja un descanso entre ellos.",
+      "en": "Choose the enclosures your children most want to see at the entrance and plan a break between them.",
+      "zh": "在入口先和孩子选出最想看的展区，中途安排一次休息。"
+    }
+  },
+  "palacio-de-bellas-artes": {
+    "kind": "performance",
+    "minutes": "15–25",
+    "plan": {
+      "es": "Para ver arquitectura basta una parada exterior. Si tienes entrada para una función, reserva aparte el tiempo de acceso y de la obra.",
+      "en": "An exterior stop is enough for the architecture. With a performance ticket, allow separate time for entry and the show itself.",
+      "zh": "看建筑外观安排短暂停留即可。若买票看演出，另留检票和演出时间。"
+    }
+  },
+  "plaza-de-la-cultura": {
+    "kind": "square",
+    "minutes": "20–35",
+    "plan": {
+      "es": "Localiza primero el Teatro Nacional y comprueba por qué lado queda el museo elegido antes de cruzar la explanada.",
+      "en": "Locate the National Theatre first and work out which side your museum is on before crossing the esplanade.",
+      "zh": "先用国家剧院辨认方向，确认所选博物馆在哪一侧，再穿过广场。"
+    }
+  },
+  "museo-del-hombre-dominicano": {
+    "kind": "museum",
+    "minutes": "45–75",
+    "plan": {
+      "es": "Empieza por las piezas taínas y reserva la segunda mitad para las salas etnográficas, con tiempo para leer las cartelas.",
+      "en": "Start with the Taíno objects and save the second half for the ethnography galleries, with time to read the labels.",
+      "zh": "先看泰诺藏品，后半程留给民族志展厅，挑几件器物细读展签。"
+    }
+  },
+  "museo-de-arte-moderno": {
+    "kind": "museum",
+    "minutes": "45–75",
+    "plan": {
+      "es": "Escoge una exposición y léela con calma antes de añadir una segunda. Si visitas con niños, comparen dos obras hechas con materiales distintos.",
+      "en": "Take your time with one exhibition before adding a second. With children, compare two works made of different materials.",
+      "zh": "先从容看完一展再决定是否加看第二展。带孩子时，可以找两件不同媒材的作品对照。"
+    }
+  },
+  "museo-de-historia-natural": {
+    "kind": "museum",
+    "minutes": "60–90",
+    "plan": {
+      "es": "Con niños, alterna vitrinas y esqueletos. Si te interesa el planetario, organiza las demás salas alrededor de la función.",
+      "en": "With children, alternate between specimen displays and skeletons. If visiting the planetarium, plan the other galleries around the show.",
+      "zh": "带孩子可交替看展柜和骨架。想看天文馆时，先选好场次再排其他展厅。"
+    }
+  },
+  "museo-de-historia-y-geografia": {
+    "kind": "museum",
+    "minutes": "45–75",
+    "plan": {
+      "es": "Elige un periodo o un mapa como punto de partida y úsalo para seguir el orden de los documentos.",
+      "en": "Choose a period or map as a starting point and use it to follow the documents in order.",
+      "zh": "选一个年代或一幅地图作为起点，顺着它梳理展柜里的文献。"
+    }
+  },
+  "faro-a-colon": {
+    "kind": "museum",
+    "minutes": "45–75",
+    "plan": {
+      "es": "Reserva el primer tramo para ver la planta del monumento desde fuera y entra después a las salas si quieres ampliar la visita.",
+      "en": "Start outside to take in the monument’s layout, then add the galleries if you want a longer visit.",
+      "zh": "先在室外拉开距离看清整体布局，想延长行程再进展厅。"
+    }
+  },
+  "los-tres-ojos": {
+    "kind": "cave",
+    "minutes": "60–90",
+    "plan": {
+      "es": "Deja el regreso por las escaleras dentro del tiempo de visita; con un grupo, acuerda un punto de encuentro arriba.",
+      "en": "Include the climb back in your visit time. If travelling as a group, agree on a meeting point above ground.",
+      "zh": "把爬台阶回程算进游览时间。多人同行，先在地面约好会合点。"
+    }
+  },
+  "acuario-nacional": {
+    "kind": "wildlife",
+    "minutes": "60–90",
+    "plan": {
+      "es": "Pasa por el túnel y elige después unas pocas vitrinas para comparar peces grandes y pequeños con los niños.",
+      "en": "Walk through the tunnel, then pick a few tanks so children can compare large and small fish.",
+      "zh": "先走水下隧道，再选几个展缸陪孩子对比不同大小的鱼。"
+    }
+  },
+  "parque-colon": {
+    "kind": "square",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Usa la estatua como punto de encuentro y reserva la visita interior a la catedral como una segunda parada.",
+      "en": "Use the statue as a meeting point and give the cathedral interior its own stop.",
+      "zh": "把雕像当作集合点，入内参观大教堂另留一段时间。"
+    }
+  },
+  "catedral-primada-de-america": {
+    "kind": "church",
+    "minutes": "30–50",
+    "plan": {
+      "es": "Mira la fachada desde la plaza antes de entrar y conserva tiempo para recorrer las capillas laterales sin prisa.",
+      "en": "See the façade from the square before entering and keep time for a slow look through the side chapels.",
+      "zh": "先在广场看外立面，再入内慢慢走过两侧小堂。"
+    }
+  },
+  "fortaleza-ozama": {
+    "kind": "museum",
+    "minutes": "45–75",
+    "plan": {
+      "es": "Organiza la visita alrededor del patio y la Torre del Homenaje. Si vas a seguir por Las Damas, deja tiempo para una pausa entre ambos recorridos.",
+      "en": "Build the visit around the courtyard and Tower of Homage. If continuing along Las Damas, allow for a break between the two stops.",
+      "zh": "把庭院和主塔作为主要停留点。接着走贵妇街的话，两段之间留出休息时间。"
+    }
+  },
+  "alcazar-de-colon": {
+    "kind": "museum",
+    "minutes": "30–60",
+    "plan": {
+      "es": "Separa el paseo por la plaza de la posible visita a las salas; la vista de las dos galerías se aprecia mejor desde la explanada.",
+      "en": "Plan the plaza and any indoor visit separately. The two arcades are best seen from the esplanade.",
+      "zh": "广场观景和入馆分开安排，两层拱廊在开阔的广场上看得最完整。"
+    }
+  },
+  "museo-de-las-casas-reales": {
+    "kind": "museum",
+    "minutes": "45–75",
+    "plan": {
+      "es": "Reparte el tiempo entre patios y salas para entender la distribución del antiguo edificio administrativo.",
+      "en": "Divide your time between courtyards and galleries to understand the former government building’s layout.",
+      "zh": "给庭院和展厅都留出时间，以便看清旧官署的布局。"
+    }
+  },
+  "panteon-nacional": {
+    "kind": "museum",
+    "minutes": "20–35",
+    "plan": {
+      "es": "Empieza por la nave central y guarda la vista de la fachada para el paseo por Las Damas antes de continuar.",
+      "en": "Start in the central nave and take time to see the façade from Las Damas before moving on.",
+      "zh": "先在中殿看空间布局，出来后在贵妇街看完整正面，再继续下一站。"
+    }
+  },
+  "calle-las-damas": {
+    "kind": "street",
+    "minutes": "20–40",
+    "plan": {
+      "es": "Recorre la calle en un solo sentido, desde la fortaleza hasta las Casas Reales, y guarda las entradas a museos como paradas aparte.",
+      "en": "Walk one way from the fortress to the Royal Houses and give each museum its own stop.",
+      "zh": "从堡垒一路走到王室官署，避免来回折返；要进馆参观时另留时间。"
+    }
+  },
+  "plaza-de-espana": {
+    "kind": "square",
+    "minutes": "20–35",
+    "plan": {
+      "es": "Cruza hasta el extremo opuesto al Alcázar para verlo completo y vuelve por el lado de los portales si necesitas sombra.",
+      "en": "Cross to the end opposite the Alcázar for the full view, then return by the arcades for shade.",
+      "zh": "走到哥伦布宫对面拍全景，想避晒就从有拱廊的一侧返回。"
+    }
+  },
+  "puerta-del-conde": {
+    "kind": "street",
+    "minutes": "10–20",
+    "plan": {
+      "es": "Mira el arco desde El Conde, cruza al parque y gira para comparar las dos caras de la puerta.",
+      "en": "View the arch from El Conde, cross into the park and turn around to compare the gate’s two sides.",
+      "zh": "从埃尔孔德街看拱门，穿过门进公园，再转身比较城门的两面。"
+    }
+  },
+  "parque-independencia": {
+    "kind": "garden",
+    "minutes": "20–35",
+    "plan": {
+      "es": "Empieza en la Puerta del Conde y sigue el eje hacia el Altar de la Patria antes de volver a la zona peatonal.",
+      "en": "Start at Puerta del Conde and follow the axis to the Altar of the Fatherland before returning to the pedestrian district.",
+      "zh": "从孔德门沿中轴走到祖国祭坛，再折回步行街区。"
+    }
+  },
+  "puerta-de-la-misericordia": {
+    "kind": "street",
+    "minutes": "10–20",
+    "plan": {
+      "es": "Detente en Palo Hincado para mirar arco y muralla; enlaza después con el Parque Independencia si sigues la ruta de 1844.",
+      "en": "Pause on Palo Hincado for the arch and wall, then continue to Independence Park if following the 1844 route.",
+      "zh": "在帕洛因卡多街看石拱和城墙。想继续追寻 1844 年独立史迹，可接着步行去独立公园。"
+    }
+  },
+  "monasterio-de-san-francisco": {
+    "kind": "ruin",
+    "minutes": "15–25",
+    "plan": {
+      "es": "Haz la primera parada en la parte baja de Hostos y aprovecha la pendiente para comparar las vistas desde la calle.",
+      "en": "Make your first stop on lower Hostos and use the slope to compare views from the street.",
+      "zh": "先停在奥斯托斯街坡下，沿斜坡比较从街面看遗址的不同角度。"
+    }
+  },
+  "hospital-san-nicolas-de-bari": {
+    "kind": "ruin",
+    "minutes": "10–20",
+    "plan": {
+      "es": "Recorre un tramo corto de Hostos para observar la sucesión de muros y vanos antes de subir hacia San Francisco.",
+      "en": "Walk a short stretch of Hostos for a sequence of walls and openings before heading uphill to San Francisco.",
+      "zh": "沿奥斯托斯街短走一段看残墙与洞口，再上坡去圣方济各修道院遗址。"
+    }
+  },
+  "convento-de-los-dominicos": {
+    "kind": "church",
+    "minutes": "20–35",
+    "plan": {
+      "es": "Dedica la primera parada a la portada de Padre Billini. Añade el interior fuera del horario de culto.",
+      "en": "Start with the entrance on Padre Billini and add the interior outside service times.",
+      "zh": "先看帕德雷比利尼街上的门面，入内参观安排在礼拜之外。"
+    }
+  },
+  "iglesia-de-las-mercedes": {
+    "kind": "church",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Empieza frente a la portada y recorre un tramo de la calle para ver cómo encaja la iglesia entre las otras fachadas.",
+      "en": "Start opposite the portal and walk along the street to see how the church sits among the neighbouring façades.",
+      "zh": "先站在门廊对面，再沿街走一段，看看教堂如何嵌在周边立面之间。"
+    }
+  },
+  "casa-de-tostado": {
+    "kind": "museum",
+    "minutes": "30–50",
+    "plan": {
+      "es": "Mira primero la ventana geminada desde la esquina, y dentro fíjate en la relación entre el patio y las habitaciones.",
+      "en": "Start with the paired window from the corner, then look at how the courtyard relates to the rooms inside.",
+      "zh": "从街角先找双联窗，入馆再留意庭院与各房间的关系。"
+    }
+  },
+  "museo-de-la-resistencia": {
+    "kind": "museum",
+    "minutes": "60–90",
+    "plan": {
+      "es": "Reserva tiempo para leer testimonios y sigue el orden cronológico de las salas sin encadenar otra entrada con hora fija.",
+      "en": "Allow time to read testimony and follow the galleries chronologically, keeping the next admission slot flexible.",
+      "zh": "留出阅读证词的时间，按年代走展厅，下一站尽量留出弹性。"
+    }
+  },
+  "museo-del-ambar": {
+    "kind": "museum",
+    "minutes": "25–45",
+    "plan": {
+      "es": "Elige tres piezas con distinta transparencia y compara sus inclusiones antes de continuar a otra vitrina.",
+      "en": "Choose three pieces of different clarity and compare their inclusions before moving to the next case.",
+      "zh": "选三块透明度不同的样本，对照内含物后再走到下一柜。"
+    }
+  },
+  "obelisco-macho": {
+    "kind": "street",
+    "minutes": "10–20",
+    "plan": {
+      "es": "Incluye el monumento en un paseo del Malecón y usa el espacio peatonal como punto de observación.",
+      "en": "Include the monument in a waterfront walk and use the pedestrian promenade as your viewing point.",
+      "zh": "把纪念碑排进滨海步行路线，在步道上停留观察。"
+    }
+  },
+  "palacio-nacional": {
+    "kind": "facade",
+    "minutes": "10–20",
+    "plan": {
+      "es": "Haz una parada breve de arquitectura y elige una vista de la cúpula desde la vía pública, dejando libres los accesos.",
+      "en": "Make a short architecture stop and find a view of the dome from the public street, keeping the entrances clear.",
+      "zh": "把国家宫当作短暂的建筑观察点，从公共人行区找圆顶视角，避开出入口。"
+    }
+  },
+  "estadio-quisqueya": {
+    "kind": "event",
+    "minutes": "20–35",
+    "plan": {
+      "es": "El tiempo sugerido corresponde a una parada exterior. Para un partido, calcula la entrada por tu puerta y reserva la sesión completa.",
+      "en": "The suggested time is for an exterior stop. For a game, allow for entry through your gate and set aside the whole session.",
+      "zh": "建议停留时间只对应场外参观。看比赛时按座区入口留出检票时间，另外安排整场比赛。"
+    }
+  },
+  "parque-mirador-del-este": {
+    "kind": "garden",
+    "minutes": "35–60",
+    "plan": {
+      "es": "Elige un circuito corto por los paseos antes de pasar a los recintos deportivos o enlazar con el Faro a Colón.",
+      "en": "Pick a short loop along the paths before exploring the sports areas or continuing to the Columbus Lighthouse.",
+      "zh": "先选一条短环线走步道，再去看运动区或前往哥伦布灯塔。"
+    }
+  },
+  "malecon-de-santo-domingo": {
+    "kind": "street",
+    "minutes": "30–60",
+    "plan": {
+      "es": "Escoge una plaza como comienzo y el Obelisco Macho como referencia para dar la vuelta o continuar.",
+      "en": "Choose one square as your starting point and Obelisco Macho as a landmark for turning back or continuing.",
+      "zh": "选一座广场作为起点，以滨海方尖碑作为折返或继续步行的地标。"
+    }
+  },
+  "plaza-de-la-bandera": {
+    "kind": "facade",
+    "minutes": "10–20",
+    "plan": {
+      "es": "Planifica una parada diurna y busca desde la acera un encuadre del arco antes de continuar en vehículo.",
+      "en": "Make a daylight stop and frame the arch from the pavement before continuing by vehicle.",
+      "zh": "白天短暂停留，从人行道找角度看纪念拱门，再乘车继续。"
+    }
+  },
+  "parque-nunez-de-caceres": {
+    "kind": "garden",
+    "minutes": "25–45",
+    "plan": {
+      "es": "Sigue la orilla hasta encontrar un banco a la sombra y vuelve por el mismo lado si prefieres acortar.",
+      "en": "Follow the shore to a shaded bench and return the same way if you want a shorter visit.",
+      "zh": "沿岸走到有树荫的长椅，想缩短行程就沿原路返回。"
+    }
+  },
+  "parque-las-praderas": {
+    "kind": "garden",
+    "minutes": "25–50",
+    "plan": {
+      "es": "Con niños, toma el área de juegos como punto de encuentro y añade el sendero sombreado antes de salir.",
+      "en": "With children, make the playground your meeting point and add the shaded path before leaving.",
+      "zh": "带孩子时把游乐区设为会合点，离开前再走一段林荫步道。"
+    }
+  }
+}

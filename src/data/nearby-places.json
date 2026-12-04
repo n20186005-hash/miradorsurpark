@@ -28,7 +28,7 @@
     "slug": "jardin-botanico",
     "area": "west",
     "type": "venue",
-    "address": "Av. República de Colombia, Santo Domingo",
+    "address": "Av. República de Colombia esq. Av. Los Próceres, Los Altos de Galá, Santo Domingo",
     "name": {
       "es": "Jardín Botánico Nacional Dr. Rafael María Moscoso",
       "en": "National Botanical Garden",
@@ -78,7 +78,7 @@
     "slug": "palacio-de-bellas-artes",
     "area": "west",
     "type": "venue",
-    "address": "Av. Máximo Gómez, Santo Domingo",
+    "address": "Av. Máximo Gómez esq. Av. Independencia, Santo Domingo",
     "name": {
       "es": "Palacio de Bellas Artes",
       "en": "Palace of Fine Arts",
@@ -128,7 +128,7 @@
     "slug": "museo-del-hombre-dominicano",
     "area": "west",
     "type": "venue",
-    "address": "Plaza de la Cultura, Santo Domingo",
+    "address": "Plaza de la Cultura, Av. Pedro Henríquez Ureña, Santo Domingo",
     "name": {
       "es": "Museo del Hombre Dominicano",
       "en": "Museum of the Dominican Man",
@@ -153,7 +153,7 @@
     "slug": "museo-de-arte-moderno",
     "area": "west",
     "type": "venue",
-    "address": "Plaza de la Cultura, Santo Domingo",
+    "address": "Plaza de la Cultura, Av. Pedro Henríquez Ureña, Santo Domingo",
     "name": {
       "es": "Museo de Arte Moderno",
       "en": "Museum of Modern Art",
@@ -178,7 +178,7 @@
     "slug": "museo-de-historia-natural",
     "area": "west",
     "type": "venue",
-    "address": "Plaza de la Cultura, Santo Domingo",
+    "address": "Plaza de la Cultura, Calle César Nicolás Penson, Santo Domingo",
     "name": {
       "es": "Museo Nacional de Historia Natural Eugenio de Jesús Marcano",
       "en": "National Museum of Natural History",
@@ -228,7 +228,7 @@
     "slug": "faro-a-colon",
     "area": "east",
     "type": "venue",
-    "address": "Santo Domingo Este",
+    "address": "Av. Mirador del Este, Santo Domingo Este",
     "name": {
       "es": "Faro a Colón",
       "en": "Columbus Lighthouse",
@@ -678,7 +678,7 @@
     "slug": "casa-de-tostado",
     "area": "old",
     "type": "venue",
-    "address": "Calle Arzobispo Meriño, Ciudad Colonial, Santo Domingo",
+    "address": "Calle Arzobispo Meriño esq. Calle Padre Billini, Ciudad Colonial, Santo Domingo",
     "name": {
       "es": "Casa de Tostado",
       "en": "Tostado House",
@@ -703,7 +703,7 @@
     "slug": "museo-de-la-resistencia",
     "area": "old",
     "type": "venue",
-    "address": "Calle Arzobispo Nouel, Ciudad Colonial, Santo Domingo",
+    "address": "Calle Arzobispo Nouel 210, Ciudad Colonial, Santo Domingo",
     "name": {
       "es": "Museo Memorial de la Resistencia Dominicana",
       "en": "Dominican Resistance Memorial Museum",
@@ -728,7 +728,7 @@
     "slug": "museo-del-ambar",
     "area": "old",
     "type": "venue",
-    "address": "Calle Arzobispo Meriño, Ciudad Colonial, Santo Domingo",
+    "address": "Calle Arzobispo Meriño 452 esq. Calle Restauración, Ciudad Colonial, Santo Domingo 10210",
     "name": {
       "es": "Museo del Ámbar Mundial",
       "en": "Amber World Museum",

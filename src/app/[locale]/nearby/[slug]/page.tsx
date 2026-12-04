@@ -5,6 +5,7 @@ import { routing, type Locale } from '@/i18n/routing';
 import { baseUrl, mapsQuery, nearbyAlternates, nearbyPath, nearbyPlaces } from '@/data/nearby';
 import { nearbyCopy } from '@/data/nearby-copy';
 import { visitDetails } from '@/data/nearby-visit';
+import { admissions, plans, practicalCopy } from '@/data/nearby-practical';
 import { editorialCopy, editorialDetails } from '@/data/nearby-editorial';
 import NearbyLayout, { nearbyCardStyle, nearbyHeading, nearbyLink, nearbyLinkStyle } from '@/components/NearbyLayout';
 
@@ -44,7 +45,15 @@ export default async function NearbyDetail({ params }: Props) {
   const copy = nearbyCopy[locale];
   const area = copy.areas[place.area as keyof typeof copy.areas];
   const visit = visitDetails[slug];
-  const access = visit?.hours?.[locale] ?? copy.types[place.type as keyof typeof copy.types];
+  const practical = practicalCopy[locale];
+  const plan = plans[slug];
+  const kind = plan.kind as keyof typeof practical.types;
+  const admission = admissions[slug];
+  const hours = admission?.hours?.[locale] ?? visit?.hours?.[locale] ?? practical.hoursByKind[kind];
+  const tickets = admission?.price?.[locale] ?? practical.priceByKind[kind];
+  const access = copy.types[place.type as keyof typeof copy.types];
+  const duration = `${plan.minutes} ${practical.minutes}`;
+  const lodging = practical.lodging[place.area as keyof typeof practical.lodging];
   const name = place.name[locale];
   const guide = place.guide[locale];
   const tip = place.tip[locale];
@@ -64,14 +73,18 @@ export default async function NearbyDetail({ params }: Props) {
   const related = group[(group.findIndex((entry) => entry.slug === slug) + 1) % group.length];
   const canonical = baseUrl + nearbyPath(locale, slug);
   const nextLink = <a href={nextPath} className={nearbyLink} style={nearbyLinkStyle}>{next.name[locale]}</a>;
-  const questions = [...copy.questions.slice(0, 4), editorial.routeQuestion, editorial.cameraQuestion];
+  const questions = [...copy.questions.slice(0, 4), editorial.routeQuestion, editorial.cameraQuestion,
+    practical.timingQuestion, practical.ticketQuestion, practical.lodgingQuestion];
   const answers = [
     tip,
-    access,
+    hours,
     area[1],
     <a key="map" href={map} className={nearbyLink} style={nearbyLinkStyle}>{copy.reviewsLink}</a>,
     nextLink,
     detail.camera[locale],
+    duration,
+    tickets,
+    lodging,
   ];
   const data = {
     '@context': 'https://schema.org',
@@ -95,8 +108,12 @@ export default async function NearbyDetail({ params }: Props) {
       <div>
         <a href={nearbyPath(locale)} className={nearbyLink} style={nearbyLinkStyle}>{copy.directory}</a>
         <h1 className="font-display text-3xl sm:text-5xl font-semibold mt-4 mb-3">{name}</h1>
-        <p className="text-lg leading-relaxed mb-4">{guide}</p>
-        <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{editorial.map.replace('{name}', name)}</a>
+        <p className="text-lg leading-relaxed mb-4">{practical.types[kind]} · {area[0]}</p>
+        <p className="mb-4">{hours}</p>
+        <div className="flex flex-wrap gap-x-5 gap-y-2">
+          <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{editorial.map.replace('{name}', name)}</a>
+          <a href="#visitor-reviews" className={nearbyLink} style={nearbyLinkStyle}>{copy.reviews}</a>
+        </div>
       </div>
       {place.image && (
         <figure>
@@ -121,10 +138,21 @@ export default async function NearbyDetail({ params }: Props) {
           <a href="https://adn.gob.do/3442-2/" className={nearbyLink} style={nearbyLinkStyle}>{editorial.parkOffice}</a>
         </div>
       </section>
+      <section>
+        <h2 className={nearbyHeading}>{practical.intro}</h2>
+        <p className="leading-relaxed">{guide}</p>
+      </section>
+      <section>
+        <h2 className={nearbyHeading}>{practical.advice}</h2>
+        <p className="leading-relaxed">{plan.plan[locale]}</p>
+      </section>
       <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
         <h2 className={nearbyHeading}>{copy.basics}</h2>
         <dl className="space-y-4">
-          <div><dt className="font-semibold">{copy.address}</dt><dd>{place.address}</dd></div>
+          <div><dt className="font-semibold">{copy.address}</dt><dd translate="no">{place.address}</dd></div>
+          <div><dt className="font-semibold">{practical.area}</dt><dd>{area[0]}</dd></div>
+          <div><dt className="font-semibold">{practical.kind}</dt><dd>{practical.types[kind]}</dd></div>
+          <div><dt className="font-semibold">{practical.duration}</dt><dd>{duration}</dd></div>
           <div><dt className="font-semibold">{copy.access}</dt><dd>{access}</dd></div>
           {visit && (
             <div>
@@ -135,15 +163,29 @@ export default async function NearbyDetail({ params }: Props) {
         </dl>
       </section>
       <section>
+        <h2 className={nearbyHeading}>{practical.hours}</h2>
+        <p>{hours}</p>
+      </section>
+      <section>
+        <h2 className={nearbyHeading}>{practical.tickets}</h2>
+        <p>{tickets}</p>
+        {admission && <a href={admission.source} className={`inline-block mt-2 ${nearbyLink}`} style={nearbyLinkStyle}>{practical.source}</a>}
+      </section>
+      <section>
         <h2 className={nearbyHeading}>{copy.transport}</h2>
         <p className="mb-3">{area[1]}</p>
         <a href={directions} className={nearbyLink} style={nearbyLinkStyle}>{editorial.directions.replace('{name}', name)}</a>
       </section>
       <section>
+        <h2 className={nearbyHeading}>{practical.experience}</h2>
+        <h3 className="font-display text-xl font-semibold mb-2">{practical.highlights}</h3>
+        <p>{tip}</p>
+      </section>
+      <section>
         <h2 className={nearbyHeading}>{copy.route}</h2>
         <ol className="list-decimal pl-6 space-y-2">
           <li>{copy.first} <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{editorial.map.replace('{name}', name)}</a></li>
-          <li>{tip}</li>
+          <li>{plan.plan[locale]}</li>
           <li>
             {copy.last} {nextLink}
             <a href={onward} className={`block mt-1 ${nearbyLink}`} style={nearbyLinkStyle}>
@@ -159,10 +201,18 @@ export default async function NearbyDetail({ params }: Props) {
         )}
       </section>
       <section>
+        <h2 className={nearbyHeading}>{practical.notice}</h2>
+        <p>{practical.rules[kind]}</p>
+      </section>
+      <section>
         <h2 className={nearbyHeading}>{editorial.camera}</h2>
         <p>{detail.camera[locale]}</p>
       </section>
       <section>
+        <h2 className={nearbyHeading}>{practical.stays}</h2>
+        <p>{lodging}</p>
+      </section>
+      <section id="visitor-reviews" className="scroll-mt-24">
         <h2 className={nearbyHeading}>{copy.reviews}</h2>
         <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{copy.reviewsLink}</a>
       </section>
@@ -176,6 +226,11 @@ export default async function NearbyDetail({ params }: Props) {
             </details>
           ))}
         </div>
+      </section>
+      <section>
+        <h2 className={nearbyHeading}>{practical.map}</h2>
+        <p className="mb-2" translate="no">{place.address}</p>
+        <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{editorial.map.replace('{name}', name)}</a>
       </section>
     </NearbyLayout>
   );
