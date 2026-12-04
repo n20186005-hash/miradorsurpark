@@ -1,0 +1,952 @@
+[
+  {
+    "slug": "parque-iberoamerica",
+    "area": "west",
+    "type": "park",
+    "address": "Av. Bolívar, Santo Domingo",
+    "name": {
+      "es": "Parque Iberoamérica",
+      "en": "Parque Iberoamérica",
+      "zh": "伊比利亚美洲公园"
+    },
+    "guide": {
+      "es": "Empieza en la avenida Bolívar y sigue los senderos arbolados del antiguo zoológico hasta el anfiteatro Nuryn Sanlley.",
+      "en": "Start on Avenida Bolívar and follow the former zoo’s tree-lined paths to the Nuryn Sanlley amphitheatre.",
+      "zh": "从玻利瓦尔大道进园，沿原动物园的林荫步道走到努林·桑莱露天剧场。"
+    },
+    "image": "/nearby/parque-iberoamerica.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/parque-iberoamerica",
+    "width": 1600,
+    "height": 1066,
+    "tip": {
+      "es": "Para una vuelta corta, toma el anfiteatro como punto de regreso a Bolívar. Si hay montaje en la explanada, conserva el recorrido por los senderos laterales.",
+      "en": "For a short loop, turn back towards Bolívar at the amphitheatre. If the esplanade is being set up for an event, stick to the side paths.",
+      "zh": "短程散步可走到露天剧场后折回玻利瓦尔大道。若广场在布置活动，就沿两侧步道走。"
+    }
+  },
+  {
+    "slug": "jardin-botanico",
+    "area": "west",
+    "type": "venue",
+    "address": "Av. República de Colombia, Santo Domingo",
+    "name": {
+      "es": "Jardín Botánico Nacional Dr. Rafael María Moscoso",
+      "en": "National Botanical Garden",
+      "zh": "国家植物园"
+    },
+    "guide": {
+      "es": "Reserva tiempo para el jardín japonés y su puente, y deja el herbario para una visita de investigación concertada.",
+      "en": "Allow time for the Japanese garden and its bridge, and arrange a separate research visit for the herbarium.",
+      "zh": "给日式庭园和小桥留出时间。若想查阅植物标本，另行安排研究参观。"
+    },
+    "image": "/nearby/jardin-botanico.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/jardin-botanico-nacional",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "Si vas principalmente por las plantas, haz una sola zona con calma y dedica tiempo a leer las etiquetas de las especies.",
+      "en": "If plants are your main interest, take one area slowly and spend time reading the species labels.",
+      "zh": "主要想看植物时，挑一个园区细逛，留时间读植物旁的物种标签。"
+    }
+  },
+  {
+    "slug": "zoologico-nacional",
+    "area": "west",
+    "type": "venue",
+    "address": "Av. La Isabela, Santo Domingo",
+    "name": {
+      "es": "Parque Zoológico Nacional",
+      "en": "National Zoo",
+      "zh": "国家动物园"
+    },
+    "guide": {
+      "es": "Empieza en el acceso de La Isabela y elige unos pocos recintos para recorrer con niños sin cargar toda la visita en un solo trayecto.",
+      "en": "Start at the La Isabela entrance and pick a few enclosures so children can explore at an easy pace.",
+      "zh": "从拉伊萨贝拉大道入口进园，带孩子时挑几处展区慢慢看，途中留出休息时间。"
+    },
+    "image": "/nearby/zoologico-nacional.jpg",
+    "source": "https://listindiario.com/la-republica/20251203/zoologico-nacional-desmiente-importacion-especies-venenosas-pais-especies-solicitadas-caimanes-pericos-monos_884803.html",
+    "width": 800,
+    "height": 533,
+    "tip": {
+      "es": "Haz una pausa entre recintos y evita programar el zoológico justo antes de una visita con entrada a hora fija.",
+      "en": "Take a break between enclosures and avoid squeezing the zoo in before a timed visit elsewhere.",
+      "zh": "在不同展区之间安排休息，动物园之后别紧接着安排有固定入场时间的活动。"
+    }
+  },
+  {
+    "slug": "palacio-de-bellas-artes",
+    "area": "west",
+    "type": "venue",
+    "address": "Av. Máximo Gómez, Santo Domingo",
+    "name": {
+      "es": "Palacio de Bellas Artes",
+      "en": "Palace of Fine Arts",
+      "zh": "美术宫"
+    },
+    "guide": {
+      "es": "Detente ante el pórtico de columnas y consulta la cartelera si quieres asistir a una función de danza o música.",
+      "en": "Pause at the columned portico and check the programme for dance or music performances.",
+      "zh": "先看正面柱廊，想看舞蹈或音乐演出，就按当天节目单安排到场时间。"
+    },
+    "image": "/nearby/palacio-de-bellas-artes.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/palacio-de-bellas-artes",
+    "width": 1600,
+    "height": 1066,
+    "tip": {
+      "es": "Si solo vas por la arquitectura, haz la parada antes de continuar a la Plaza de la Cultura. Para una función, localiza en la entrada la sala indicada en el boleto.",
+      "en": "If you’re there for the architecture, stop on your way to the Cultural Plaza. For a performance, check the ticket for the correct auditorium.",
+      "zh": "只看建筑的话，可把美术宫排在文化广场之前。看演出则按票面提示找对应剧场。"
+    }
+  },
+  {
+    "slug": "plaza-de-la-cultura",
+    "area": "west",
+    "type": "square",
+    "address": "Av. Máximo Gómez, Santo Domingo",
+    "name": {
+      "es": "Plaza de la Cultura Juan Pablo Duarte",
+      "en": "Juan Pablo Duarte Cultural Plaza",
+      "zh": "胡安·巴勃罗·杜阿尔特文化广场"
+    },
+    "guide": {
+      "es": "Cruza la explanada para ubicar el Teatro Nacional y elige con antelación qué museo visitar en el conjunto.",
+      "en": "Cross the esplanade to locate the National Theatre, then choose which museum in the complex to visit.",
+      "zh": "穿过广场先找到国家剧院，再从周围的博物馆中选一座细看。"
+    },
+    "image": "/nearby/plaza-de-la-cultura.jpg",
+    "source": "https://www.airial.travel/attractions/dominican-republic/santo-domingo/plaza-de-la-cultura-juan-pablo-duarte-yU2yoojR",
+    "width": 1600,
+    "height": 1200,
+    "tip": {
+      "es": "Selecciona una sede principal antes de llegar. Si dispones de más tiempo, suma un segundo museo en la misma explanada.",
+      "en": "Pick one main venue before arriving. Add a second museum on the same esplanade if you have more time.",
+      "zh": "先选好一家主要场馆，时间有余再加逛同一广场上的第二座博物馆。"
+    }
+  },
+  {
+    "slug": "museo-del-hombre-dominicano",
+    "area": "west",
+    "type": "venue",
+    "address": "Plaza de la Cultura, Santo Domingo",
+    "name": {
+      "es": "Museo del Hombre Dominicano",
+      "en": "Museum of the Dominican Man",
+      "zh": "多米尼加人博物馆"
+    },
+    "guide": {
+      "es": "Busca las colecciones sobre los pueblos originarios de la isla y continúa con las tradiciones dominicanas en las salas etnográficas.",
+      "en": "Look for collections on the island’s Indigenous peoples, then follow Dominican traditions through the ethnography galleries.",
+      "zh": "先看岛上原住民相关藏品，再到民族志展厅了解多米尼加的民间传统。"
+    },
+    "image": "/nearby/museo-del-hombre-dominicano.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/museo-del-hombre-dominicano",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "Si visitas también Historia Natural, reserva un bloque para cada museo. Uno trata de las culturas de la isla y el otro de su fauna y geología.",
+      "en": "If you’re also going to Natural History, set aside time for each museum. One covers the island’s cultures and the other its wildlife and geology.",
+      "zh": "若还想逛自然历史博物馆，给两座馆分别留时间。一座聚焦岛上文化，另一座讲动植物与地质。"
+    }
+  },
+  {
+    "slug": "museo-de-arte-moderno",
+    "area": "west",
+    "type": "venue",
+    "address": "Plaza de la Cultura, Santo Domingo",
+    "name": {
+      "es": "Museo de Arte Moderno",
+      "en": "Museum of Modern Art",
+      "zh": "现代艺术博物馆"
+    },
+    "guide": {
+      "es": "Entra por la Plaza de la Cultura y dedica la visita a las exposiciones en curso de arte dominicano y contemporáneo.",
+      "en": "Enter from Plaza de la Cultura and spend the visit with the current Dominican and contemporary art exhibitions.",
+      "zh": "从文化广场进入，按当天展讯看多米尼加艺术和当代艺术展。"
+    },
+    "image": "/nearby/museo-de-arte-moderno.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/museo-de-arte-moderno",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "Deja margen para una exposición temporal que te interese y revisa los carteles de sala para seguir las fechas y técnicas de las obras.",
+      "en": "Leave time for a temporary exhibition that interests you and use the labels to follow the dates and techniques of the works.",
+      "zh": "给感兴趣的临展留时间。看作品时可结合展签，了解创作年代和使用的技法。"
+    }
+  },
+  {
+    "slug": "museo-de-historia-natural",
+    "area": "west",
+    "type": "venue",
+    "address": "Plaza de la Cultura, Santo Domingo",
+    "name": {
+      "es": "Museo Nacional de Historia Natural Eugenio de Jesús Marcano",
+      "en": "National Museum of Natural History",
+      "zh": "国家自然历史博物馆"
+    },
+    "guide": {
+      "es": "Ve primero a las salas de fauna y geología de la isla. Con niños, guarden tiempo para comparar los esqueletos y los ejemplares expuestos.",
+      "en": "Start with the island’s wildlife and geology galleries. With children, leave time to compare skeletons and specimens.",
+      "zh": "先逛岛屿动物与地质展厅。带孩子时，留一点时间比较骨骼和展出的标本。"
+    },
+    "image": "/nearby/museo-de-historia-natural.jpg",
+    "source": "https://mnhn.gob.do/sobre-nosotros/quienes-somos",
+    "width": 600,
+    "height": 412,
+    "tip": {
+      "es": "Si el planetario es tu prioridad, consulta primero las funciones y organiza las salas permanentes alrededor de ese horario.",
+      "en": "If the planetarium is your priority, check showtimes first and plan the permanent galleries around that time.",
+      "zh": "想看天文馆的话，先问当天放映时间，再按场次安排常设展厅。"
+    }
+  },
+  {
+    "slug": "museo-de-historia-y-geografia",
+    "area": "west",
+    "type": "venue",
+    "address": "Plaza de la Cultura, Santo Domingo",
+    "name": {
+      "es": "Museo Nacional de Historia y Geografía",
+      "en": "National Museum of History and Geography",
+      "zh": "国家历史与地理博物馆"
+    },
+    "guide": {
+      "es": "Combina la colección histórica con un paseo por la explanada. En las salas, fíjate en cómo los documentos relacionan los hechos con lugares de la isla.",
+      "en": "Pair the historical collection with a walk across the esplanade. In the galleries, look at how documents tie events to places across the island.",
+      "zh": "把历史展和文化广场串起来走。进展厅时留意文献如何把历史事件与岛上的地点联系起来。"
+    },
+    "image": "/nearby/museo-de-historia-y-geografia.jpg",
+    "source": "https://www.diariolibre.com/revista/cultura/2026/04/28/reinauguracion-del-museo-nacional-de-historia-y-geografia/3517261",
+    "width": 1280,
+    "height": 854,
+    "tip": {
+      "es": "Escoge un periodo que te interese y sigue su secuencia en las vitrinas; la visita funciona bien junto al Museo del Hombre Dominicano.",
+      "en": "Choose a period that interests you and follow its sequence in the displays. The museum pairs well with the Museum of the Dominican Man.",
+      "zh": "选一个感兴趣的历史时期，按展柜顺序看。看完可接着逛同在文化广场的多米尼加人博物馆。"
+    }
+  },
+  {
+    "slug": "faro-a-colon",
+    "area": "east",
+    "type": "venue",
+    "address": "Santo Domingo Este",
+    "name": {
+      "es": "Faro a Colón",
+      "en": "Columbus Lighthouse",
+      "zh": "哥伦布灯塔"
+    },
+    "guide": {
+      "es": "Mira primero la planta en cruz desde el exterior; dentro, el monumento combina el memorial con salas de exposición.",
+      "en": "Take in the cross-shaped plan from outside first. Inside, the monument combines a memorial with exhibition rooms.",
+      "zh": "先从外面看十字形建筑轮廓，入内再逛纪念空间与展厅。"
+    },
+    "image": "/nearby/faro-a-colon.jpg",
+    "source": "https://hoy.com.do/vivir/convocan-protesta-por-restauracion-faro-a-colon_947715.html",
+    "width": 1200,
+    "height": 675,
+    "tip": {
+      "es": "Para una foto de conjunto, retrocede hasta un punto donde entre en el encuadre el cuerpo longitudinal. Guarda Los Tres Ojos para una parada aparte.",
+      "en": "For an overall photo, step back until the long central structure fits in the frame. Set aside a separate stop for Los Tres Ojos.",
+      "zh": "拍全景时后退到能容纳建筑纵向主体的位置。三眼国家公园另外留一站。"
+    }
+  },
+  {
+    "slug": "los-tres-ojos",
+    "area": "east",
+    "type": "venue",
+    "address": "Av. Las Américas, Santo Domingo Este",
+    "name": {
+      "es": "Parque Nacional Los Tres Ojos",
+      "en": "Three Eyes National Park",
+      "zh": "三眼国家公园"
+    },
+    "guide": {
+      "es": "Baja por las escaleras de piedra para ver las lagunas de la cueva. Lleva calzado con agarre para el regreso por los escalones húmedos.",
+      "en": "Take the stone stairs down to the cave lagoons. Shoes with grip help on the damp steps back up.",
+      "zh": "沿石阶下到洞穴湖边，回程还要走湿滑台阶，穿鞋底抓地力好的鞋。"
+    },
+    "image": "/nearby/los-tres-ojos.jpg",
+    "source": "https://www.nomades.com/en/santo-domingo/los-tres-ojos-id1668",
+    "width": 1600,
+    "height": 1068,
+    "tip": {
+      "es": "Dedica tiempo a las escaleras de vuelta y deja las manos libres para sujetarte al pasamanos. Si alguien evita escaleras, organicen un punto de encuentro arriba.",
+      "en": "Allow time for the stairs back up and keep your hands free for the rail. If someone skips the stairways, agree on a meeting point above ground.",
+      "zh": "回程石阶要留足时间，腾出手扶栏杆。同行者若不下洞，可提前约好地面会合点。"
+    }
+  },
+  {
+    "slug": "acuario-nacional",
+    "area": "east",
+    "type": "venue",
+    "address": "Av. España, Santo Domingo Este",
+    "name": {
+      "es": "Acuario Nacional",
+      "en": "National Aquarium",
+      "zh": "国家水族馆"
+    },
+    "guide": {
+      "es": "El túnel subacuático permite mirar los peces desde abajo; dale tiempo después a las vitrinas de especies del Caribe.",
+      "en": "The underwater tunnel lets you look up at the fish. Leave time afterwards for the Caribbean species displays.",
+      "zh": "先走水下隧道看看从头顶游过的鱼，再慢慢看加勒比海物种展区。"
+    },
+    "image": "/nearby/acuario-nacional.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/acuario-nacional",
+    "width": 1600,
+    "height": 1068,
+    "tip": {
+      "es": "Con niños, deja que se detengan en el túnel y comparen la silueta de los peces al pasar por encima y por los lados.",
+      "en": "With children, pause in the tunnel and compare the shapes of fish passing overhead and alongside you.",
+      "zh": "带孩子时可在隧道里停一停，看看鱼从头顶和身旁游过时的轮廓有什么不同。"
+    }
+  },
+  {
+    "slug": "parque-colon",
+    "area": "old",
+    "type": "square",
+    "address": "Calle El Conde, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Parque Colón",
+      "en": "Columbus Park",
+      "zh": "哥伦布广场"
+    },
+    "guide": {
+      "es": "Rodea la estatua de Colón para ver cómo cambian las vistas de la catedral y la entrada peatonal de El Conde.",
+      "en": "Circle the Columbus statue for changing views of the cathedral and the pedestrian entrance to El Conde.",
+      "zh": "绕哥伦布雕像走一圈，从不同角度看大教堂与埃尔孔德步行街入口。"
+    },
+    "image": "/nearby/parque-colon.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/parque-colon",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "La estatua queda en el centro de la plaza. Usa ese punto para reunirte antes de seguir a la catedral o a la calle El Conde.",
+      "en": "Use the central statue as a meeting point before continuing to the cathedral or Calle El Conde.",
+      "zh": "广场中央的雕像适合作为会合点，集合后可接着进教堂或走埃尔孔德街。"
+    }
+  },
+  {
+    "slug": "catedral-primada-de-america",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Catedral Primada de América",
+      "en": "First Cathedral of the Americas",
+      "zh": "美洲首座主教座堂"
+    },
+    "guide": {
+      "es": "Mira la fachada de piedra desde Parque Colón y después recorre con calma la nave y las capillas laterales.",
+      "en": "See the stone façade from Parque Colón, then take your time through the nave and side chapels.",
+      "zh": "从哥伦布广场看石砌外墙，入内后慢慢走过中殿和两侧小堂。"
+    },
+    "image": "/nearby/catedral-primada-de-america.jpg",
+    "source": "https://www.flickr.com/photos/genosonic/1394850030",
+    "width": 1024,
+    "height": 771,
+    "tip": {
+      "es": "Organiza la visita interior alrededor de los oficios y deja las fotos de la plaza para antes de entrar o después de salir.",
+      "en": "Plan the interior visit around services and take your plaza photos before going in or after coming out.",
+      "zh": "按礼拜安排规划进堂时间，广场照片可以进堂前或出来后再拍。"
+    }
+  },
+  {
+    "slug": "fortaleza-ozama",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Las Damas, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Fortaleza Ozama",
+      "en": "Ozama Fortress",
+      "zh": "奥萨马堡垒"
+    },
+    "guide": {
+      "es": "Cruza el patio hacia la Torre del Homenaje y busca la vista del río Ozama desde el recinto.",
+      "en": "Cross the courtyard towards the Tower of Homage and look for the view over the Ozama River from the grounds.",
+      "zh": "穿过庭院走向主塔，再从堡垒内找能眺望奥萨马河的位置。"
+    },
+    "image": "/nearby/fortaleza-ozama.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/fortaleza-ozama",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "Mira cómo el patio y la torre se orientan hacia el río. Si el sol está fuerte, deja el paseo largo por Las Damas para más tarde.",
+      "en": "Notice how the courtyard and tower are positioned towards the river. In strong sun, save the longer walk along Las Damas for later.",
+      "zh": "留意庭院和主塔与河岸之间的位置关系。日晒强时，可把贵妇街长一点的步行段留到晚些时候。"
+    }
+  },
+  {
+    "slug": "alcazar-de-colon",
+    "area": "old",
+    "type": "venue",
+    "address": "Plaza de España, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Alcázar de Colón",
+      "en": "Alcázar de Colón",
+      "zh": "哥伦布宫"
+    },
+    "guide": {
+      "es": "Observa las dos galerías de arcos desde la plaza. El edificio fue residencia de Diego Colón y María de Toledo.",
+      "en": "Look at the two arcaded galleries from the square. The building was home to Diego Colón and María de Toledo.",
+      "zh": "在西班牙广场看两层拱廊。这座宫邸曾是迭戈·哥伦布与玛丽亚·德托莱多的住所。"
+    },
+    "image": "/nearby/alcazar-de-colon.jpg",
+    "source": "https://www.hotels.com/go/dominican-republic/best-things-to-do-santo-domingo",
+    "width": 1600,
+    "height": 1066,
+    "tip": {
+      "es": "La vista desde la explanada funciona también en una visita breve. Para recorrer las salas, consulta por separado el acceso al museo.",
+      "en": "The view across the esplanade works even on a short visit. Check museum entry separately if you want to see the rooms.",
+      "zh": "行程紧也可以在广场看拱廊全景。想进室内展厅，需另查博物馆当日入场安排。"
+    }
+  },
+  {
+    "slug": "museo-de-las-casas-reales",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Las Damas, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Museo de las Casas Reales",
+      "en": "Museum of the Royal Houses",
+      "zh": "王室官署博物馆"
+    },
+    "guide": {
+      "es": "Entra desde Las Damas para recorrer los patios y entender cómo funcionaban las instituciones coloniales en estos edificios.",
+      "en": "Enter from Las Damas to explore the courtyards and see how colonial institutions used these buildings.",
+      "zh": "从贵妇街进入，沿庭院逛展，看看殖民时期的官署如何在这些建筑里运作。"
+    },
+    "image": "/nearby/museo-de-las-casas-reales.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/museo-de-las-casas-reales",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "Fíjate en los cambios entre patios y salas; ayudan a entender que el museo ocupa varias dependencias de gobierno.",
+      "en": "Notice the changes between courtyards and galleries. They show how the museum brings together several former government spaces.",
+      "zh": "留意庭院与展厅之间的空间变化，能看出博物馆如何串起原先不同的官署空间。"
+    }
+  },
+  {
+    "slug": "panteon-nacional",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Las Damas, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Panteón Nacional",
+      "en": "National Pantheon",
+      "zh": "国家先贤祠"
+    },
+    "guide": {
+      "es": "Desde la nave central se aprecia la escala de esta antigua iglesia jesuita, convertida en mausoleo nacional.",
+      "en": "The central nave shows the scale of this former Jesuit church, now a national mausoleum.",
+      "zh": "站在中殿就能看清这座原耶稣会教堂的尺度，如今这里是国家先贤祠。"
+    },
+    "image": "/nearby/panteon-nacional.jpg",
+    "source": "https://presidencia.gob.do/noticias/vicepresidenta-raquel-pena-encabeza-solemne-acto-conmemorativo-por-los-50-anos-del-panteon",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "Haz una visita tranquila y sigue las indicaciones en el interior. La fachada se puede ver al recorrer Las Damas.",
+      "en": "Visit quietly and follow instructions inside. You can see the façade while walking along Las Damas.",
+      "zh": "入内安静参观，按馆内指引行走。只看外观的话，沿贵妇街步行时便能看到正面。"
+    }
+  },
+  {
+    "slug": "calle-las-damas",
+    "area": "old",
+    "type": "square",
+    "address": "Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Calle Las Damas",
+      "en": "Las Damas Street",
+      "zh": "贵妇街"
+    },
+    "guide": {
+      "es": "Recorre el pavimento de piedra entre Fortaleza Ozama y las Casas Reales, con paradas en las fachadas de la calle.",
+      "en": "Follow the stone paving between Ozama Fortress and the Royal Houses, stopping to look at the façades along the street.",
+      "zh": "沿石板路从奥萨马堡垒走到王室官署博物馆，途中停下看看沿街建筑外墙。"
+    },
+    "image": "/nearby/calle-las-damas.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/calle-las-damas",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "Deja tiempo para las fachadas entre monumentos. El pavimento de piedra merece calzado cómodo si vas a seguir por todo el barrio.",
+      "en": "Allow time for the façades between monuments. Wear comfortable shoes on the stone paving if you are walking through the whole district.",
+      "zh": "别只顾着走到两端的地标，留时间看中间的沿街立面。若要继续走完整个街区，穿一双适合石板路的鞋。"
+    }
+  },
+  {
+    "slug": "plaza-de-espana",
+    "area": "old",
+    "type": "square",
+    "address": "Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Plaza de España",
+      "en": "Plaza de España",
+      "zh": "西班牙广场"
+    },
+    "guide": {
+      "es": "Cruza la explanada para encuadrar el Alcázar completo y descansa en el lado de los portales si buscas sombra.",
+      "en": "Cross the esplanade for a full view of the Alcázar and head to the arcaded side for a shaded break.",
+      "zh": "走到广场另一侧拍哥伦布宫的全景，想避晒就到有拱廊的一边歇脚。"
+    },
+    "image": "/nearby/plaza-de-espana.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/plaza-de-espana",
+    "width": 1600,
+    "height": 1199,
+    "tip": {
+      "es": "La explanada tiene poco resguardo del sol. Si vas a detenerte a hacer fotos, aprovecha el principio o el final del día.",
+      "en": "The esplanade offers little shade. If you plan to stop for photos, use the beginning or end of the day.",
+      "zh": "开阔的广场遮阴少。想停下来慢慢拍照，可选清晨或傍晚。"
+    }
+  },
+  {
+    "slug": "puerta-del-conde",
+    "area": "old",
+    "type": "square",
+    "address": "Extremo oeste de Calle El Conde, Santo Domingo",
+    "name": {
+      "es": "Puerta del Conde",
+      "en": "Puerta del Conde",
+      "zh": "孔德门"
+    },
+    "guide": {
+      "es": "Camina hacia el extremo oeste de El Conde para atravesar la puerta histórica que comunica con el Parque Independencia.",
+      "en": "Walk to the western end of El Conde to pass through the historic gate into Independence Park.",
+      "zh": "沿埃尔孔德街走到西端，穿过这座历史城门便是独立公园。"
+    },
+    "image": "/nearby/puerta-del-conde.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/puerta-del-conde",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "Mira el arco desde El Conde antes de pasar al parque. Si solo estás cruzando, haz las fotos desde un lateral para dejar paso.",
+      "en": "Look at the arch from El Conde before entering the park. Take photos from the side to leave room for people passing through.",
+      "zh": "先站在埃尔孔德街一侧看城门拱券，再步入公园。拍照时站到一旁给行人留出通道。"
+    }
+  },
+  {
+    "slug": "parque-independencia",
+    "area": "old",
+    "type": "square",
+    "address": "Av. Independencia, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Parque Independencia",
+      "en": "Independence Park",
+      "zh": "独立公园"
+    },
+    "guide": {
+      "es": "Tras la Puerta del Conde, camina hacia el Altar de la Patria y fíjate en el eje ceremonial del recinto.",
+      "en": "Beyond Puerta del Conde, walk towards the Altar of the Fatherland and notice the park’s ceremonial axis.",
+      "zh": "穿过孔德门，沿公园中轴走向祖国祭坛，感受纪念空间的布局。"
+    },
+    "image": "/nearby/parque-independencia.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/parque-independencia",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "Usa el Altar de la Patria como punto principal. A la salida, toma El Conde hacia el este si quieres seguir al área peatonal.",
+      "en": "Make the Altar of the Fatherland your main stop. On the way out, follow El Conde east to continue through the pedestrian area.",
+      "zh": "把祖国祭坛作为主要停留点，出来后沿埃尔孔德街向东，便可接着走步行区。"
+    }
+  },
+  {
+    "slug": "puerta-de-la-misericordia",
+    "area": "old",
+    "type": "square",
+    "address": "Calle Palo Hincado, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Puerta de la Misericordia",
+      "en": "Gate of Mercy",
+      "zh": "仁慈门"
+    },
+    "guide": {
+      "es": "Acércate por Palo Hincado para ver el arco y el tramo de muralla asociado con el inicio de la Independencia de 1844.",
+      "en": "Approach along Palo Hincado for the arch and wall associated with the start of independence in 1844.",
+      "zh": "沿帕洛因卡多街走到石拱和城墙边，这里与 1844 年独立事件有关。"
+    },
+    "image": "/nearby/puerta-de-la-misericordia.jpg",
+    "source": "https://es.godominicanrepublic.com/destinations/santo-domingo",
+    "width": 1600,
+    "height": 1068,
+    "tip": {
+      "es": "Es una parada breve para ver el arco y la muralla. Combínala con Parque Independencia para seguir los sitios vinculados a 1844.",
+      "en": "Make a short stop for the arch and wall. Pair it with Independence Park if you’re following places linked to 1844.",
+      "zh": "这里适合短暂停留看石拱和城墙。想串联与 1844 年独立相关的地点，可接着去独立公园。"
+    }
+  },
+  {
+    "slug": "monasterio-de-san-francisco",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle Hostos, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Ruinas del Monasterio de San Francisco",
+      "en": "San Francisco Monastery Ruins",
+      "zh": "圣方济各修道院遗址"
+    },
+    "guide": {
+      "es": "Busca desde la calle Hostos los arcos y muros del conjunto franciscano que se alzan sobre la pendiente.",
+      "en": "Look from Calle Hostos for the arches and Franciscan monastery walls rising above the slope.",
+      "zh": "站在奥斯托斯街上，从坡下朝上看方济各会修道院留下的拱门和石墙。"
+    },
+    "image": "/nearby/monasterio-de-san-francisco.jpg",
+    "source": "https://santodomingo.viajarelm.es/que-ver/monasterio-de-san-francisco/",
+    "width": 1067,
+    "height": 800,
+    "tip": {
+      "es": "El encuadre desde el exterior permite distinguir el desnivel. Mantente en los tramos abiertos al público y respeta los cierres.",
+      "en": "The exterior view shows how the site sits on a slope. Stay in areas open to the public and respect closures.",
+      "zh": "从外部取景能看清遗址与坡地的高差。沿开放路段参观，遇围挡就停在外面。"
+    }
+  },
+  {
+    "slug": "hospital-san-nicolas-de-bari",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle Hostos, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Ruinas del Hospital San Nicolás de Bari",
+      "en": "San Nicolás de Bari Hospital Ruins",
+      "zh": "圣尼古拉斯医院遗址"
+    },
+    "guide": {
+      "es": "Detente en Hostos para distinguir los muros y vanos del antiguo hospital, a poca distancia de las ruinas de San Francisco.",
+      "en": "Pause on Hostos to pick out the former hospital’s walls and openings near the San Francisco ruins.",
+      "zh": "在奥斯托斯街停一停，辨认旧医院的墙体与窗洞，之后可接着走到圣方济各修道院遗址。"
+    },
+    "image": "/nearby/hospital-san-nicolas-de-bari.jpg",
+    "source": "https://www.admagazine.com/arquitectura/estos-son-los-edificios-mas-antiguos-de-latinoamerica-20200630-7043-articulos",
+    "width": 1600,
+    "height": 1132,
+    "tip": {
+      "es": "Dedica la parada a observar las aberturas de los muros desde Hostos y enlázala a pie con San Francisco.",
+      "en": "Use your stop on Hostos to look at the wall openings, then continue on foot to San Francisco.",
+      "zh": "站在奥斯托斯街看墙上留下的门窗洞口，再步行串到圣方济各修道院遗址。"
+    }
+  },
+  {
+    "slug": "convento-de-los-dominicos",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Padre Billini, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Iglesia y Convento de los Dominicos",
+      "en": "Dominican Church and Convent",
+      "zh": "多明我会教堂与修道院"
+    },
+    "guide": {
+      "es": "Desde Padre Billini, mira el relieve de la fachada y busca un horario de visita que no coincida con la liturgia.",
+      "en": "From Padre Billini, look at the façade reliefs and choose a visiting time outside services.",
+      "zh": "在帕德雷比利尼街看外墙浮雕，想进教堂参观可避开礼拜时段。"
+    },
+    "image": "/nearby/convento-de-los-dominicos.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AConvento_De_Los_Dominicos%2C_Santo_Domingo%2C_Dominican_Republic.jpg",
+    "width": 1600,
+    "height": 1067,
+    "tip": {
+      "es": "Si encuentras un oficio en curso, aprovecha para ver la fachada y deja el interior para otro momento del recorrido.",
+      "en": "If a service is under way, take time to see the façade and return to the interior later in your walk.",
+      "zh": "遇上礼拜时，先在街上看外墙，把入内参观留到这段行程的后半程。"
+    }
+  },
+  {
+    "slug": "iglesia-de-las-mercedes",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Las Mercedes, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Iglesia de Las Mercedes",
+      "en": "Church of Las Mercedes",
+      "zh": "慈悲圣母教堂"
+    },
+    "guide": {
+      "es": "Mira el frente de piedra desde la calle homónima y elige un momento tranquilo para entrar en esta iglesia histórica.",
+      "en": "See the stone frontage from the street of the same name, then choose a quiet time to enter the historic church.",
+      "zh": "从同名街道看石砌正立面，挑安静时段走进这座历史教堂。"
+    },
+    "image": "/nearby/iglesia-de-las-mercedes.jpg",
+    "source": "https://www.billinihotel.com/discover/iglesia-y-convento-de-las-mercedes-church-and-convent-of-our-lady-of-mercy",
+    "width": 960,
+    "height": 630,
+    "tip": {
+      "es": "Combina la iglesia con una vuelta por la calle Las Mercedes; empieza por el frente para distinguir la portada del resto de la fachada.",
+      "en": "Pair the church with a walk along Las Mercedes. Start directly in front to pick out the portal from the rest of the façade.",
+      "zh": "看教堂时可顺道走一段慈悲圣母街。从正面先看门廊，再观察外墙其他部分。"
+    }
+  },
+  {
+    "slug": "casa-de-tostado",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Casa de Tostado",
+      "en": "Tostado House",
+      "zh": "托斯塔多故居"
+    },
+    "guide": {
+      "es": "Localiza la ventana gótica geminada en la fachada y dedica la visita interior al mobiliario y la vida doméstica.",
+      "en": "Find the paired Gothic window on the façade, then spend your time inside with the furniture and domestic displays.",
+      "zh": "先找外墙的哥特式双联窗，再进馆看家具和昔日家庭生活陈列。"
+    },
+    "image": "/nearby/casa-de-tostado.jpg",
+    "source": "https://www.tripadvisor.com.au/Attraction_Review-g147289-d149570-Reviews-House_of_Tostado_La_Casa_de_Tostado-Santo_Domingo_Santo_Domingo_Province_Dominican.html",
+    "width": 1200,
+    "height": 900,
+    "tip": {
+      "es": "Busca la ventana desde la calle antes de entrar. Dentro, ordena el recorrido alrededor de los objetos que más te interesen.",
+      "en": "Find the window from the street before entering. Inside, organise your visit around the objects that interest you most.",
+      "zh": "先从街上找窗，再进馆挑自己最感兴趣的家具和生活用品细看。"
+    }
+  },
+  {
+    "slug": "museo-de-la-resistencia",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Arzobispo Nouel, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Museo Memorial de la Resistencia Dominicana",
+      "en": "Dominican Resistance Memorial Museum",
+      "zh": "多米尼加抵抗运动纪念馆"
+    },
+    "guide": {
+      "es": "Deja tiempo para leer documentos y testimonios sobre la dictadura de Trujillo y las personas que se organizaron para resistirla.",
+      "en": "Allow time for documents and testimony about the Trujillo dictatorship and the people who organised to resist it.",
+      "zh": "留时间细读关于特鲁希略独裁时期及抵抗者的文献与证词。"
+    },
+    "image": "/nearby/museo-de-la-resistencia.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/museo-memorial-de-la-resistencia-dominicana",
+    "width": 640,
+    "height": 480,
+    "tip": {
+      "es": "Deja margen para la lectura y evita colocar otra visita con horario fijo inmediatamente después.",
+      "en": "Allow time to read and avoid scheduling another timed visit immediately afterwards.",
+      "zh": "这里的文献值得慢慢读，后面尽量别紧接一场固定时间的参观。"
+    }
+  },
+  {
+    "slug": "museo-del-ambar",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Arzobispo Meriño, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Museo del Ámbar Mundial",
+      "en": "Amber World Museum",
+      "zh": "琥珀博物馆"
+    },
+    "guide": {
+      "es": "Acércate a las vitrinas para comparar los tonos del ámbar y distinguir las inclusiones dentro de las piezas.",
+      "en": "Move close to the displays to compare amber colours and spot inclusions inside the specimens.",
+      "zh": "靠近展柜比较琥珀的色泽，并仔细找找包在琥珀里的内含物。"
+    },
+    "image": "/nearby/museo-del-ambar.jpg",
+    "source": "https://www.visitarepublicadominicana.org/museo-mundo-ambar-santo-domingo",
+    "width": 950,
+    "height": 633,
+    "tip": {
+      "es": "Haz de las inclusiones tu hilo conductor y compara varias piezas antes de pasar a la siguiente vitrina.",
+      "en": "Use the inclusions as a thread through the exhibit and compare several pieces before moving to the next display case.",
+      "zh": "把琥珀里的内含物当作参观线索。在走到下一个展柜之前，先对照看几块不同的样本。"
+    }
+  },
+  {
+    "slug": "obelisco-macho",
+    "area": "west",
+    "type": "facade",
+    "address": "Av. George Washington, Santo Domingo",
+    "name": {
+      "es": "Obelisco Macho",
+      "en": "Obelisco Macho",
+      "zh": "滨海方尖碑"
+    },
+    "guide": {
+      "es": "Busca una vista del obelisco desde el paseo del Malecón y usa los cruces señalizados para acercarte a la avenida.",
+      "en": "Look for a view of the obelisk from the waterfront promenade and use marked crossings near the avenue.",
+      "zh": "从滨海步道找角度看方尖碑，靠近大道时走有标记的人行横道。"
+    },
+    "image": "/nearby/obelisco-macho.jpg",
+    "source": "https://x.com/BestAngleRD/status/545226207978328065",
+    "width": 1200,
+    "height": 674,
+    "tip": {
+      "es": "Busca el monumento desde el espacio peatonal del Malecón. Si lo combinas con un paseo de costa, toma el obelisco como punto de orientación.",
+      "en": "View the monument from the pedestrian part of the waterfront. If you are walking along the coast, use the obelisk as a landmark.",
+      "zh": "从滨海步道的步行区看方尖碑。沿海散步时，可以把它当作辨认方向的地标。"
+    }
+  },
+  {
+    "slug": "palacio-nacional",
+    "area": "west",
+    "type": "facade",
+    "address": "Av. México, Santo Domingo",
+    "name": {
+      "es": "Palacio Nacional",
+      "en": "National Palace",
+      "zh": "国家宫"
+    },
+    "guide": {
+      "es": "Observa desde la vía pública la cúpula y el frente de columnas del edificio sede del Poder Ejecutivo.",
+      "en": "View the dome and colonnaded front of the executive government building from public streets.",
+      "zh": "在公共道路上看圆顶和立柱正面，这座建筑是行政部门的办公地点。"
+    },
+    "image": "/nearby/palacio-nacional.jpg",
+    "source": "https://www.storyblocks.com/video/stock/dominican-republic-aerial-view-drone-349316192",
+    "width": 1600,
+    "height": 900,
+    "tip": {
+      "es": "El plan funciona como parada exterior de arquitectura. Mantén los accesos de vehículos libres al buscar una vista de la cúpula.",
+      "en": "Treat this as an exterior architecture stop. Keep vehicle entrances clear when looking for a view of the dome.",
+      "zh": "把这里排作看建筑外观的短暂停留点。找圆顶取景角度时，别挡住车辆出入口。"
+    }
+  },
+  {
+    "slug": "estadio-quisqueya",
+    "area": "west",
+    "type": "venue",
+    "address": "Av. Tiradentes, Santo Domingo",
+    "name": {
+      "es": "Estadio Quisqueya Juan Marichal",
+      "en": "Quisqueya Juan Marichal Stadium",
+      "zh": "基斯克亚胡安·马里查尔棒球场"
+    },
+    "guide": {
+      "es": "Elige un partido de Licey o Escogido, revisa la puerta de tu sector y llega con tiempo para ver el ambiente antes del primer lanzamiento.",
+      "en": "Pick a Licey or Escogido game, check your section’s gate and arrive early for the atmosphere before the first pitch.",
+      "zh": "挑一场利塞或埃斯科希多的比赛，先看球票标注的入口，提前到场感受开球前的气氛。"
+    },
+    "image": "/nearby/estadio-quisqueya.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/santo-domingo-estadio-quisqueya",
+    "width": 1600,
+    "height": 1199,
+    "tip": {
+      "es": "Guarda el boleto a mano para ubicar la sección. Si vas con un grupo, elijan un punto de reunión antes de la salida.",
+      "en": "Keep your ticket handy for finding your section. If going as a group, agree on a meeting point before leaving.",
+      "zh": "把球票拿在手边，方便找座区。多人同行可提前约好散场后的会合点。"
+    }
+  },
+  {
+    "slug": "parque-mirador-del-este",
+    "area": "east",
+    "type": "park",
+    "address": "Santo Domingo Este",
+    "name": {
+      "es": "Parque Mirador del Este",
+      "en": "Mirador del Este Park",
+      "zh": "东观景公园"
+    },
+    "guide": {
+      "es": "Organiza la visita alrededor de los paseos y recintos deportivos del parque, con el Faro a Colón como otra parada del mismo sector.",
+      "en": "Plan around the park paths and sports venues, with the Columbus Lighthouse as another stop in the same area.",
+      "zh": "把公园步道和运动设施作为本次游览重点，再把同一区域的哥伦布灯塔排作另一站。"
+    },
+    "image": "/nearby/parque-mirador-del-este.jpg",
+    "source": "https://listindiario.com/la-republica/ciudad/20240822/parque-mirador-lucha-conservar-brillo_822450.html",
+    "width": 1600,
+    "height": 1066,
+    "tip": {
+      "es": "Traza un circuito corto por los espacios abiertos y reserva un traslado aparte si después vas al Acuario Nacional.",
+      "en": "Choose a short loop through the open areas and plan a separate transfer if you’re heading to the National Aquarium afterwards.",
+      "zh": "先挑公园开阔地带走一个短环线。若还要去国家水族馆，另留一段乘车时间。"
+    }
+  },
+  {
+    "slug": "malecon-de-santo-domingo",
+    "area": "west",
+    "type": "square",
+    "address": "Av. George Washington, Santo Domingo",
+    "name": {
+      "es": "Malecón de Santo Domingo",
+      "en": "Santo Domingo Waterfront",
+      "zh": "圣多明各滨海大道"
+    },
+    "guide": {
+      "es": "Escoge un tramo peatonal de la avenida para caminar junto al Caribe y detente en las plazas abiertas hacia el mar.",
+      "en": "Pick a walkable stretch of the avenue by the Caribbean and stop at the squares that open towards the sea.",
+      "zh": "挑一段适合步行的海滨路，沿加勒比海慢走，在面朝大海的广场停下来休息。"
+    },
+    "image": "/nearby/malecon-de-santo-domingo.jpg",
+    "source": "https://es.godominicanrepublic.com/que-hacer/malecon-de-santo-domingo",
+    "width": 1600,
+    "height": 1198,
+    "tip": {
+      "es": "Elige una plaza o monumento como inicio y otro como regreso. Así puedes ajustar el paseo según el sol y el viento del litoral.",
+      "en": "Choose one square or monument as your start and another as your turnaround. You can then adjust the walk to the coastal sun and wind.",
+      "zh": "选一个广场或地标作起点，再选一个作折返点，方便按海边的日晒和风势调整步行长度。"
+    }
+  },
+  {
+    "slug": "plaza-de-la-bandera",
+    "area": "west",
+    "type": "facade",
+    "address": "Av. 27 de Febrero y Av. Gregorio Luperón, Santo Domingo",
+    "name": {
+      "es": "Plaza de la Bandera",
+      "en": "Flag Square",
+      "zh": "国旗广场"
+    },
+    "guide": {
+      "es": "Busca desde la acera el arco monumental y los mástiles de la bandera en el cruce de las dos avenidas.",
+      "en": "Look from the pavement for the monumental arch and flagpoles at the intersection of the two avenues.",
+      "zh": "在两条大道交会处，从人行道找角度看纪念拱门和旗杆。"
+    },
+    "image": "/nearby/plaza-de-la-bandera.jpg",
+    "source": "https://cpep.gob.do/",
+    "width": 768,
+    "height": 768,
+    "tip": {
+      "es": "La mejor parada es breve y diurna. Quédate en los pasos señalizados de un cruce con tráfico continuo.",
+      "en": "Make this a short daylight stop. Stick to marked crossings at this busy junction.",
+      "zh": "适合在白天短暂停留。路口车流持续，找角度时走有标记的人行横道。"
+    }
+  },
+  {
+    "slug": "parque-nunez-de-caceres",
+    "area": "west",
+    "type": "park",
+    "address": "Av. Núñez de Cáceres, Santo Domingo",
+    "name": {
+      "es": "Parque Ambiental Núñez de Cáceres",
+      "en": "Núñez de Cáceres Environmental Park",
+      "zh": "努涅斯·德卡塞雷斯环境公园"
+    },
+    "guide": {
+      "es": "Sigue el paseo alrededor de la laguna y busca un banco a la sombra para hacer una pausa entre caminatas.",
+      "en": "Follow the path around the lagoon and find a shaded bench for a break between walks.",
+      "zh": "沿潟湖旁的步道走一圈，步行途中可在树荫下找张长椅歇脚。"
+    },
+    "image": "/nearby/parque-nunez-de-caceres.jpg",
+    "source": "https://www.mapquest.com/do/parque-ambiental-jose-nunez-de-caceres-526541330",
+    "width": 1024,
+    "height": 768,
+    "tip": {
+      "es": "Si quieres un paseo corto, usa el agua como referencia y regresa por el mismo lado sin dar toda la vuelta.",
+      "en": "For a short walk, use the water as a landmark and double back along the same side without doing the full loop.",
+      "zh": "只想走一小段的话，可以沿水边走到合适位置后原路折回，不必绕完一圈。"
+    }
+  },
+  {
+    "slug": "parque-las-praderas",
+    "area": "west",
+    "type": "park",
+    "address": "Las Praderas, Santo Domingo",
+    "name": {
+      "es": "Parque Las Praderas",
+      "en": "Las Praderas Park",
+      "zh": "拉斯普拉德拉斯公园"
+    },
+    "guide": {
+      "es": "Recorre los senderos del parque de barrio y combínalo con el paseo de Núñez de Cáceres si quieres seguir al aire libre.",
+      "en": "Walk the neighbourhood park’s paths and pair it with Núñez de Cáceres if you want to stay outdoors.",
+      "zh": "沿社区公园步道走走，想继续在户外散步，可接着去努涅斯·德卡塞雷斯环境公园。"
+    },
+    "image": "/nearby/parque-las-praderas.jpg",
+    "source": "https://www.diariolibre.com/actualidad/ciudad/2023/05/29/inauguran-remozamiento-del-parque-las-praderas/2329635",
+    "width": 1600,
+    "height": 1068,
+    "tip": {
+      "es": "Para una visita con niños, haz del área de juegos el punto de reunión y deja un rato para el sendero arbolado.",
+      "en": "With children, use the play area as a meeting point and save time for the tree-lined path.",
+      "zh": "带孩子来时，可以把游乐区当作会合点，再留一会儿走有树荫的步道。"
+    }
+  }
+]

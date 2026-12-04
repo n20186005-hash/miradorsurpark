@@ -557,6 +557,8 @@
     ]
   },
   "recorrido": {
+    "management": "公园管理主体",
+    "managementName": "圣多明各国家特区市政府",
     "metaTitle": "Mirador Sur 6 公里路线：长度、起点与交通方式",
     "metaDescription": "关于圣多明戈 Mirador Sur 路线的全部信息：约 6 公里的健康大道（Avenida de la Salud）步道、入口位置、步行与骑行区别，以及如何抵达。",
     "homeLabel": "首页",

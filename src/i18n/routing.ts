@@ -7,11 +7,7 @@ export const routing = defineRouting({
   localePrefix: 'always',
   pathnames: {
     '/': '/',
-    '/recorrido-kilometros': {
-      es: '/recorrido-kilometros',
-      en: '/route-kilometers',
-      zh: '/route-kilometers',
-    },
+    '/recorrido-kilometros': '/recorrido-kilometros',
     '/privacy-policy': '/privacy-policy',
     '/terms-of-service': '/terms-of-service',
     '/cookie-settings': '/cookie-settings',

@@ -1,10 +1,14 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+import { nearbyPath } from '@/data/nearby-path';
+import { nearbyCopy } from '@/data/nearby-copy';
+import type { Locale } from '@/i18n/routing';
 import { Link } from '@/i18n/routing';
 
 export default function TopicLinks() {
   const t = useTranslations('topicLink');
+  const locale = useLocale() as Locale;
 
   return (
     <section className="section-padding" style={{ background: 'var(--bg)' }}>
@@ -27,6 +31,9 @@ export default function TopicLinks() {
             <p className="text-sm" style={{ color: 'var(--text-muted)' }}>
               {t('desc')}
             </p>
+            <a href={nearbyPath(locale)} className="inline-block mt-3 text-sm font-medium underline underline-offset-4" style={{ color: 'var(--accent)' }}>
+              {nearbyCopy[locale].title}
+            </a>
           </div>
           <Link
             href="/recorrido-kilometros"

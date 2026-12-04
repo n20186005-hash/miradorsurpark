@@ -1,12 +1,18 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+import type { Locale } from '@/i18n/routing';
+import { nearbyPath } from '@/data/nearby-path';
+import { nearbyCopy } from '@/data/nearby-copy';
+import Reviews from './Reviews';
 import { Link } from '@/i18n/routing';
 import Header from './Header';
 import Footer from './Footer';
 
 export default function TopicPageView() {
   const t = useTranslations('recorrido');
+  const locale = useLocale() as Locale;
+  const copy = nearbyCopy[locale];
   const fact = t.raw('facts') as Record<string, string>;
   const getThere = t.raw('getThere') as Record<string, string>;
   const faq = (t.raw('faq') as Array<{ q: string; a: string }>) ?? [];
@@ -26,7 +32,7 @@ export default function TopicPageView() {
 
   return (
     <>
-      <Header />
+      <Header solid />
       <main>
         <section
           className="section-padding pt-32 sm:pt-36"
@@ -60,6 +66,12 @@ export default function TopicPageView() {
             >
               {t('intro')}
             </p>
+            <p className="mt-4 text-sm" style={{ color: 'var(--text-secondary)' }}>
+              {t('management')} <a href="https://adn.gob.do/" className="underline underline-offset-4">{t('managementName')}</a>
+            </p>
+            <a href={nearbyPath(locale)} className="inline-block mt-3 underline underline-offset-4" style={{ color: 'var(--accent)' }}>
+              {copy.title}
+            </a>
           </div>
         </section>
 
@@ -176,6 +188,7 @@ export default function TopicPageView() {
             </div>
           </div>
         </section>
+        <Reviews />
       </main>
       <Footer />
     </>

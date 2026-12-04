@@ -9,12 +9,8 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-function localizedPath(locale: string) {
-  return locale === 'es' ? '/recorrido-kilometros' : '/route-kilometers';
-}
-
 function localizedUrl(locale: string) {
-  return `${baseUrl}/${locale}${localizedPath(locale)}`;
+  return `${baseUrl}/${locale}/recorrido-kilometros`;
 }
 
 export async function generateMetadata({
