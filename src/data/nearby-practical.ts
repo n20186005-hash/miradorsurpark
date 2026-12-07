@@ -132,10 +132,17 @@ export const admissions: Record<string, Admission | undefined> = {
   },
   'zoologico-nacional': {
     source: 'https://www.gob.do/servicios/venta-entradas-general-zoodom',
+    hoursSource: 'https://zoodom.gob.do/servicios/visitas-no-guiadas/',
+    phone: '+1 809-378-2149',
+    hours: {
+      es: 'Martes a domingo 09:00–17:00. Boletería del servicio de visitas hasta las 15:30.',
+      en: 'Tuesday to Sunday 09:00–17:00. The visit service ticket counter closes at 15:30.',
+      zh: '周二至周日 09:00–17:00，参观服务售票处 15:30 关闭。',
+    },
     price: {
-      es: 'Entrada general del portal público: adultos RD$150, niños RD$100.',
-      en: 'General admission on the government service portal: RD$150 for adults and RD$100 for children.',
-      zh: '政府服务平台公布的普通门票为成人 RD$150、儿童 RD$100。',
+      es: 'Entrada general del portal público: adultos RD$150, niños RD$100. Servicio con tren de ZOODOM: adultos RD$250, niños RD$200.',
+      en: 'General admission on the government service portal: RD$150 for adults and RD$100 for children. ZOODOM’s service with train: RD$250 for adults and RD$200 for children.',
+      zh: '政府服务平台公布的普通门票为成人 RD$150、儿童 RD$100。动物园公布的含小火车参观服务为成人 RD$250、儿童 RD$200。',
     },
   },
   'museo-de-arte-moderno': {
@@ -184,6 +191,7 @@ export const admissions: Record<string, Admission | undefined> = {
   },
   'acuario-nacional': {
     source: 'https://acuarionacional.gob.do/preguntas-frecuentes/',
+    phone: '+1 809-766-1709',
     hours: {
       es: 'De martes a domingo, 09:30–18:00. La taquilla cierra a las 17:00.',
       en: 'Tuesday to Sunday, 09:30–18:00. Ticket sales end at 17:00.',

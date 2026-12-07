@@ -6,6 +6,7 @@ type VisitNotes = {
   featured?: boolean;
   extraQuestion?: Localized;
   extraAnswer?: Localized;
+  questionSource?: string;
   focus: Localized;
   walk: Localized;
   photo: Localized;
@@ -345,6 +346,160 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "Dirígete a Isabel La Católica 308, sede del Instituto Duartiano. El museo de cera forma parte de ese conjunto.",
       "en": "Go to the Instituto Duartiano at Isabel La Católica 308. The wax museum is part of that complex.",
       "zh": "到伊莎贝尔天主教女王街 308 号的杜阿尔特研究院，蜡像馆位于同一馆区内。"
+    }
+  },
+
+  "acuario-nacional": {
+    "questionSource": "https://acuarionacional.gob.do/acuario-nacional-informa-sobre-cierre-temporal-del-area-el-tunel-por-proceso-de-remodelacion/",
+    "mapName": "Acuario Nacional de la República Dominicana, Sans Souci",
+    "focus": {
+      "es": "Las salas separan fauna marina y de agua dulce. Con niños, compara una especie de cada ambiente y termina con una pausa en las áreas verdes.",
+      "en": "The galleries separate marine and freshwater animals. With children, compare one species from each habitat and finish with a break in the grounds.",
+      "zh": "海水和淡水展区分别布置。带孩子时可各选一种动物做对比，最后到室外绿地歇一会儿。"
+    },
+    "walk": {
+      "es": "Desde la Ciudad Colonial, cruza el Ozama en vehículo y marca Avenida España 75, Sans Souci. Desde la entrada, empieza por las salas de agua marina y sigue hacia la de agua dulce.",
+      "en": "From the Colonial City, cross the Ozama by road and use Avenida España 75 in Sans Souci. Start with the marine galleries and continue to the freshwater gallery.",
+      "zh": "从殖民城乘车过奥萨马河，定位桑苏西的西班牙大道 75 号。入馆先看海水展厅，再走到淡水展厅。"
+    },
+    "photo": {
+      "es": "Ponte un poco de lado frente al vidrio y espera a que el pez cruce una zona sin reflejos.",
+      "en": "Stand slightly to one side of the glass and wait for a fish to cross an area without reflections.",
+      "zh": "站在玻璃侧前方，等鱼游到反光较少的区域再拍。"
+    },
+    "question": {
+      "es": "¿Se puede entrar al túnel subacuático?",
+      "en": "Can I visit the underwater tunnel?",
+      "zh": "水下隧道可以进去吗？"
+    },
+    "answer": {
+      "es": "El acuario anunció el cierre del túnel durante la remodelación. Para tu recorrido, da prioridad a las salas marinas y de agua dulce y a las áreas verdes.",
+      "en": "The aquarium announced that the tunnel would close during renovation. Plan your route around the marine and freshwater galleries and the grounds.",
+      "zh": "馆方公告水下隧道在翻修期间关闭。游览可优先安排海水展厅、淡水展厅和室外绿地。"
+    },
+    "extraQuestion": {
+      "es": "¿Puedo llevar comida para los niños?",
+      "en": "Can I bring food for the children?",
+      "zh": "可以自带孩子的食物进馆吗？"
+    },
+    "extraAnswer": {
+      "es": "El recinto no admite alimentos ni bebidas del exterior. Dentro hay una cafetería para comprar refrigerios.",
+      "en": "Outside food and drinks are prohibited. There is a cafeteria on site for refreshments.",
+      "zh": "馆内禁止带入外食和饮料，需要加餐可到馆内咖啡厅。"
+    }
+  },
+  "los-tres-ojos": {
+    "mapName": "Parque Nacional Los Tres Ojos, Santo Domingo Este",
+    "focus": {
+      "es": "Compara la luz que entra por las aberturas con las paredes de caliza que rodean las lagunas. El recorrido cambia de perspectiva en cada descanso de la escalera.",
+      "en": "Compare the light entering through openings with the limestone walls around the lagoons. Each stair landing gives a different perspective.",
+      "zh": "留意洞口直射光和潭边石灰岩壁的对比。沿石阶下降时，每个休息平台看到的潭面角度都不同。"
+    },
+    "walk": {
+      "es": "Llega a la entrada de avenida Las Américas, baja por los escalones señalizados y deja tiempo para el regreso. Para añadir la cuarta laguna, sigue las señales hacia el embarque junto a La Nevera.",
+      "en": "Use the Avenida Las Américas entrance, descend the marked steps and allow time to climb back. For the fourth lagoon, follow signs to the raft by La Nevera.",
+      "zh": "从美洲大道入口进园，沿标示石阶下行，给爬回地面留足时间。想去第四座湖，按指示走到冰窖湖旁的木筏登船处。"
+    },
+    "photo": {
+      "es": "En los descansos, apoya la toma en el contraste entre roca oscura y agua iluminada. Deja el pasamanos libre para otros visitantes.",
+      "en": "At a landing, frame the contrast between dark rock and sunlit water. Keep the handrail clear for other visitors.",
+      "zh": "在休息平台用暗色洞壁衬托受光潭面取景，给其他游客留出扶栏通行的空间。"
+    },
+    "question": {
+      "es": "¿La balsa es indispensable para ver las tres lagunas de la cueva?",
+      "en": "Do I need the raft to see the three cave lagoons?",
+      "zh": "一定要坐木筏才能看到洞里的三座湖吗？"
+    },
+    "answer": {
+      "es": "Las tres lagunas interiores se recorren a pie. La balsa es un tramo opcional hacia la cuarta laguna y se paga aparte.",
+      "en": "The three cave lagoons are on the walking route. The raft is an optional extra to reach the fourth lagoon and costs separately.",
+      "zh": "步行路线可看洞内三座湖。木筏是通往第四座湖的可选行程，需要另付费。"
+    },
+    "extraQuestion": {
+      "es": "¿Qué hago si alguien del grupo evita las escaleras?",
+      "en": "What if someone in our group avoids stairs?",
+      "zh": "同行者不方便走台阶，怎么安排？"
+    },
+    "extraAnswer": {
+      "es": "Acuerden un punto de encuentro arriba antes de bajar. La visita a las lagunas de la cueva incluye un descenso y un ascenso por escalones.",
+      "en": "Agree on a meeting point above ground before descending. Visiting the cave lagoons means taking stairs down and back up.",
+      "zh": "下洞前先在地面约好会合点。参观洞内湖需要走石阶下去，并沿台阶回到地面。"
+    }
+  },
+  "zoologico-nacional": {
+    "mapName": "Parque Zoológico Nacional ZOODOM, Arroyo Hondo",
+    "focus": {
+      "es": "El tren permite ver un tramo amplio del parque. Si vas a pie, escoge unas pocas paradas y compara los refugios, la sombra y el espacio de cada recinto.",
+      "en": "The train covers a broad stretch of the zoo. On foot, pick a few stops and compare the shelter, shade and space in each enclosure.",
+      "zh": "园内小火车适合先看较大范围。步行则可挑几处展区，比较动物躲藏、避阴和活动的空间。"
+    },
+    "walk": {
+      "es": "Pide que te dejen en el acceso del zoológico en Arroyo Hondo. Pasa primero por caja y decide allí si vas a tomar el tren o a seguir el recorrido a pie.",
+      "en": "Ask to be dropped at the zoo entrance in Arroyo Hondo. Go to the ticket office first and choose the train or a walking visit there.",
+      "zh": "在阿罗约翁多的动物园入口下车，先到售票处，再决定乘小火车还是步行逛园。"
+    },
+    "photo": {
+      "es": "Desde la zona habilitada, espera a que el animal se acerque a una abertura visual. Usa el zoom para evitar acercarte a la barrera.",
+      "en": "From the designated viewing area, wait for the animal to move into a clear sightline. Use zoom instead of moving toward the barrier.",
+      "zh": "在指定观赏区等动物走到视线无遮挡的位置，再用变焦取景，无需靠近围栏。"
+    },
+    "question": {
+      "es": "¿Es obligatorio tomar el tren?",
+      "en": "Do we have to take the train?",
+      "zh": "必须坐园内小火车吗？"
+    },
+    "answer": {
+      "es": "El zoológico permite recorrerlo a pie. El tren es otra forma de conocer el parque y su servicio tiene tarifa propia publicada por ZOODOM.",
+      "en": "The zoo allows visits on foot. The train is another way to see the park and ZOODOM lists pricing for that service.",
+      "zh": "可以步行逛园。小火车是另一种游览方式，动物园单独公布了含小火车的服务价格。"
+    },
+    "extraQuestion": {
+      "es": "¿A qué hora cierra la taquilla del recorrido en tren?",
+      "en": "When does the train visit ticket office close?",
+      "zh": "小火车参观服务几点停止售票？"
+    },
+    "extraAnswer": {
+      "es": "La ficha de visitas indica cierre de boletería a las 15:30. Deja margen para llegar a caja antes de esa hora.",
+      "en": "The zoo’s visit listing gives a 15:30 ticket-office cutoff. Allow time to reach the ticket counter before then.",
+      "zh": "动物园参观服务页列出的售票截止时间为 15:30，请留出到达售票处的时间。"
+    }
+  },
+  "jardin-botanico": {
+    "mapName": "Jardín Botánico Nacional Dr. Rafael María Moscoso",
+    "focus": {
+      "es": "Contrasta el puente y el estanque del jardín japonés con una colección botánica donde puedas leer los rótulos de las especies.",
+      "en": "Compare the Japanese garden’s bridge and pond with a botanical collection where you can read the species labels.",
+      "zh": "先看日式庭园的小桥和水池，再到植物收藏区读物种标牌，对照两种园林的栽植方式。"
+    },
+    "walk": {
+      "es": "Entra por el acceso de República de Colombia con Los Próceres, consulta el plano del jardín y deja margen para volver al mismo punto si vas a tomar un taxi.",
+      "en": "Enter at República de Colombia and Los Próceres, consult the garden map and allow time to return to the same entrance for a taxi.",
+      "zh": "从哥伦比亚共和国大道与洛斯普罗塞雷斯大道一侧的入口进入，先看园区图。打车离开要留时间走回同一入口。"
+    },
+    "photo": {
+      "es": "En la orilla, coloca el puente fuera del centro y deja que el reflejo ocupe la parte inferior del encuadre.",
+      "en": "From the bank, place the bridge off center and leave the lower part of the frame for its reflection.",
+      "zh": "站在水岸，把小桥放在画面偏侧的位置，将下方留给水中倒影。"
+    },
+    "question": {
+      "es": "¿Puedo hacer un picnic en el jardín japonés?",
+      "en": "Can I have a picnic in the Japanese garden?",
+      "zh": "可以在日式庭园野餐吗？"
+    },
+    "answer": {
+      "es": "El jardín japonés no admite comida. Haz allí la visita al puente y al estanque y usa las zonas que indica el Jardín Botánico para el picnic.",
+      "en": "Food is prohibited in the Japanese garden. Visit the bridge and pond there and use the botanical garden’s designated picnic areas instead.",
+      "zh": "日式庭园内禁止带入食物，可在里面看桥和水池。野餐请使用植物园指定区域。"
+    },
+    "extraQuestion": {
+      "es": "¿Qué priorizo si solo tengo una hora?",
+      "en": "What should I prioritize if I have only an hour?",
+      "zh": "只有一小时怎么安排？"
+    },
+    "extraAnswer": {
+      "es": "Elige el jardín japonés como parada principal y reserva parte de la hora para volver a la entrada. Deja las colecciones alejadas para una visita más larga.",
+      "en": "Make the Japanese garden your main stop and set aside part of the hour to return to the entrance. Save the farther collections for a longer visit.",
+      "zh": "把日式庭园作为主站，并预留走回入口的时间。离入口较远的植物收藏区可留到下次细逛。"
     }
   },
 };

@@ -60,7 +60,14 @@ export const visitDetails: Record<string, VisitDetails | undefined> = {
   'museo-de-historia-y-geografia': culturePlaza,
   'museo-del-hombre-dominicano': culturePlaza,
   'jardin-botanico': { website: 'https://jbn.gob.do/' },
-  'zoologico-nacional': { website: 'https://zoodom.gob.do/' },
+  'zoologico-nacional': {
+    website: 'https://zoodom.gob.do/',
+    operator: { es: 'Parque Zoológico Nacional (ZOODOM)', en: 'National Zoo (ZOODOM)', zh: '多米尼加国家动物园（ZOODOM）' },
+  },
+  'acuario-nacional': {
+    website: 'https://acuarionacional.gob.do/',
+    operator: { es: 'Acuario Nacional', en: 'National Aquarium', zh: '多米尼加国家水族馆' },
+  },
   'museo-de-historia-natural': {
     transport: culturePlazaTransport,
     website: 'https://project.mnhn.gob.do/planea-tu-visita-2/horario',

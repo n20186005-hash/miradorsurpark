@@ -322,7 +322,12 @@ export default async function NearbyDetail({ params }: Props) {
           {notes && (
             <details className="rounded-xl p-5" style={nearbyCardStyle}>
               <summary className="cursor-pointer font-medium">{notes.question[locale]}</summary>
-              <div className="mt-2">{notes.answer[locale]}</div>
+              <div className="mt-2">
+                {notes.answer[locale]}
+                {notes.questionSource && (
+                  <a href={notes.questionSource} className={`block mt-2 ${nearbyLink}`} style={nearbyLinkStyle}>{copy.official}</a>
+                )}
+              </div>
             </details>
           )}
           {notes?.extraQuestion && notes.extraAnswer && (

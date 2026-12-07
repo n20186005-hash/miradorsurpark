@@ -278,25 +278,25 @@
     "slug": "acuario-nacional",
     "area": "east",
     "type": "venue",
-    "address": "Av. España, Santo Domingo Este",
+    "address": "Av. España 75, Sans Souci, Santo Domingo Este",
     "name": {
       "es": "Acuario Nacional",
       "en": "National Aquarium",
       "zh": "国家水族馆"
     },
     "guide": {
-      "es": "El túnel subacuático permite mirar los peces desde abajo; dale tiempo después a las vitrinas de especies del Caribe.",
-      "en": "The underwater tunnel lets you look up at the fish. Leave time afterwards for the Caribbean species displays.",
-      "zh": "先走水下隧道看看从头顶游过的鱼，再慢慢看加勒比海物种展区。"
+      "es": "En Sans Souci, recorre las salas marinas y de agua dulce del Acuario Nacional y deja tiempo para las áreas verdes.",
+      "en": "In Sans Souci, visit the National Aquarium’s marine and freshwater galleries and leave time for the grounds.",
+      "zh": "在桑苏西的国家水族馆，可先看海水和淡水展厅，再到室外绿地走走。"
     },
     "image": "/nearby/acuario-nacional.jpg",
     "source": "https://es.godominicanrepublic.com/que-hacer/acuario-nacional",
     "width": 1600,
     "height": 1068,
     "tip": {
-      "es": "Con niños, deja que se detengan en el túnel y comparen la silueta de los peces al pasar por encima y por los lados.",
-      "en": "With children, pause in the tunnel and compare the shapes of fish passing overhead and alongside you.",
-      "zh": "带孩子时可在隧道里停一停，看看鱼从头顶和身旁游过时的轮廓有什么不同。"
+      "es": "Con niños, elige algunas vitrinas para comparar cómo nadan los peces y deja una pausa entre las salas y el área exterior.",
+      "en": "With children, choose a few tanks to compare how fish swim and take a break between the galleries and the grounds.",
+      "zh": "带孩子时，选几个展缸比较鱼的游动方式，再到室外休息。"
     }
   },
   {
