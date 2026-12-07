@@ -492,5 +492,83 @@
       "en": "From the side path, take a wide view of the greenery and recreation area.",
       "zh": "从旁边的步道用广角拍林木与休闲区的整体布局。"
     }
+  },
+  "atarazanas-reales": {
+    "next": "plaza-de-espana",
+    "history": {
+      "es": "La colección reúne hallazgos de naufragios de los siglos XVI al XIX. Las salas muestran cómo la arqueología subacuática ayuda a interpretar esos objetos.",
+      "en": "The collection brings together finds from sixteenth- to nineteenth-century wrecks. The galleries show how underwater archaeology helps interpret these objects.",
+      "zh": "馆藏汇集 16 至 19 世纪的沉船发现，展厅介绍水下考古如何解读这些器物。"
+    },
+    "camera": {
+      "es": "Desde la acera, encuadra la secuencia de arcos sin bloquear la entrada.",
+      "en": "From the sidewalk, frame the row of arches while keeping the entrance clear.",
+      "zh": "从人行道取景，把一排拱门收进画面，给入口留出通道。"
+    }
+  },
+  "casa-del-cordon": {
+    "next": "atarazanas-reales",
+    "history": {
+      "es": "Una portada del siglo XVI da paso a una colección arqueológica que presenta la isla desde la perspectiva de sus primeros habitantes.",
+      "en": "A sixteenth-century doorway leads to an archaeological collection that presents the island through the lives of its first inhabitants.",
+      "zh": "穿过 16 世纪建筑的门廊，就能通过考古藏品了解岛上早期居民的生活。"
+    },
+    "camera": {
+      "es": "Desde la esquina, encuadra la portada de piedra junto al muro blanco.",
+      "en": "From the corner, frame the stone doorway against the white wall.",
+      "zh": "从街角拍摄，把石雕门框和白墙一起收入画面。"
+    }
+  },
+  "quinta-dominica": {
+    "next": "convento-de-los-dominicos",
+    "history": {
+      "es": "El centro combina exposiciones con conferencias, talleres y encuentros artísticos en el corazón de la Ciudad Colonial.",
+      "en": "In the heart of the Colonial City, the center pairs exhibitions with talks, workshops and arts events.",
+      "zh": "文化中心位于老城腹地，除了展览，也举办讲座、工作坊和艺术交流。"
+    },
+    "camera": {
+      "es": "Encuadra el sendero y las macetas desde el borde del patio.",
+      "en": "Frame the path and planters from the edge of the courtyard.",
+      "zh": "在庭院边缘取景，让小径和盆栽进入同一画面。"
+    }
+  },
+  "museo-infantil-trampolin": {
+    "next": "fortaleza-ozama",
+    "history": {
+      "es": "El museo ocupa una casa colonial del siglo XVI y cuenta con nueve salas permanentes, dos salas temporales y espacios para talleres.",
+      "en": "The museum occupies a sixteenth-century colonial house and has nine permanent galleries, two temporary galleries and workshop spaces.",
+      "zh": "博物馆设在一座 16 世纪的殖民时期宅邸内，有九间常设展厅、两间临展厅和工作坊空间。"
+    },
+    "camera": {
+      "es": "Fotografía la portada de ladrillo desde la calle y deja libre el paso al patio.",
+      "en": "Photograph the brick entrance from the street and keep the path into the courtyard clear.",
+      "zh": "从街上拍砖砌门面，为通往庭院的游客留出通道。"
+    }
+  },
+  "teatro-nacional-eduardo-brito": {
+    "next": "museo-de-arte-moderno",
+    "history": {
+      "es": "El teatro lleva el nombre de un cantante dominicano. En la cartelera aparecen por separado la sala Carlos Piantini, la José de Jesús Ravelo y otros espacios del recinto.",
+      "en": "The theater is named for a Dominican singer. Its calendar lists the Carlos Piantini and José de Jesús Ravelo halls and other spaces separately.",
+      "zh": "剧院以一位多米尼加歌唱家命名。节目表分列卡洛斯·皮安蒂尼厅、何塞·德赫苏斯·拉韦洛厅等不同场地。"
+    },
+    "camera": {
+      "es": "Desde la explanada, centra la escalinata y usa los arcos como marco.",
+      "en": "From the forecourt, center the steps and frame them with the arches.",
+      "zh": "站在前广场，把台阶放在画面中央，用两侧拱门构图。"
+    }
+  },
+  "museo-del-larimar": {
+    "next": "museo-del-ambar",
+    "history": {
+      "es": "El museo presenta el yacimiento dominicano de la pectolita azul y ofrece un recorrido que conecta la exhibición con la joyería artesanal.",
+      "en": "The museum introduces the Dominican deposit of blue pectolite and offers a visit that connects the exhibits with handmade jewelry.",
+      "zh": "馆内介绍多米尼加的蓝色针钠钙石矿床，参观可从矿石展览延伸至手工首饰。"
+    },
+    "camera": {
+      "es": "Desde la acera opuesta, encuadra el letrero y las puertas azules.",
+      "en": "From across the street, frame the sign and blue doorways together.",
+      "zh": "站在街对面，将招牌和蓝色门面一并拍入画面。"
+    }
   }
 }

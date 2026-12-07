@@ -948,5 +948,155 @@
       "en": "With children, use the play area as a meeting point and save time for the tree-lined path.",
       "zh": "带孩子来时，可以把游乐区当作会合点，再留一会儿走有树荫的步道。"
     }
+  },
+  {
+    "slug": "atarazanas-reales",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle La Atarazana 2, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Museo de las Atarazanas Reales",
+      "en": "Museo de las Atarazanas Reales",
+      "zh": "皇家船坞博物馆"
+    },
+    "guide": {
+      "es": "Entra por los arcos de ladrillo y recorre las salas de arqueología subacuática. Los objetos recuperados de naufragios ayudan a reconstruir la navegación caribeña.",
+      "en": "Enter through the brick arches and explore the underwater archaeology galleries. Finds recovered from wrecks tell the story of Caribbean navigation.",
+      "zh": "穿过砖砌拱门，走进水下考古展厅。从沉船打捞的器物看加勒比海航运的历史。"
+    },
+    "image": "https://image-tc.galaxy.tf/wijpeg-e8tii62f1fin2cby3zcxolhms/museo-naval-de-las-atarazanas-reales.jpg",
+    "source": "https://www.billinihotel.com/es/discover/naval-de-las-atarazanas-museo-naval-de-las-atarazanas",
+    "width": 1200,
+    "height": 800,
+    "tip": {
+      "es": "Ubica primero los naufragios en el relato de la exposición y compara después los objetos que viajaban en los barcos.",
+      "en": "Start by finding the wrecks in the exhibition narrative, then compare the objects carried on the ships.",
+      "zh": "先在展陈叙事里辨认几处沉船，再比较船上装载的不同器物。"
+    }
+  },
+  {
+    "slug": "casa-del-cordon",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Isabel La Católica esquina Emiliano Tejera, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Centro Cultural Taíno Casa del Cordón",
+      "en": "Centro Cultural Taíno Casa del Cordón",
+      "zh": "绳饰之家泰诺文化中心"
+    },
+    "guide": {
+      "es": "La casa colonial alberga la exposición «Nuestros primeros pobladores», con piezas prehispánicas de la colección de la Fundación García Arévalo.",
+      "en": "The colonial house hosts Our First Inhabitants, an exhibition of pre-Hispanic objects from the García Arévalo Foundation collection.",
+      "zh": "这座殖民时期宅邸设有「最早的居民」展，展出加西亚·阿雷瓦洛基金会收藏的前西班牙时期器物。"
+    },
+    "image": "https://casadelcordon.com/uploads/news/id53/MinistrodeCulturayJoseMarmol.jpg",
+    "source": "https://casadelcordon.com/Ministro-de-Cultura-y-Jose-Marmol-dialogan",
+    "width": 1200,
+    "height": 800,
+    "tip": {
+      "es": "Mira primero el cordón tallado de la portada y dedica el interior a la colección taína. Reserva con antelación si vas en grupo.",
+      "en": "Look for the carved cord around the doorway, then spend your indoor time on the Taíno collection. Book ahead for a group visit.",
+      "zh": "先找门框上雕刻的绳饰，入内后把时间留给泰诺藏品。团体参观提前预约。"
+    }
+  },
+  {
+    "slug": "quinta-dominica",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Padre Billini, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Quinta Dominica",
+      "en": "Quinta Dominica",
+      "zh": "多米尼卡庭院艺术中心"
+    },
+    "guide": {
+      "es": "Dos salas de exposiciones y un patio ajardinado dan a este centro cultural de Padre Billini un ritmo pausado entre las visitas de la Ciudad Colonial.",
+      "en": "Two exhibition rooms and a garden courtyard make this cultural center on Padre Billini a quiet stop between Colonial City sights.",
+      "zh": "帕德雷·比利尼街这座文化中心有两间展厅和一座植物庭院，适合在老城行程中留一段慢走时间。"
+    },
+    "image": "https://francescarobiou.com/wp-content/uploads/2025/09/Quinta-Dominica.jpg-1024x679.webp",
+    "source": "https://www.airial.travel/attractions/dominican-republic/santo-domingo/quinta-dominica-pi630rO2",
+    "width": 1024,
+    "height": 679,
+    "tip": {
+      "es": "Empieza por la muestra del día y deja el patio para el final. Consulta la agenda si buscas una charla o un taller.",
+      "en": "Start with the current exhibition and save the courtyard for last. Check the program if you want a talk or workshop.",
+      "zh": "先看当期展览，再到庭院歇脚。想参加讲座或工作坊，可先查活动日程。"
+    }
+  },
+  {
+    "slug": "museo-infantil-trampolin",
+    "area": "old",
+    "type": "venue",
+    "address": "Casa Rodrigo de Bastidas, Calle Las Damas, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Museo Infantil Trampolín",
+      "en": "Museo Infantil Trampolín",
+      "zh": "蹦床儿童博物馆"
+    },
+    "guide": {
+      "es": "La Casa Rodrigo de Bastidas alberga un museo familiar en el que el juego guía el recorrido por salas interactivas y sensoriales.",
+      "en": "Casa Rodrigo de Bastidas houses a family museum whose interactive and sensory galleries use play to guide children through the visit.",
+      "zh": "罗德里戈·德·巴斯蒂达斯故居内设有亲子博物馆，孩子可以通过游戏探索互动和感官展厅。"
+    },
+    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/f8/ab/80/caption.jpg?h=800&s=1&w=1400",
+    "source": "https://www.tripadvisor.com/Attraction_Review-g147289-d2408857-Reviews-Museo_Infantil_Trampolin-Santo_Domingo_Santo_Domingo_Province_Dominican_Republic.html",
+    "width": 1400,
+    "height": 800,
+    "tip": {
+      "es": "Reserva dos horas para el recorrido y deja que los niños marquen el ritmo en las actividades. Consulta al museo los horarios de inicio antes de salir.",
+      "en": "Set aside two hours for the visit and let the children set the pace at the activities. Check tour start times with the museum before leaving.",
+      "zh": "给全程留两小时，让孩子按自己的节奏参与互动。出发前向馆方查询场次开始时间。"
+    }
+  },
+  {
+    "slug": "teatro-nacional-eduardo-brito",
+    "area": "west",
+    "type": "venue",
+    "address": "Av. Máximo Gómez 35, Plaza de la Cultura, Gazcue, Santo Domingo",
+    "name": {
+      "es": "Teatro Nacional Eduardo Brito",
+      "en": "Teatro Nacional Eduardo Brito",
+      "zh": "爱德华多·布里托国家剧院"
+    },
+    "guide": {
+      "es": "Los arcos de travertino del Teatro Nacional dan a la Plaza de la Cultura. El programa reúne conciertos sinfónicos, ópera y teatro desde una sede inaugurada en 1973.",
+      "en": "The National Theatre’s travertine arches overlook Plaza de la Cultura. Opened in 1973, the venue hosts symphonic concerts, opera and plays.",
+      "zh": "国家剧院的洞石拱廊面向文化广场。这座 1973 年启用的剧院上演交响音乐会、歌剧和戏剧。"
+    },
+    "image": "https://www.diariolibre.com/binrepository/546x363/0c7/546d350/none/10904/LMPM/image_content_10472499_20180818174101.jpg",
+    "source": "https://www.diariolibre.com/revista/cultura/el-teatro-nacional-eduardo-brito-45-anos-despues-de-subir-su-primer-telon-luce-su-mejor-cara-GN10591869",
+    "width": 546,
+    "height": 350,
+    "tip": {
+      "es": "Para ver la fachada basta una parada corta. Si vas a una función, comprueba la sala y la hora en la cartelera y reserva el tiempo del espectáculo aparte.",
+      "en": "A short stop is enough for the façade. If attending a performance, check the hall and start time in the calendar and allow separate time for the show.",
+      "zh": "只看外观可短暂停留。若看演出，先在节目表确认场馆和开演时间，另留完整观演时段。"
+    }
+  },
+  {
+    "slug": "museo-del-larimar",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Isabel La Católica 54, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Museo del Larimar Dominicano",
+      "en": "Museo del Larimar Dominicano",
+      "zh": "多米尼加拉利玛博物馆"
+    },
+    "guide": {
+      "es": "Las vitrinas explican la formación del larimar, una pectolita azul de la República Dominicana. El recorrido enlaza la geología con la talla y el pulido de la piedra.",
+      "en": "The displays explain how larimar, a blue pectolite from the Dominican Republic, forms. The visit connects the stone’s geology with cutting and polishing.",
+      "zh": "展柜介绍多米尼加蓝色针钠钙石拉利玛的形成，把矿石地质与切磨工艺放在同一条参观线上。"
+    },
+    "image": "https://www.airial.travel/_next/image?q=75&url=https%3A%2F%2Fcoinventmediastorage.blob.core.windows.net%2Fmedia-storage-container%2Fgphoto_ChIJk6DLzT-Ir44RL9yyXDwGnSo_0.jpg&w=3840",
+    "source": "https://www.airial.travel/attractions/dominican-republic/santo-domingo/larimar-museum-UK9TTS63",
+    "width": 1200,
+    "height": 800,
+    "tip": {
+      "es": "Compara primero las muestras en bruto con las piezas pulidas; después pregunta por la visita al taller si te interesa el trabajo artesanal.",
+      "en": "Compare rough samples with polished pieces first, then ask about visiting the workshop if you want to see the craft behind them.",
+      "zh": "先对照原石与抛光成品；对手工加工感兴趣，再向馆方咨询工坊参观。"
+    }
   }
 ]

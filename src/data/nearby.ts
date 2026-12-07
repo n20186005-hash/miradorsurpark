@@ -21,3 +21,7 @@ export function nearbyAlternates(locale: string, slug?: string) {
 export function mapsQuery(place: NearbyPlace) {
   return encodeURIComponent(`${place.name.es}, ${place.address}, República Dominicana`);
 }
+
+export function photoUrl(image: string) {
+  return new URL(image, baseUrl).href;
+}

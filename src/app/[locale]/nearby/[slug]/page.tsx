@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import { routing, type Locale } from '@/i18n/routing';
-import { baseUrl, mapsQuery, nearbyAlternates, nearbyPath, nearbyPlaces } from '@/data/nearby';
+import { baseUrl, mapsQuery, nearbyAlternates, nearbyPath, nearbyPlaces, photoUrl } from '@/data/nearby';
 import { nearbyCopy } from '@/data/nearby-copy';
+import { nearbyRatings } from '@/data/nearby-ratings';
 import { visitDetails } from '@/data/nearby-visit';
 import { admissions, plans, practicalCopy } from '@/data/nearby-practical';
 import { editorialCopy, editorialDetails } from '@/data/nearby-editorial';
@@ -33,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title, description, alternates,
     openGraph: {
       title, description, url: alternates.canonical,
-      ...(place.image && { images: [baseUrl + place.image] }),
+      ...(place.image && { images: [photoUrl(place.image)] }),
     },
   };
 }
@@ -45,6 +46,12 @@ export default async function NearbyDetail({ params }: Props) {
   const copy = nearbyCopy[locale];
   const area = copy.areas[place.area as keyof typeof copy.areas];
   const visit = visitDetails[slug];
+  const rating = nearbyRatings[slug];
+  const ratingLocale = locale === 'es' ? 'es-DO' : locale;
+  const formatRating = new Intl.NumberFormat(ratingLocale);
+  const ratingScore = rating && `${formatRating.format(rating.score)}/5 (${formatRating.format(rating.count)})`;
+  const ratingDate = rating && new Intl.DateTimeFormat(ratingLocale, { dateStyle: 'medium', timeZone: 'UTC' })
+    .format(new Date(rating.readOn));
   const practical = practicalCopy[locale];
   const plan = plans[slug];
   const kind = plan.kind as keyof typeof practical.types;
@@ -52,6 +59,7 @@ export default async function NearbyDetail({ params }: Props) {
   const hours = admission?.hours?.[locale] ?? visit?.hours?.[locale] ?? practical.hoursByKind[kind];
   const tickets = admission?.price?.[locale] ?? practical.priceByKind[kind];
   const access = copy.types[place.type as keyof typeof copy.types];
+  const transport = visit?.transport?.[locale] ?? area[1];
   const duration = `${plan.minutes} ${practical.minutes}`;
   const lodging = practical.lodging[place.area as keyof typeof practical.lodging];
   const name = place.name[locale];
@@ -67,6 +75,7 @@ export default async function NearbyDetail({ params }: Props) {
   const walkable = (place.area === 'old' && next.area === 'old')
     || (place.address.startsWith('Plaza de la Cultura') && next.address.startsWith('Plaza de la Cultura'))
     || (place.slug === 'plaza-de-la-cultura' && next.address.startsWith('Plaza de la Cultura'))
+    || place.slug === 'teatro-nacional-eduardo-brito'
     || place.slug === 'obelisco-macho';
   const onward = `https://www.google.com/maps/dir/?api=1&origin=${query}&destination=${mapsQuery(next)}${walkable ? '&travelmode=walking' : ''}`;
   const group = nearbyPlaces.filter((entry) => entry.area === place.area);
@@ -78,7 +87,7 @@ export default async function NearbyDetail({ params }: Props) {
   const answers = [
     tip,
     hours,
-    area[1],
+    transport,
     <a key="map" href={map} className={nearbyLink} style={nearbyLinkStyle}>{copy.reviewsLink}</a>,
     nextLink,
     detail.camera[locale],
@@ -90,7 +99,7 @@ export default async function NearbyDetail({ params }: Props) {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'TouristAttraction', name, description: guide, url: canonical, hasMap: map, address: place.address,
-        ...(place.image && { image: baseUrl + place.image }) },
+        ...(place.image && { image: photoUrl(place.image) }) },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -112,7 +121,7 @@ export default async function NearbyDetail({ params }: Props) {
         <p className="mb-4">{hours}</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2">
           <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{editorial.map.replace('{name}', name)}</a>
-          <a href="#visitor-reviews" className={nearbyLink} style={nearbyLinkStyle}>{copy.reviews}</a>
+          <a href="#visitor-reviews" className={nearbyLink} style={nearbyLinkStyle}>{ratingScore ?? copy.reviews}</a>
         </div>
       </div>
       {place.image && (
@@ -154,6 +163,12 @@ export default async function NearbyDetail({ params }: Props) {
           <div><dt className="font-semibold">{practical.kind}</dt><dd>{practical.types[kind]}</dd></div>
           <div><dt className="font-semibold">{practical.duration}</dt><dd>{duration}</dd></div>
           <div><dt className="font-semibold">{copy.access}</dt><dd>{access}</dd></div>
+          {(admission?.hours || visit?.hours) && (
+            <div><dt className="font-semibold">{practical.hours}</dt><dd>{hours}</dd></div>
+          )}
+          {admission?.price && (
+            <div><dt className="font-semibold">{practical.tickets}</dt><dd>{tickets}</dd></div>
+          )}
           {visit && (
             <div>
               <dt className="font-semibold">{visit.operator ? copy.operator : copy.official}</dt>
@@ -173,7 +188,7 @@ export default async function NearbyDetail({ params }: Props) {
       </section>
       <section>
         <h2 className={nearbyHeading}>{copy.transport}</h2>
-        <p className="mb-3">{area[1]}</p>
+        <p className="mb-3">{transport}</p>
         <a href={directions} className={nearbyLink} style={nearbyLinkStyle}>{editorial.directions.replace('{name}', name)}</a>
       </section>
       <section>
@@ -193,7 +208,7 @@ export default async function NearbyDetail({ params }: Props) {
             </a>
           </li>
         </ol>
-        {related.slug !== next.slug && (
+        {related.slug !== slug && related.slug !== next.slug && (
           <p className="mt-4">
             <span className="mr-2">{copy.next}</span>
             <a href={nearbyPath(locale, related.slug)} className={nearbyLink} style={nearbyLinkStyle}>{related.name[locale]}</a>
@@ -214,6 +229,12 @@ export default async function NearbyDetail({ params }: Props) {
       </section>
       <section id="visitor-reviews" className="scroll-mt-24">
         <h2 className={nearbyHeading}>{copy.reviews}</h2>
+        {rating && (
+          <p className="mb-2">
+            <a href={rating.url} className={nearbyLink} style={nearbyLinkStyle}>Tripadvisor · {ratingScore}</a>
+            {' · '}<time dateTime={rating.readOn}>{ratingDate}</time>
+          </p>
+        )}
         <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{copy.reviewsLink}</a>
       </section>
       <section>

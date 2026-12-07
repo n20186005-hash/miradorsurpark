@@ -13,6 +13,50 @@ function schedule(days: Localized, times: string): Localized {
 }
 
 export const admissions: Record<string, Admission | undefined> = {
+  'casa-del-cordon': {
+    source: 'https://casadelcordon.com/index.php?page=informacion-general',
+    hours: schedule(tueSun, '09:30–18:30'),
+    price: {
+      es: 'Adultos RD$200, menores de 12 años RD$100 y mayores de 65 años gratis.',
+      en: 'Adults RD$200, children under 12 RD$100 and visitors over 65 free.',
+      zh: '成人 RD$200，12 岁以下儿童 RD$100，65 岁以上免费。',
+    },
+  },
+  'atarazanas-reales': {
+    source: 'https://museosrd.gob.do/museos/museo-de-las-atarazanas-reales-mar/',
+    price: {
+      es: 'Adultos residentes RD$200 y adultos no residentes US$7. Consulta la ficha del museo para tarifas reducidas.',
+      en: 'Resident adults RD$200 and nonresident adults US$7. See the museum listing for reduced rates.',
+      zh: '居民成人 RD$200，非居民成人 US$7。优惠票价见馆方资料。',
+    },
+  },
+  'quinta-dominica': {
+    source: 'https://museosrd.gob.do/museos/quinta-dominica/',
+    hours: {
+      es: 'Martes a viernes 09:30–18:00, sábado y domingo 12:00–21:00. Lunes cerrado.',
+      en: 'Tuesday to Friday 09:30–18:00, Saturday and Sunday 12:00–21:00. Closed Monday.',
+      zh: '周二至周五 09:30–18:00，周六和周日 12:00–21:00。周一闭馆。',
+    },
+  },
+  'museo-infantil-trampolin': {
+    source: 'https://museosrd.gob.do/museos/museo-infantil-trampolin/',
+    price: {
+      es: 'Entrada general RD$150. Escuelas públicas, iglesias y ONG RD$75.',
+      en: 'General admission RD$150. Public schools, churches and NGOs RD$75.',
+      zh: '普通门票 RD$150。公立学校、教会及非政府组织 RD$75。',
+    },
+  },
+  'teatro-nacional-eduardo-brito': {
+    source: 'https://teatronacional.gob.do/programacion/calendario/',
+  },
+  'museo-del-larimar': {
+    source: 'https://es.godominicanrepublic.com/que-hacer/museo-del-larimar',
+    hours: {
+      es: 'Para elegir la hora de visita, consulta el sitio del museo o llama al 809-682-3309.',
+      en: 'To choose a visiting time, check the museum website or call 809-682-3309.',
+      zh: '安排参观时间可查询馆方网站，或致电 809-682-3309。',
+    },
+  },
   'palacio-de-bellas-artes': { source: 'https://www.bellasartesrd.gob.do/' },
   'museo-del-hombre-dominicano': {
     source: 'https://museosrd.gob.do/museos/museo-del-hombre-dominicano/',

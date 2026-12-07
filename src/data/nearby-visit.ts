@@ -1,4 +1,5 @@
 import type { Locale } from '@/i18n/routing';
+import newVisitDetails from './nearby-new-visit.json';
 
 type Localized = Record<Locale, string>;
 
@@ -6,6 +7,7 @@ type VisitDetails = {
   website: string;
   operator?: Localized;
   hours?: Localized;
+  transport?: Localized;
 };
 
 const culture = {
@@ -21,15 +23,33 @@ const cityHall = {
 };
 
 const municipality = { website: 'https://adn.gob.do/', operator: cityHall };
+const culturePlazaTransport = {
+  es: 'Toma la línea 1 hasta Casandra Damirón y sal hacia Plaza de la Cultura. Dentro de la plaza, sigue los carteles hasta la entrada indicada en el mapa.',
+  en: 'Take Line 1 to Casandra Damirón and exit toward Plaza de la Cultura. In the plaza, follow signs to the entrance shown on the map.',
+  zh: '搭地铁 1 号线到卡桑德拉·达米龙站，往文化广场方向出站。进入广场后，按标牌走到地图所示入口。',
+};
+const culturePlaza = {
+  website: 'https://cultura.gob.do/',
+  operator: culture,
+  transport: culturePlazaTransport,
+};
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  ...newVisitDetails,
   'parque-las-praderas': municipality,
-  'plaza-de-la-cultura': { website: 'https://cultura.gob.do/', operator: culture },
-  'museo-de-historia-y-geografia': { website: 'https://cultura.gob.do/', operator: culture },
-  'museo-del-hombre-dominicano': { website: 'https://cultura.gob.do/', operator: culture },
+  'museo-de-arte-moderno': {
+    ...culturePlaza,
+    website: 'https://museosrd.gob.do/museos/museo-de-arte-moderno/',
+  },
+  'museo-de-las-casas-reales': { website: 'https://museosrd.gob.do/museos/museo-de-las-casas-reales/' },
+  'museo-de-la-resistencia': { website: 'https://www.museodelaresistencia.com/lugares/museo-memorial-de-la-resistencia-dominicana' },
+  'plaza-de-la-cultura': culturePlaza,
+  'museo-de-historia-y-geografia': culturePlaza,
+  'museo-del-hombre-dominicano': culturePlaza,
   'jardin-botanico': { website: 'https://jbn.gob.do/' },
   'zoologico-nacional': { website: 'https://zoodom.gob.do/' },
   'museo-de-historia-natural': {
+    transport: culturePlazaTransport,
     website: 'https://project.mnhn.gob.do/planea-tu-visita-2/horario',
     hours: {
       es: 'Martes a domingo de 9:00 a. m. a 5:00 p. m. La boletería cierra a las 4:00 p. m. En feriados, el museo cierra a las 4:00 p. m. y la boletería a las 3:00 p. m.',

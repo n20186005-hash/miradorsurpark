@@ -1,0 +1,80 @@
+{
+  "atarazanas-reales": {
+    "website": "https://museosrd.gob.do/museos/museo-de-las-atarazanas-reales-mar/",
+    "operator": {
+      "es": "Museo de las Atarazanas Reales",
+      "en": "Museo de las Atarazanas Reales",
+      "zh": "皇家船坞博物馆"
+    },
+    "transport": {
+      "es": "Desde Plaza de España, busca la fachada con el letrero MAR en Calle La Atarazana.",
+      "en": "From Plaza de España, look for the façade marked MAR on Calle La Atarazana.",
+      "zh": "从西班牙广场步行到阿塔拉萨纳街，认准挂有 MAR 标志的立面。"
+    }
+  },
+  "casa-del-cordon": {
+    "website": "https://museosrd.gob.do/museos/centro-cultural-taino-casa-del-cordon/",
+    "operator": {
+      "es": "Centro Cultural Taíno Casa del Cordón",
+      "en": "Centro Cultural Taíno Casa del Cordón",
+      "zh": "绳饰之家泰诺文化中心"
+    },
+    "transport": {
+      "es": "Desde Plaza de España, sigue Emiliano Tejera hasta la esquina con Isabel La Católica.",
+      "en": "From Plaza de España, follow Emiliano Tejera to its corner with Isabel La Católica.",
+      "zh": "从西班牙广场沿埃米利亚诺·特赫拉街走，到伊莎贝尔天主教女王街的交叉口。"
+    }
+  },
+  "quinta-dominica": {
+    "website": "https://museosrd.gob.do/museos/quinta-dominica/",
+    "operator": {
+      "es": "Quinta Dominica",
+      "en": "Quinta Dominica",
+      "zh": "多米尼卡庭院艺术中心"
+    },
+    "transport": {
+      "es": "Desde el Convento de los Dominicos, continúa por Padre Billini y busca el acceso de Quinta Dominica.",
+      "en": "From the Dominican Convent, continue along Padre Billini and look for the Quinta Dominica entrance.",
+      "zh": "从多明我会修道院沿帕德雷·比利尼街继续走，找 Quinta Dominica 的入口。"
+    }
+  },
+  "museo-infantil-trampolin": {
+    "website": "https://museosrd.gob.do/museos/museo-infantil-trampolin/",
+    "operator": {
+      "es": "Museo Infantil Trampolín",
+      "en": "Museo Infantil Trampolín",
+      "zh": "蹦床儿童博物馆"
+    },
+    "transport": {
+      "es": "En Calle Las Damas busca la Casa Rodrigo de Bastidas, junto al entorno de la Fortaleza Ozama.",
+      "en": "On Calle Las Damas, look for Casa Rodrigo de Bastidas near Fortaleza Ozama.",
+      "zh": "在贵妇街找罗德里戈·德·巴斯蒂达斯故居，入口在奥萨马堡垒附近。"
+    }
+  },
+  "teatro-nacional-eduardo-brito": {
+    "website": "https://teatronacional.gob.do/",
+    "operator": {
+      "es": "Teatro Nacional Eduardo Brito",
+      "en": "Teatro Nacional Eduardo Brito",
+      "zh": "爱德华多·布里托国家剧院"
+    },
+    "transport": {
+      "es": "Toma la línea 1 del metro hasta Casandra Damirón y sal hacia Plaza de la Cultura.",
+      "en": "Take metro Line 1 to Casandra Damirón and exit toward Plaza de la Cultura.",
+      "zh": "搭地铁 1 号线到卡桑德拉·达米龙站，从文化广场方向出站。"
+    }
+  },
+  "museo-del-larimar": {
+    "website": "https://museosrd.gob.do/museos/museo-del-larimar-dominicano/",
+    "operator": {
+      "es": "Museo del Larimar Dominicano",
+      "en": "Museo del Larimar Dominicano",
+      "zh": "多米尼加拉利玛博物馆"
+    },
+    "transport": {
+      "es": "Desde Parque Colón, llega a Isabel La Católica y busca el número 54 y el letrero Larimar.",
+      "en": "From Parque Colón, walk to Isabel La Católica and look for number 54 and the Larimar sign.",
+      "zh": "从哥伦布公园步行到伊莎贝尔天主教女王街，找到 54 号和 Larimar 招牌。"
+    }
+  }
+}

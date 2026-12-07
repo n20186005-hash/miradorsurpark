@@ -340,5 +340,59 @@
       "en": "With children, make the playground your meeting point and add the shaded path before leaving.",
       "zh": "带孩子时把游乐区设为会合点，离开前再走一段林荫步道。"
     }
+  },
+  "atarazanas-reales": {
+    "kind": "museum",
+    "minutes": "45–75",
+    "plan": {
+      "es": "Ubica primero los naufragios en el relato de la exposición y compara después los objetos que viajaban en los barcos.",
+      "en": "Start by finding the wrecks in the exhibition narrative, then compare the objects carried on the ships.",
+      "zh": "先在展陈叙事里辨认几处沉船，再比较船上装载的不同器物。"
+    }
+  },
+  "casa-del-cordon": {
+    "kind": "museum",
+    "minutes": "40–65",
+    "plan": {
+      "es": "Mira primero el cordón tallado de la portada y dedica el interior a la colección taína. Reserva con antelación si vas en grupo.",
+      "en": "Look for the carved cord around the doorway, then spend your indoor time on the Taíno collection. Book ahead for a group visit.",
+      "zh": "先找门框上雕刻的绳饰，入内后把时间留给泰诺藏品。团体参观提前预约。"
+    }
+  },
+  "quinta-dominica": {
+    "kind": "museum",
+    "minutes": "30–50",
+    "plan": {
+      "es": "Empieza por la muestra del día y deja el patio para el final. Consulta la agenda si buscas una charla o un taller.",
+      "en": "Start with the current exhibition and save the courtyard for last. Check the program if you want a talk or workshop.",
+      "zh": "先看当期展览，再到庭院歇脚。想参加讲座或工作坊，可先查活动日程。"
+    }
+  },
+  "museo-infantil-trampolin": {
+    "kind": "museum",
+    "minutes": "120",
+    "plan": {
+      "es": "Reserva dos horas para el recorrido y deja que los niños marquen el ritmo en las actividades. Consulta al museo los horarios de inicio antes de salir.",
+      "en": "Set aside two hours for the visit and let the children set the pace at the activities. Check tour start times with the museum before leaving.",
+      "zh": "给全程留两小时，让孩子按自己的节奏参与互动。出发前向馆方查询场次开始时间。"
+    }
+  },
+  "teatro-nacional-eduardo-brito": {
+    "kind": "performance",
+    "minutes": "20–30",
+    "plan": {
+      "es": "Para ver la fachada basta una parada corta. Si vas a una función, comprueba la sala y la hora en la cartelera y reserva el tiempo del espectáculo aparte.",
+      "en": "A short stop is enough for the façade. If attending a performance, check the hall and start time in the calendar and allow separate time for the show.",
+      "zh": "只看外观可短暂停留。若看演出，先在节目表确认场馆和开演时间，另留完整观演时段。"
+    }
+  },
+  "museo-del-larimar": {
+    "kind": "museum",
+    "minutes": "30–50",
+    "plan": {
+      "es": "Compara primero las muestras en bruto con las piezas pulidas; después pregunta por la visita al taller si te interesa el trabajo artesanal.",
+      "en": "Compare rough samples with polished pieces first, then ask about visiting the workshop if you want to see the craft behind them.",
+      "zh": "先对照原石与抛光成品；对手工加工感兴趣，再向馆方咨询工坊参观。"
+    }
   }
 }
