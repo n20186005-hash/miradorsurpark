@@ -726,5 +726,161 @@
       "en": "From Isabel La Católica, frame the institute’s sign with the historic entrance.",
       "zh": "从伊莎贝尔天主教女王街取景，把研究院招牌和旧宅入口一起拍进去。"
     }
+  },
+  "iglesia-santa-clara": {
+    "next": "parque-duarte",
+    "history": {
+      "es": "El conjunto conventual se remonta al siglo XVI. Su fachada austera da a la esquina de Padre Billini e Isabel La Católica.",
+      "en": "The convent complex dates to the sixteenth century. Its restrained façade faces the corner of Padre Billini and Isabel La Católica.",
+      "zh": "修道院建筑群可追溯至 16 世纪。朴素的立面就在帕德雷·比利尼街与伊莎贝尔天主教女王街的交角。"
+    },
+    "camera": {
+      "es": "Encuadra la portada y el tramo de muro desde la esquina pública, dejando libre el paso.",
+      "en": "Frame the doorway and wall from the public corner without blocking the pavement.",
+      "zh": "从公共街角取景，把门廊和一段外墙放在同一画面，给行人让出通道。"
+    }
+  },
+  "capilla-los-remedios": {
+    "next": "museo-de-las-casas-reales",
+    "history": {
+      "es": "Esta pequeña capilla de Las Damas es un contrapunto a los grandes edificios civiles de la calle. La portada de ladrillo señala el acceso.",
+      "en": "This small chapel on Las Damas contrasts with the street’s larger civic buildings. Its brick portal marks the entrance.",
+      "zh": "贵妇街上的这座小堂与街上体量较大的行政建筑形成对照，砖砌门廊标示入口。"
+    },
+    "camera": {
+      "es": "Desde la acera, centra el portal y deja margen para mostrar la proporción de la fachada.",
+      "en": "From the pavement, center the portal and leave enough space to show the proportions of the façade.",
+      "zh": "在人行道上以门廊为中心，留出两侧空间表现立面比例。"
+    }
+  },
+  "iglesia-san-lazaro": {
+    "next": "fuerte-de-la-concepcion",
+    "history": {
+      "es": "La iglesia formó parte de un conjunto hospitalario en el borde histórico de la ciudad. La escala del templo conserva el carácter de iglesia de barrio.",
+      "en": "The church formed part of a hospital complex on the historic edge of the city. Its scale retains the character of a neighborhood church.",
+      "zh": "教堂曾属于历史城区边缘的一处医院建筑群，体量仍保留着街区教堂的特色。"
+    },
+    "camera": {
+      "es": "La vista diagonal desde la esquina reúne el frente y el lateral del templo sin invadir la calzada.",
+      "en": "A diagonal view from the corner takes in the front and side while keeping you off the road.",
+      "zh": "从街角斜拍可同时看到正面和侧墙，留在人行道上完成取景。"
+    }
+  },
+  "santuario-altagracia": {
+    "next": "hospital-san-nicolas-de-bari",
+    "history": {
+      "es": "El templo del siglo XX se levantó junto al antiguo Hospital San Nicolás de Bari e incorpora su capilla histórica. El campanario identifica el santuario en la esquina.",
+      "en": "The twentieth-century church was built beside the old San Nicolás de Bari Hospital and incorporates its historic chapel. The bell tower identifies the sanctuary at the corner.",
+      "zh": "这座 20 世纪教堂建在圣尼古拉斯德巴里医院旧址旁，并纳入旧医院小堂。街角的钟楼很容易辨认。"
+    },
+    "camera": {
+      "es": "Usa la esquina opuesta para encuadrar el campanario y el volumen principal juntos.",
+      "en": "Use the opposite corner to frame the bell tower and the main building together.",
+      "zh": "从斜对面街角取景，把钟楼和教堂主体一起拍进去。"
+    }
+  },
+  "fuerte-de-la-concepcion": {
+    "next": "parque-independencia",
+    "history": {
+      "es": "El baluarte defendía el frente occidental de la ciudad amurallada. Su posición permite seguir la antigua línea defensiva desde Independencia.",
+      "en": "The bastion defended the western edge of the walled city. Its position helps trace the old defensive line from Independence Park.",
+      "zh": "堡垒曾守卫城墙西侧。从独立公园走过来，可以顺着街巷辨认旧城防线。"
+    },
+    "camera": {
+      "es": "Desde espacio público, toma el muro en diagonal para destacar su grosor y la línea de la calle.",
+      "en": "From public space, frame the wall diagonally to show its thickness and the street line.",
+      "zh": "从公共步行区斜拍，把墙体厚度与街道走向一起表现出来。"
+    }
+  },
+  "puerta-de-san-diego": {
+    "next": "plaza-de-espana",
+    "history": {
+      "es": "La llamada Puerta de la Mar conectaba la ciudad amurallada con el puerto. La escalinata hace visible el desnivel entre el río y la plaza.",
+      "en": "The Sea Gate connected the walled city to the port. Its steps show the difference in elevation between the river and the square.",
+      "zh": "这座又称海门的城门曾连接老城与港口。石阶直观地表现出河岸与西班牙广场的高差。"
+    },
+    "camera": {
+      "es": "Desde un punto peatonal, encuadra el arco y los primeros peldaños para mostrar la conexión entre ambos niveles.",
+      "en": "From a pedestrian spot, frame the arch and the first steps to show the link between levels.",
+      "zh": "在步行区把拱门和前几级石阶拍进画面，表现上下两层的联系。"
+    }
+  },
+  "fuerte-san-jose": {
+    "next": "monumento-montesinos",
+    "history": {
+      "es": "El bastión de San José protegía el borde meridional de la ciudad. Su muro exterior sigue la línea costera junto al paseo Billini.",
+      "en": "The San José bastion protected the southern edge of the city. Its outer wall follows the waterfront beside Paseo Billini.",
+      "zh": "圣何塞堡曾守卫老城南缘，外墙沿比利尼滨海步道一带展开。"
+    },
+    "camera": {
+      "es": "Encuadra la esquina del muro desde el paseo para que se entienda su relación con el mar.",
+      "en": "Frame the corner of the wall from the promenade to show its relationship to the sea.",
+      "zh": "从步道拍堡墙转角，在画面中留出一段海岸线。"
+    }
+  },
+  "mercado-modelo": {
+    "next": "barrio-chino",
+    "history": {
+      "es": "El Mercado Modelo es un mercado de artesanía de la avenida Mella. La fachada identifica el recinto y los puestos marcan el ritmo de la visita.",
+      "en": "Mercado Modelo is an artisan market on Avenida Mella. Its street frontage marks the site and the stalls shape the visit.",
+      "zh": "莫德洛市场位于梅利亚大道，以手工艺摊位为主。先认准临街门面，再按摊位慢慢逛。"
+    },
+    "camera": {
+      "es": "Fotografía el acceso desde la acera; pide permiso antes de encuadrar un puesto o a sus vendedores.",
+      "en": "Photograph the entrance from the pavement and ask before framing a stall or its vendors.",
+      "zh": "从人行道拍市场入口。拍摊位或店员前，先征得同意。"
+    }
+  },
+  "barrio-chino": {
+    "next": "mercado-modelo",
+    "history": {
+      "es": "El corredor de la avenida Duarte reúne comercios y restaurantes de la comunidad china. El arco ayuda a reconocer la entrada al barrio.",
+      "en": "The Avenida Duarte corridor is home to Chinese community shops and restaurants. The arch marks an entrance to the neighborhood.",
+      "zh": "杜阿尔特大道一段聚集华人商铺和餐馆，街口牌楼可用来辨认街区入口。"
+    },
+    "camera": {
+      "es": "Encuadra el arco desde una esquina peatonal y deja visible el eje de la avenida.",
+      "en": "Frame the arch from a pedestrian corner with the line of the avenue still visible.",
+      "zh": "从人行街角把牌楼和大道的延伸方向一起拍进去。"
+    }
+  },
+  "plaza-guibia": {
+    "next": "palacio-de-bellas-artes",
+    "history": {
+      "es": "Güibia abre una explanada junto al Caribe en el eje del Malecón. Es una parada con vistas al mar antes de seguir hacia Gazcue.",
+      "en": "Güibia opens onto a seafront plaza on the Malecón. It is a place to pause by the Caribbean before continuing toward Gazcue.",
+      "zh": "吉比亚广场位于滨海大道的加勒比海一侧，可在这里看海，再往加斯奎街区走。"
+    },
+    "camera": {
+      "es": "Coloca la línea del mar en el tercio superior y deja la explanada en primer plano.",
+      "en": "Place the sea line in the upper third and keep the seafront plaza in the foreground.",
+      "zh": "把海平线放在画面上三分之一，让滨海广场留在前景。"
+    }
+  },
+  "museo-del-ron": {
+    "next": "casa-del-cordon",
+    "history": {
+      "es": "El museo de Isabel La Católica presenta el ron dominicano a través de la caña y la destilación. El patio y el bar forman parte del espacio.",
+      "en": "The museum on Isabel La Católica presents Dominican rum through the story of sugar cane and distillation. The courtyard and bar are part of the venue.",
+      "zh": "馆内从甘蔗和蒸馏工艺讲起，介绍多米尼加朗姆酒。庭院和酒吧也是场馆的一部分。"
+    },
+    "camera": {
+      "es": "Desde la calle, incluye el rótulo antiguo y el marco de la puerta.",
+      "en": "From the street, frame the old sign with the doorway.",
+      "zh": "从街上取景，把旧招牌和门框放在同一张照片里。"
+    }
+  },
+  "kahkow-experience": {
+    "next": "fortaleza-ozama",
+    "history": {
+      "es": "La experiencia de Las Damas explica el camino del cacao dominicano hasta el chocolate. Las experiencias y talleres ocupan el local de Kahkow en la Ciudad Colonial.",
+      "en": "The Las Damas venue follows Dominican cacao from bean to chocolate. Kahkow runs experiences and workshops in its Colonial City location.",
+      "zh": "这处贵妇街场馆介绍多米尼加可可从豆子变成巧克力的过程，也有独立安排的体验和工坊。"
+    },
+    "camera": {
+      "es": "Fotografía el letrero desde Las Damas y pregunta al personal antes de tomar fotos durante un taller.",
+      "en": "Photograph the sign from Las Damas and ask staff before taking photos during a workshop.",
+      "zh": "从贵妇街拍门口招牌。参加工坊时，拍照前先询问工作人员。"
+    }
   }
 }

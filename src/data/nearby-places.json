@@ -1399,5 +1399,305 @@
       "en": "Start with the objects and documents before moving to the wax scenes. Afterward, walk to the church where Duarte was baptized.",
       "zh": "先看物件与历史文件，再看蜡像场景。参观后可步行到杜阿尔特受洗的教堂。"
     }
+  },
+  {
+    "slug": "iglesia-santa-clara",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle Padre Billini esq. Isabel La Católica, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Iglesia y Convento de Santa Clara",
+      "en": "Santa Clara Church and Convent",
+      "zh": "圣克拉拉教堂与修道院"
+    },
+    "guide": {
+      "es": "El conjunto conventual se remonta al siglo XVI. Su fachada austera da a la esquina de Padre Billini e Isabel La Católica.",
+      "en": "The convent complex dates to the sixteenth century. Its restrained façade faces the corner of Padre Billini and Isabel La Católica.",
+      "zh": "修道院建筑群可追溯至 16 世纪。朴素的立面就在帕德雷·比利尼街与伊莎贝尔天主教女王街的交角。"
+    },
+    "image": "/nearby/iglesia-santa-clara.webp",
+    "source": "https://listindiario.com/la-vida/20251119/ciudad-colonial-tradicion-ofrecer-huevos-santa-clara_882804.html",
+    "width": 650,
+    "height": 650,
+    "tip": {
+      "es": "Desde Parque Duarte, sigue Padre Billini hacia Isabel La Católica y compara la escala de la portada con la del muro conventual.",
+      "en": "From Parque Duarte, follow Padre Billini to Isabel La Católica and compare the scale of the doorway with the convent wall.",
+      "zh": "从杜阿尔特公园沿帕德雷·比利尼街走到路口，对照小巧门廊与修道院外墙的尺度。"
+    }
+  },
+  {
+    "slug": "capilla-los-remedios",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle Las Damas esq. Mercedes, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Capilla de los Remedios",
+      "en": "Chapel of Los Remedios",
+      "zh": "洛斯雷梅迪奥斯小堂"
+    },
+    "guide": {
+      "es": "Esta pequeña capilla de Las Damas es un contrapunto a los grandes edificios civiles de la calle. La portada de ladrillo señala el acceso.",
+      "en": "This small chapel on Las Damas contrasts with the street’s larger civic buildings. Its brick portal marks the entrance.",
+      "zh": "贵妇街上的这座小堂与街上体量较大的行政建筑形成对照，砖砌门廊标示入口。"
+    },
+    "image": "/nearby/capilla-los-remedios.webp",
+    "source": "https://www.diariolibre.com/actualidad/ciudad/2025/09/03/devuelven-esplendor-a-quince-edificaciones-de-la-zona-colonial/3232538",
+    "width": 820,
+    "height": 547,
+    "tip": {
+      "es": "Desde las Casas Reales, sigue Las Damas y detente junto a Mercedes para ver de cerca el contorno del arco.",
+      "en": "From the Royal Houses, follow Las Damas and stop by Mercedes to look closely at the curve of the arch.",
+      "zh": "从皇家宫殿博物馆沿贵妇街走到梅塞德斯街口，停下来细看砖拱轮廓。"
+    }
+  },
+  {
+    "slug": "iglesia-san-lazaro",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle Santomé esq. Juan Isidro Pérez, sector San Lázaro, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Iglesia de San Lázaro",
+      "en": "San Lázaro Church",
+      "zh": "圣拉萨罗教堂"
+    },
+    "guide": {
+      "es": "La iglesia formó parte de un conjunto hospitalario en el borde histórico de la ciudad. La escala del templo conserva el carácter de iglesia de barrio.",
+      "en": "The church formed part of a hospital complex on the historic edge of the city. Its scale retains the character of a neighborhood church.",
+      "zh": "教堂曾属于历史城区边缘的一处医院建筑群，体量仍保留着街区教堂的特色。"
+    },
+    "image": "/nearby/iglesia-san-lazaro.webp",
+    "source": "https://www.visitdominicanrepublic.org/church-and-hospital-san-lazaro-santo-domingo",
+    "width": 820,
+    "height": 543,
+    "tip": {
+      "es": "Desde el entorno de la muralla occidental, entra en el barrio de San Lázaro y ubica el templo en Santomé con Juan Isidro Pérez.",
+      "en": "From the western wall area, walk into San Lázaro and look for the church at Santomé and Juan Isidro Pérez.",
+      "zh": "从西侧城墙一带走进圣拉萨罗街区，到桑托梅街与胡安·伊西德罗·佩雷斯街交角。"
+    }
+  },
+  {
+    "slug": "santuario-altagracia",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle Hostos esq. Las Mercedes, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Santuario Nuestra Señora de la Altagracia",
+      "en": "Our Lady of Altagracia Sanctuary",
+      "zh": "阿尔塔格拉西亚圣母圣堂"
+    },
+    "guide": {
+      "es": "El templo del siglo XX se levantó junto al antiguo Hospital San Nicolás de Bari e incorpora su capilla histórica. El campanario identifica el santuario en la esquina.",
+      "en": "The twentieth-century church was built beside the old San Nicolás de Bari Hospital and incorporates its historic chapel. The bell tower identifies the sanctuary at the corner.",
+      "zh": "这座 20 世纪教堂建在圣尼古拉斯德巴里医院旧址旁，并纳入旧医院小堂。街角的钟楼很容易辨认。"
+    },
+    "image": "/nearby/santuario-altagracia.webp",
+    "source": "https://laguiadelasiglesias.org/iglesias/distrito-nacional/santuario-nuestra-senora-de-la-altagracia",
+    "width": 820,
+    "height": 546,
+    "tip": {
+      "es": "Desde las ruinas del hospital, continúa hasta Hostos con Las Mercedes. Observa cómo cambia el carácter del conjunto entre las ruinas y el templo activo.",
+      "en": "From the hospital ruins, continue to Hostos and Las Mercedes to see the shift from the ruins to an active church.",
+      "zh": "从医院遗址走到奥斯托斯街与梅塞德斯街口，对照医院遗迹与仍在使用的教堂。"
+    }
+  },
+  {
+    "slug": "fuerte-de-la-concepcion",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle Palo Hincado esq. Las Mercedes, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Fuerte de la Concepción",
+      "en": "Fort of La Concepción",
+      "zh": "康塞普西翁堡"
+    },
+    "guide": {
+      "es": "El baluarte defendía el frente occidental de la ciudad amurallada. Su posición permite seguir la antigua línea defensiva desde Independencia.",
+      "en": "The bastion defended the western edge of the walled city. Its position helps trace the old defensive line from Independence Park.",
+      "zh": "堡垒曾守卫城墙西侧。从独立公园走过来，可以顺着街巷辨认旧城防线。"
+    },
+    "image": "/nearby/fuerte-de-la-concepcion.webp",
+    "source": "https://www.minube.com/rincon/fuerte-de-la-concepcion-a3615987",
+    "width": 820,
+    "height": 461,
+    "tip": {
+      "es": "Desde Parque Independencia, sigue Palo Hincado al norte hasta Las Mercedes y mira el encuentro del muro con la esquina.",
+      "en": "From Independence Park, follow Palo Hincado north to Las Mercedes and look at how the wall meets the corner.",
+      "zh": "从独立公园沿帕洛因卡多街往北走至梅塞德斯街，观察堡墙转角接入街道的位置。"
+    }
+  },
+  {
+    "slug": "puerta-de-san-diego",
+    "area": "old",
+    "type": "facade",
+    "address": "Av. Francisco Alberto Caamaño Deñó, junto a Plaza de España, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Puerta de San Diego",
+      "en": "San Diego Gate",
+      "zh": "圣迭戈门"
+    },
+    "guide": {
+      "es": "La llamada Puerta de la Mar conectaba la ciudad amurallada con el puerto. La escalinata hace visible el desnivel entre el río y la plaza.",
+      "en": "The Sea Gate connected the walled city to the port. Its steps show the difference in elevation between the river and the square.",
+      "zh": "这座又称海门的城门曾连接老城与港口。石阶直观地表现出河岸与西班牙广场的高差。"
+    },
+    "image": "/nearby/puerta-de-san-diego.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Puerta_de_San_Diego.jpg",
+    "width": 820,
+    "height": 611,
+    "tip": {
+      "es": "Desde Plaza de España, busca la bajada hacia la avenida del puerto. Si evitas escaleras, contempla el conjunto desde el nivel de la plaza.",
+      "en": "From Plaza de España, look for the descent toward the port avenue. If avoiding stairs, view the setting from plaza level.",
+      "zh": "从西班牙广场找向港口大道下行的石阶。不方便走台阶时，可留在广场层观察城门的位置。"
+    }
+  },
+  {
+    "slug": "fuerte-san-jose",
+    "area": "old",
+    "type": "facade",
+    "address": "Paseo Presidente Billini esq. 19 de Marzo, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Fuerte de San José",
+      "en": "Fort San José",
+      "zh": "圣何塞堡"
+    },
+    "guide": {
+      "es": "El bastión de San José protegía el borde meridional de la ciudad. Su muro exterior sigue la línea costera junto al paseo Billini.",
+      "en": "The San José bastion protected the southern edge of the city. Its outer wall follows the waterfront beside Paseo Billini.",
+      "zh": "圣何塞堡曾守卫老城南缘，外墙沿比利尼滨海步道一带展开。"
+    },
+    "image": "/nearby/fuerte-san-jose.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_wall_Bastion_San_Jose_CCSD_08_2019_7967.jpg",
+    "width": 820,
+    "height": 547,
+    "tip": {
+      "es": "Sigue Paseo Presidente Billini hasta 19 de Marzo y observa el bastión desde el área peatonal. Continúa luego hacia el monumento a Montesinos.",
+      "en": "Follow Paseo Presidente Billini to 19 de Marzo and view the bastion from the pedestrian area. Continue afterward toward the Montesinos monument.",
+      "zh": "沿比利尼总统滨海步道走到 3 月 19 日街口，在步行区看堡墙，再前往蒙特西诺斯纪念碑。"
+    }
+  },
+  {
+    "slug": "mercado-modelo",
+    "area": "west",
+    "type": "venue",
+    "address": "Av. Mella, Santo Domingo, Distrito Nacional",
+    "name": {
+      "es": "Mercado Modelo",
+      "en": "Mercado Modelo",
+      "zh": "莫德洛市场"
+    },
+    "guide": {
+      "es": "El Mercado Modelo es un mercado de artesanía de la avenida Mella. La fachada identifica el recinto y los puestos marcan el ritmo de la visita.",
+      "en": "Mercado Modelo is an artisan market on Avenida Mella. Its street frontage marks the site and the stalls shape the visit.",
+      "zh": "莫德洛市场位于梅利亚大道，以手工艺摊位为主。先认准临街门面，再按摊位慢慢逛。"
+    },
+    "image": "/nearby/mercado-modelo.webp",
+    "source": "https://informe56.com/2026/05/07/el-mercado-modelo-esta-cambiando/",
+    "width": 820,
+    "height": 547,
+    "tip": {
+      "es": "Llega por avenida Mella, entra por el acceso señalizado y compara dos o tres puestos antes de comprar. Luego puedes continuar hacia avenida Duarte.",
+      "en": "Arrive on Avenida Mella, use the marked entrance and compare a few stalls before buying. Continue toward Avenida Duarte afterward.",
+      "zh": "从梅利亚大道到标示入口，买东西前可先对比两三个摊位。逛完继续往杜阿尔特大道走。"
+    }
+  },
+  {
+    "slug": "barrio-chino",
+    "area": "west",
+    "type": "facade",
+    "address": "Av. Duarte esq. Av. México, Santo Domingo",
+    "name": {
+      "es": "Barrio Chino de Santo Domingo",
+      "en": "Santo Domingo Chinatown",
+      "zh": "圣多明各华人街"
+    },
+    "guide": {
+      "es": "El corredor de la avenida Duarte reúne comercios y restaurantes de la comunidad china. El arco ayuda a reconocer la entrada al barrio.",
+      "en": "The Avenida Duarte corridor is home to Chinese community shops and restaurants. The arch marks an entrance to the neighborhood.",
+      "zh": "杜阿尔特大道一段聚集华人商铺和餐馆，街口牌楼可用来辨认街区入口。"
+    },
+    "image": "/nearby/barrio-chino.webp",
+    "source": "https://cdn.com.do/nacionales/comision-de-la-comunidad-china-en-el-pais-se-reunira-con-el-ministro-de-trabajo/",
+    "width": 820,
+    "height": 513,
+    "tip": {
+      "es": "Empieza cerca del arco de Duarte con México y avanza por la acera a lo largo del corredor. Si vas al Mercado Modelo, continúa hacia Mella.",
+      "en": "Start near the arch at Duarte and México and follow the pavement along the corridor. Continue toward Mella for Mercado Modelo.",
+      "zh": "从杜阿尔特大道与墨西哥大道交角的牌楼附近开始，沿人行道逛商铺。去莫德洛市场可往梅利亚大道走。"
+    }
+  },
+  {
+    "slug": "plaza-guibia",
+    "area": "west",
+    "type": "square",
+    "address": "Av. George Washington esq. Av. Máximo Gómez, Santo Domingo",
+    "name": {
+      "es": "Plaza Güibia",
+      "en": "Güibia Plaza",
+      "zh": "吉比亚滨海广场"
+    },
+    "guide": {
+      "es": "Güibia abre una explanada junto al Caribe en el eje del Malecón. Es una parada con vistas al mar antes de seguir hacia Gazcue.",
+      "en": "Güibia opens onto a seafront plaza on the Malecón. It is a place to pause by the Caribbean before continuing toward Gazcue.",
+      "zh": "吉比亚广场位于滨海大道的加勒比海一侧，可在这里看海，再往加斯奎街区走。"
+    },
+    "image": "/nearby/plaza-guibia.webp",
+    "source": "https://ensegundos.do/2014/04/18/asi-se-ve-guibia-desde-el-cielo/",
+    "width": 633,
+    "height": 602,
+    "tip": {
+      "es": "Desde Máximo Gómez, usa el cruce señalizado de George Washington. Quédate en la explanada para ver el oleaje y vuelve al mismo cruce al salir.",
+      "en": "From Máximo Gómez, use the marked crossing at George Washington. Watch the surf from the plaza and return to the same crossing when leaving.",
+      "zh": "从马克西莫·戈麦斯大道走乔治·华盛顿大道的标线过街处。到广场看海，离开时从同一处过街。"
+    }
+  },
+  {
+    "slug": "museo-del-ron",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Isabel La Católica 261, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Museo del Ron Dominicano",
+      "en": "Dominican Rum Museum",
+      "zh": "多米尼加朗姆酒博物馆"
+    },
+    "guide": {
+      "es": "El museo de Isabel La Católica presenta el ron dominicano a través de la caña y la destilación. El patio y el bar forman parte del espacio.",
+      "en": "The museum on Isabel La Católica presents Dominican rum through the story of sugar cane and distillation. The courtyard and bar are part of the venue.",
+      "zh": "馆内从甘蔗和蒸馏工艺讲起，介绍多米尼加朗姆酒。庭院和酒吧也是场馆的一部分。"
+    },
+    "image": "/nearby/museo-del-ron.webp",
+    "source": "https://thelovelyescapist.com/insta-worthy-site-zona-colonial-santo-domingo/",
+    "width": 820,
+    "height": 548,
+    "tip": {
+      "es": "Busca el número 261 en Isabel La Católica. Recorre primero la parte de museo y comprueba por separado las condiciones de las degustaciones.",
+      "en": "Look for number 261 on Isabel La Católica. Start with the museum and check the terms of any tasting separately.",
+      "zh": "在伊莎贝尔天主教女王街找 261 号。先看展，想参加品鉴再单独了解预约或费用。"
+    }
+  },
+  {
+    "slug": "kahkow-experience",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Las Damas 102, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Kahkow Experience",
+      "en": "Kahkow Experience",
+      "zh": "卡考巧克力体验馆"
+    },
+    "guide": {
+      "es": "La experiencia de Las Damas explica el camino del cacao dominicano hasta el chocolate. Las experiencias y talleres ocupan el local de Kahkow en la Ciudad Colonial.",
+      "en": "The Las Damas venue follows Dominican cacao from bean to chocolate. Kahkow runs experiences and workshops in its Colonial City location.",
+      "zh": "这处贵妇街场馆介绍多米尼加可可从豆子变成巧克力的过程，也有独立安排的体验和工坊。"
+    },
+    "image": "/nearby/kahkow-experience.webp",
+    "source": "https://www.milanstravel.com/milans-travel/",
+    "width": 820,
+    "height": 547,
+    "tip": {
+      "es": "Localiza Las Damas 102 y elige la actividad antes de entrar. Si tienes una sesión reservada, deja la visita a la fortaleza para después.",
+      "en": "Find Las Damas 102 and choose an activity before entering. If you have booked a session, visit the fortress afterward.",
+      "zh": "到贵妇街 102 号，先选想参加的活动。若已预约场次，可把奥萨马堡垒安排在活动之后。"
+    }
   }
 ]

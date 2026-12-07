@@ -36,6 +36,11 @@ const culturePlaza = {
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
   ...newVisitDetails,
+  'museo-del-ron': { website: 'https://museodelron.do/' },
+  'kahkow-experience': {
+    website: 'https://kahkow.do/tiendas/',
+    operator: { es: 'Kahkow', en: 'Kahkow', zh: 'Kahkow' },
+  },
   'museo-juan-pablo-duarte': {
     website: 'https://institutoduartiano.gob.do/servicios/visitas-al-museo-juan-pablo-duarte/',
     operator: { es: 'Instituto Duartiano', en: 'Instituto Duartiano', zh: '杜阿尔特研究院' },

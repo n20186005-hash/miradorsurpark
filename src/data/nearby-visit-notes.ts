@@ -502,4 +502,353 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "zh": "把日式庭园作为主站，并预留走回入口的时间。离入口较远的植物收藏区可留到下次细逛。"
     }
   },
+
+  "iglesia-santa-clara": {
+    "mapName": "Iglesia y Convento de Santa Clara",
+    "focus": {
+      "es": "El conjunto conventual se remonta al siglo XVI. Su fachada austera da a la esquina de Padre Billini e Isabel La Católica.",
+      "en": "The convent complex dates to the sixteenth century. Its restrained façade faces the corner of Padre Billini and Isabel La Católica.",
+      "zh": "修道院建筑群可追溯至 16 世纪。朴素的立面就在帕德雷·比利尼街与伊莎贝尔天主教女王街的交角。"
+    },
+    "walk": {
+      "es": "Desde Parque Duarte, sigue Padre Billini hacia Isabel La Católica y compara la escala de la portada con la del muro conventual.",
+      "en": "From Parque Duarte, follow Padre Billini to Isabel La Católica and compare the scale of the doorway with the convent wall.",
+      "zh": "从杜阿尔特公园沿帕德雷·比利尼街走到路口，对照小巧门廊与修道院外墙的尺度。"
+    },
+    "photo": {
+      "es": "Encuadra la portada y el tramo de muro desde la esquina pública, dejando libre el paso.",
+      "en": "Frame the doorway and wall from the public corner without blocking the pavement.",
+      "zh": "从公共街角取景，把门廊和一段外墙放在同一画面，给行人让出通道。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Parque Duarte y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Parque Duarte using the directions in the itinerary.",
+      "zh": "下一站可安排杜阿尔特公园，路线见上方游览顺序。"
+    }
+  },
+  "capilla-los-remedios": {
+    "mapName": "Capilla de los Remedios",
+    "focus": {
+      "es": "Esta pequeña capilla de Las Damas es un contrapunto a los grandes edificios civiles de la calle. La portada de ladrillo señala el acceso.",
+      "en": "This small chapel on Las Damas contrasts with the street’s larger civic buildings. Its brick portal marks the entrance.",
+      "zh": "贵妇街上的这座小堂与街上体量较大的行政建筑形成对照，砖砌门廊标示入口。"
+    },
+    "walk": {
+      "es": "Desde las Casas Reales, sigue Las Damas y detente junto a Mercedes para ver de cerca el contorno del arco.",
+      "en": "From the Royal Houses, follow Las Damas and stop by Mercedes to look closely at the curve of the arch.",
+      "zh": "从皇家宫殿博物馆沿贵妇街走到梅塞德斯街口，停下来细看砖拱轮廓。"
+    },
+    "photo": {
+      "es": "Desde la acera, centra el portal y deja margen para mostrar la proporción de la fachada.",
+      "en": "From the pavement, center the portal and leave enough space to show the proportions of the façade.",
+      "zh": "在人行道上以门廊为中心，留出两侧空间表现立面比例。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Museo de las Casas Reales y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Museum of the Royal Houses using the directions in the itinerary.",
+      "zh": "下一站可安排王室官署博物馆，路线见上方游览顺序。"
+    }
+  },
+  "iglesia-san-lazaro": {
+    "mapName": "Iglesia de San Lázaro",
+    "focus": {
+      "es": "La iglesia formó parte de un conjunto hospitalario en el borde histórico de la ciudad. La escala del templo conserva el carácter de iglesia de barrio.",
+      "en": "The church formed part of a hospital complex on the historic edge of the city. Its scale retains the character of a neighborhood church.",
+      "zh": "教堂曾属于历史城区边缘的一处医院建筑群，体量仍保留着街区教堂的特色。"
+    },
+    "walk": {
+      "es": "Desde el entorno de la muralla occidental, entra en el barrio de San Lázaro y ubica el templo en Santomé con Juan Isidro Pérez.",
+      "en": "From the western wall area, walk into San Lázaro and look for the church at Santomé and Juan Isidro Pérez.",
+      "zh": "从西侧城墙一带走进圣拉萨罗街区，到桑托梅街与胡安·伊西德罗·佩雷斯街交角。"
+    },
+    "photo": {
+      "es": "La vista diagonal desde la esquina reúne el frente y el lateral del templo sin invadir la calzada.",
+      "en": "A diagonal view from the corner takes in the front and side while keeping you off the road.",
+      "zh": "从街角斜拍可同时看到正面和侧墙，留在人行道上完成取景。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Fuerte de la Concepción y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Fort of La Concepción using the directions in the itinerary.",
+      "zh": "下一站可安排康塞普西翁堡，路线见上方游览顺序。"
+    }
+  },
+  "santuario-altagracia": {
+    "mapName": "Santuario Nuestra Señora de la Altagracia",
+    "focus": {
+      "es": "El templo del siglo XX se levantó junto al antiguo Hospital San Nicolás de Bari e incorpora su capilla histórica. El campanario identifica el santuario en la esquina.",
+      "en": "The twentieth-century church was built beside the old San Nicolás de Bari Hospital and incorporates its historic chapel. The bell tower identifies the sanctuary at the corner.",
+      "zh": "这座 20 世纪教堂建在圣尼古拉斯德巴里医院旧址旁，并纳入旧医院小堂。街角的钟楼很容易辨认。"
+    },
+    "walk": {
+      "es": "Desde las ruinas del hospital, continúa hasta Hostos con Las Mercedes. Observa cómo cambia el carácter del conjunto entre las ruinas y el templo activo.",
+      "en": "From the hospital ruins, continue to Hostos and Las Mercedes to see the shift from the ruins to an active church.",
+      "zh": "从医院遗址走到奥斯托斯街与梅塞德斯街口，对照医院遗迹与仍在使用的教堂。"
+    },
+    "photo": {
+      "es": "Usa la esquina opuesta para encuadrar el campanario y el volumen principal juntos.",
+      "en": "Use the opposite corner to frame the bell tower and the main building together.",
+      "zh": "从斜对面街角取景，把钟楼和教堂主体一起拍进去。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Ruinas del Hospital San Nicolás de Bari y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to San Nicolás de Bari Hospital Ruins using the directions in the itinerary.",
+      "zh": "下一站可安排圣尼古拉斯医院遗址，路线见上方游览顺序。"
+    }
+  },
+  "fuerte-de-la-concepcion": {
+    "mapName": "Fuerte de la Concepción",
+    "focus": {
+      "es": "El baluarte defendía el frente occidental de la ciudad amurallada. Su posición permite seguir la antigua línea defensiva desde Independencia.",
+      "en": "The bastion defended the western edge of the walled city. Its position helps trace the old defensive line from Independence Park.",
+      "zh": "堡垒曾守卫城墙西侧。从独立公园走过来，可以顺着街巷辨认旧城防线。"
+    },
+    "walk": {
+      "es": "Desde Parque Independencia, sigue Palo Hincado al norte hasta Las Mercedes y mira el encuentro del muro con la esquina.",
+      "en": "From Independence Park, follow Palo Hincado north to Las Mercedes and look at how the wall meets the corner.",
+      "zh": "从独立公园沿帕洛因卡多街往北走至梅塞德斯街，观察堡墙转角接入街道的位置。"
+    },
+    "photo": {
+      "es": "Desde espacio público, toma el muro en diagonal para destacar su grosor y la línea de la calle.",
+      "en": "From public space, frame the wall diagonally to show its thickness and the street line.",
+      "zh": "从公共步行区斜拍，把墙体厚度与街道走向一起表现出来。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Parque Independencia y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Independence Park using the directions in the itinerary.",
+      "zh": "下一站可安排独立公园，路线见上方游览顺序。"
+    }
+  },
+  "puerta-de-san-diego": {
+    "mapName": "Puerta de San Diego",
+    "focus": {
+      "es": "La llamada Puerta de la Mar conectaba la ciudad amurallada con el puerto. La escalinata hace visible el desnivel entre el río y la plaza.",
+      "en": "The Sea Gate connected the walled city to the port. Its steps show the difference in elevation between the river and the square.",
+      "zh": "这座又称海门的城门曾连接老城与港口。石阶直观地表现出河岸与西班牙广场的高差。"
+    },
+    "walk": {
+      "es": "Desde Plaza de España, busca la bajada hacia la avenida del puerto. Si evitas escaleras, contempla el conjunto desde el nivel de la plaza.",
+      "en": "From Plaza de España, look for the descent toward the port avenue. If avoiding stairs, view the setting from plaza level.",
+      "zh": "从西班牙广场找向港口大道下行的石阶。不方便走台阶时，可留在广场层观察城门的位置。"
+    },
+    "photo": {
+      "es": "Desde un punto peatonal, encuadra el arco y los primeros peldaños para mostrar la conexión entre ambos niveles.",
+      "en": "From a pedestrian spot, frame the arch and the first steps to show the link between levels.",
+      "zh": "在步行区把拱门和前几级石阶拍进画面，表现上下两层的联系。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Plaza de España y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Plaza de España using the directions in the itinerary.",
+      "zh": "下一站可安排西班牙广场，路线见上方游览顺序。"
+    }
+  },
+  "fuerte-san-jose": {
+    "mapName": "Fuerte de San José",
+    "focus": {
+      "es": "El bastión de San José protegía el borde meridional de la ciudad. Su muro exterior sigue la línea costera junto al paseo Billini.",
+      "en": "The San José bastion protected the southern edge of the city. Its outer wall follows the waterfront beside Paseo Billini.",
+      "zh": "圣何塞堡曾守卫老城南缘，外墙沿比利尼滨海步道一带展开。"
+    },
+    "walk": {
+      "es": "Sigue Paseo Presidente Billini hasta 19 de Marzo y observa el bastión desde el área peatonal. Continúa luego hacia el monumento a Montesinos.",
+      "en": "Follow Paseo Presidente Billini to 19 de Marzo and view the bastion from the pedestrian area. Continue afterward toward the Montesinos monument.",
+      "zh": "沿比利尼总统滨海步道走到 3 月 19 日街口，在步行区看堡墙，再前往蒙特西诺斯纪念碑。"
+    },
+    "photo": {
+      "es": "Encuadra la esquina del muro desde el paseo para que se entienda su relación con el mar.",
+      "en": "Frame the corner of the wall from the promenade to show its relationship to the sea.",
+      "zh": "从步道拍堡墙转角，在画面中留出一段海岸线。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Monumento a Fray Antón de Montesinos y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Monumento a Fray Antón de Montesinos using the directions in the itinerary.",
+      "zh": "下一站可安排蒙特西诺斯纪念碑，路线见上方游览顺序。"
+    }
+  },
+  "mercado-modelo": {
+    "mapName": "Mercado Modelo",
+    "focus": {
+      "es": "El Mercado Modelo es un mercado de artesanía de la avenida Mella. La fachada identifica el recinto y los puestos marcan el ritmo de la visita.",
+      "en": "Mercado Modelo is an artisan market on Avenida Mella. Its street frontage marks the site and the stalls shape the visit.",
+      "zh": "莫德洛市场位于梅利亚大道，以手工艺摊位为主。先认准临街门面，再按摊位慢慢逛。"
+    },
+    "walk": {
+      "es": "Llega por avenida Mella, entra por el acceso señalizado y compara dos o tres puestos antes de comprar. Luego puedes continuar hacia avenida Duarte.",
+      "en": "Arrive on Avenida Mella, use the marked entrance and compare a few stalls before buying. Continue toward Avenida Duarte afterward.",
+      "zh": "从梅利亚大道到标示入口，买东西前可先对比两三个摊位。逛完继续往杜阿尔特大道走。"
+    },
+    "photo": {
+      "es": "Fotografía el acceso desde la acera; pide permiso antes de encuadrar un puesto o a sus vendedores.",
+      "en": "Photograph the entrance from the pavement and ask before framing a stall or its vendors.",
+      "zh": "从人行道拍市场入口。拍摊位或店员前，先征得同意。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Barrio Chino de Santo Domingo y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Santo Domingo Chinatown using the directions in the itinerary.",
+      "zh": "下一站可安排圣多明各华人街，路线见上方游览顺序。"
+    }
+  },
+  "barrio-chino": {
+    "mapName": "Barrio Chino de Santo Domingo",
+    "focus": {
+      "es": "El corredor de la avenida Duarte reúne comercios y restaurantes de la comunidad china. El arco ayuda a reconocer la entrada al barrio.",
+      "en": "The Avenida Duarte corridor is home to Chinese community shops and restaurants. The arch marks an entrance to the neighborhood.",
+      "zh": "杜阿尔特大道一段聚集华人商铺和餐馆，街口牌楼可用来辨认街区入口。"
+    },
+    "walk": {
+      "es": "Empieza cerca del arco de Duarte con México y avanza por la acera a lo largo del corredor. Si vas al Mercado Modelo, continúa hacia Mella.",
+      "en": "Start near the arch at Duarte and México and follow the pavement along the corridor. Continue toward Mella for Mercado Modelo.",
+      "zh": "从杜阿尔特大道与墨西哥大道交角的牌楼附近开始，沿人行道逛商铺。去莫德洛市场可往梅利亚大道走。"
+    },
+    "photo": {
+      "es": "Encuadra el arco desde una esquina peatonal y deja visible el eje de la avenida.",
+      "en": "Frame the arch from a pedestrian corner with the line of the avenue still visible.",
+      "zh": "从人行街角把牌楼和大道的延伸方向一起拍进去。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Mercado Modelo y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Mercado Modelo using the directions in the itinerary.",
+      "zh": "下一站可安排莫德洛市场，路线见上方游览顺序。"
+    }
+  },
+  "plaza-guibia": {
+    "mapName": "Plaza Güibia",
+    "focus": {
+      "es": "Güibia abre una explanada junto al Caribe en el eje del Malecón. Es una parada con vistas al mar antes de seguir hacia Gazcue.",
+      "en": "Güibia opens onto a seafront plaza on the Malecón. It is a place to pause by the Caribbean before continuing toward Gazcue.",
+      "zh": "吉比亚广场位于滨海大道的加勒比海一侧，可在这里看海，再往加斯奎街区走。"
+    },
+    "walk": {
+      "es": "Desde Máximo Gómez, usa el cruce señalizado de George Washington. Quédate en la explanada para ver el oleaje y vuelve al mismo cruce al salir.",
+      "en": "From Máximo Gómez, use the marked crossing at George Washington. Watch the surf from the plaza and return to the same crossing when leaving.",
+      "zh": "从马克西莫·戈麦斯大道走乔治·华盛顿大道的标线过街处。到广场看海，离开时从同一处过街。"
+    },
+    "photo": {
+      "es": "Coloca la línea del mar en el tercio superior y deja la explanada en primer plano.",
+      "en": "Place the sea line in the upper third and keep the seafront plaza in the foreground.",
+      "zh": "把海平线放在画面上三分之一，让滨海广场留在前景。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Palacio de Bellas Artes y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Palace of Fine Arts using the directions in the itinerary.",
+      "zh": "下一站可安排美术宫，路线见上方游览顺序。"
+    }
+  },
+  "museo-del-ron": {
+    "mapName": "Museo del Ron Dominicano",
+    "focus": {
+      "es": "El museo de Isabel La Católica presenta el ron dominicano a través de la caña y la destilación. El patio y el bar forman parte del espacio.",
+      "en": "The museum on Isabel La Católica presents Dominican rum through the story of sugar cane and distillation. The courtyard and bar are part of the venue.",
+      "zh": "馆内从甘蔗和蒸馏工艺讲起，介绍多米尼加朗姆酒。庭院和酒吧也是场馆的一部分。"
+    },
+    "walk": {
+      "es": "Busca el número 261 en Isabel La Católica. Recorre primero la parte de museo y comprueba por separado las condiciones de las degustaciones.",
+      "en": "Look for number 261 on Isabel La Católica. Start with the museum and check the terms of any tasting separately.",
+      "zh": "在伊莎贝尔天主教女王街找 261 号。先看展，想参加品鉴再单独了解预约或费用。"
+    },
+    "photo": {
+      "es": "Desde la calle, incluye el rótulo antiguo y el marco de la puerta.",
+      "en": "From the street, frame the old sign with the doorway.",
+      "zh": "从街上取景，把旧招牌和门框放在同一张照片里。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Centro Cultural Taíno Casa del Cordón y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Centro Cultural Taíno Casa del Cordón using the directions in the itinerary.",
+      "zh": "下一站可安排绳饰之家泰诺文化中心，路线见上方游览顺序。"
+    }
+  },
+  "kahkow-experience": {
+    "mapName": "Kahkow Experience",
+    "focus": {
+      "es": "La experiencia de Las Damas explica el camino del cacao dominicano hasta el chocolate. Las experiencias y talleres ocupan el local de Kahkow en la Ciudad Colonial.",
+      "en": "The Las Damas venue follows Dominican cacao from bean to chocolate. Kahkow runs experiences and workshops in its Colonial City location.",
+      "zh": "这处贵妇街场馆介绍多米尼加可可从豆子变成巧克力的过程，也有独立安排的体验和工坊。"
+    },
+    "walk": {
+      "es": "Localiza Las Damas 102 y elige la actividad antes de entrar. Si tienes una sesión reservada, deja la visita a la fortaleza para después.",
+      "en": "Find Las Damas 102 and choose an activity before entering. If you have booked a session, visit the fortress afterward.",
+      "zh": "到贵妇街 102 号，先选想参加的活动。若已预约场次，可把奥萨马堡垒安排在活动之后。"
+    },
+    "photo": {
+      "es": "Fotografía el letrero desde Las Damas y pregunta al personal antes de tomar fotos durante un taller.",
+      "en": "Photograph the sign from Las Damas and ask staff before taking photos during a workshop.",
+      "zh": "从贵妇街拍门口招牌。参加工坊时，拍照前先询问工作人员。"
+    },
+    "featured": true,
+    "question": {
+      "es": "¿Qué parada conviene hacer después?",
+      "en": "What is a good next stop?",
+      "zh": "参观结束后可以去哪一站？"
+    },
+    "answer": {
+      "es": "Continúa hacia Fortaleza Ozama y usa la ruta enlazada en el itinerario.",
+      "en": "Continue to Ozama Fortress using the directions in the itinerary.",
+      "zh": "下一站可安排奥萨马堡垒，路线见上方游览顺序。"
+    }
+  },
 };

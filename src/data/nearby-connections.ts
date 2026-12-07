@@ -143,4 +143,101 @@ export const nearbyConnections: Record<string, Connection | undefined> = {
       "zh": "想继续了解杜阿尔特，可沿伊莎贝尔天主教女王街前往"
     }
   },
+
+  "casa-de-tostado": {
+    "destination": "iglesia-santa-clara",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "museo-de-las-casas-reales": {
+    "destination": "capilla-los-remedios",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "iglesia-san-miguel": {
+    "destination": "iglesia-san-lazaro",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "hospital-san-nicolas-de-bari": {
+    "destination": "santuario-altagracia",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "iglesia-de-las-mercedes": {
+    "destination": "fuerte-de-la-concepcion",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "alcazar-de-colon": {
+    "destination": "puerta-de-san-diego",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "obelisco-hembra": {
+    "destination": "fuerte-san-jose",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "fuerte-de-la-concepcion": {
+    "destination": "mercado-modelo",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "mercado-modelo": {
+    "destination": "barrio-chino",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "museo-del-ambar": {
+    "destination": "museo-del-ron",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "calle-las-damas": {
+    "destination": "kahkow-experience",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
+  "parque-iberoamerica": {
+    "destination": "plaza-guibia",
+    "lead": {
+      "es": "Otra parada para tu recorrido es",
+      "en": "Another stop to add to your route is",
+      "zh": "行程中还可以安排"
+    }
+  },
 };

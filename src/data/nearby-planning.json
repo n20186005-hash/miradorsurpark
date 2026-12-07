@@ -502,5 +502,113 @@
       "en": "Start with the objects and documents before moving to the wax scenes. Afterward, walk to the church where Duarte was baptized.",
       "zh": "先看物件与历史文件，再看蜡像场景。参观后可步行到杜阿尔特受洗的教堂。"
     }
+  },
+  "iglesia-santa-clara": {
+    "kind": "church",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Desde Parque Duarte, sigue Padre Billini hacia Isabel La Católica y compara la escala de la portada con la del muro conventual.",
+      "en": "From Parque Duarte, follow Padre Billini to Isabel La Católica and compare the scale of the doorway with the convent wall.",
+      "zh": "从杜阿尔特公园沿帕德雷·比利尼街走到路口，对照小巧门廊与修道院外墙的尺度。"
+    }
+  },
+  "capilla-los-remedios": {
+    "kind": "church",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Desde las Casas Reales, sigue Las Damas y detente junto a Mercedes para ver de cerca el contorno del arco.",
+      "en": "From the Royal Houses, follow Las Damas and stop by Mercedes to look closely at the curve of the arch.",
+      "zh": "从皇家宫殿博物馆沿贵妇街走到梅塞德斯街口，停下来细看砖拱轮廓。"
+    }
+  },
+  "iglesia-san-lazaro": {
+    "kind": "church",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Desde el entorno de la muralla occidental, entra en el barrio de San Lázaro y ubica el templo en Santomé con Juan Isidro Pérez.",
+      "en": "From the western wall area, walk into San Lázaro and look for the church at Santomé and Juan Isidro Pérez.",
+      "zh": "从西侧城墙一带走进圣拉萨罗街区，到桑托梅街与胡安·伊西德罗·佩雷斯街交角。"
+    }
+  },
+  "santuario-altagracia": {
+    "kind": "church",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Desde las ruinas del hospital, continúa hasta Hostos con Las Mercedes. Observa cómo cambia el carácter del conjunto entre las ruinas y el templo activo.",
+      "en": "From the hospital ruins, continue to Hostos and Las Mercedes to see the shift from the ruins to an active church.",
+      "zh": "从医院遗址走到奥斯托斯街与梅塞德斯街口，对照医院遗迹与仍在使用的教堂。"
+    }
+  },
+  "fuerte-de-la-concepcion": {
+    "kind": "facade",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Desde Parque Independencia, sigue Palo Hincado al norte hasta Las Mercedes y mira el encuentro del muro con la esquina.",
+      "en": "From Independence Park, follow Palo Hincado north to Las Mercedes and look at how the wall meets the corner.",
+      "zh": "从独立公园沿帕洛因卡多街往北走至梅塞德斯街，观察堡墙转角接入街道的位置。"
+    }
+  },
+  "puerta-de-san-diego": {
+    "kind": "facade",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Desde Plaza de España, busca la bajada hacia la avenida del puerto. Si evitas escaleras, contempla el conjunto desde el nivel de la plaza.",
+      "en": "From Plaza de España, look for the descent toward the port avenue. If avoiding stairs, view the setting from plaza level.",
+      "zh": "从西班牙广场找向港口大道下行的石阶。不方便走台阶时，可留在广场层观察城门的位置。"
+    }
+  },
+  "fuerte-san-jose": {
+    "kind": "facade",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Sigue Paseo Presidente Billini hasta 19 de Marzo y observa el bastión desde el área peatonal. Continúa luego hacia el monumento a Montesinos.",
+      "en": "Follow Paseo Presidente Billini to 19 de Marzo and view the bastion from the pedestrian area. Continue afterward toward the Montesinos monument.",
+      "zh": "沿比利尼总统滨海步道走到 3 月 19 日街口，在步行区看堡墙，再前往蒙特西诺斯纪念碑。"
+    }
+  },
+  "mercado-modelo": {
+    "kind": "museum",
+    "minutes": "35–60",
+    "plan": {
+      "es": "Llega por avenida Mella, entra por el acceso señalizado y compara dos o tres puestos antes de comprar. Luego puedes continuar hacia avenida Duarte.",
+      "en": "Arrive on Avenida Mella, use the marked entrance and compare a few stalls before buying. Continue toward Avenida Duarte afterward.",
+      "zh": "从梅利亚大道到标示入口，买东西前可先对比两三个摊位。逛完继续往杜阿尔特大道走。"
+    }
+  },
+  "barrio-chino": {
+    "kind": "street",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Empieza cerca del arco de Duarte con México y avanza por la acera a lo largo del corredor. Si vas al Mercado Modelo, continúa hacia Mella.",
+      "en": "Start near the arch at Duarte and México and follow the pavement along the corridor. Continue toward Mella for Mercado Modelo.",
+      "zh": "从杜阿尔特大道与墨西哥大道交角的牌楼附近开始，沿人行道逛商铺。去莫德洛市场可往梅利亚大道走。"
+    }
+  },
+  "plaza-guibia": {
+    "kind": "square",
+    "minutes": "15–30",
+    "plan": {
+      "es": "Desde Máximo Gómez, usa el cruce señalizado de George Washington. Quédate en la explanada para ver el oleaje y vuelve al mismo cruce al salir.",
+      "en": "From Máximo Gómez, use the marked crossing at George Washington. Watch the surf from the plaza and return to the same crossing when leaving.",
+      "zh": "从马克西莫·戈麦斯大道走乔治·华盛顿大道的标线过街处。到广场看海，离开时从同一处过街。"
+    }
+  },
+  "museo-del-ron": {
+    "kind": "museum",
+    "minutes": "35–60",
+    "plan": {
+      "es": "Busca el número 261 en Isabel La Católica. Recorre primero la parte de museo y comprueba por separado las condiciones de las degustaciones.",
+      "en": "Look for number 261 on Isabel La Católica. Start with the museum and check the terms of any tasting separately.",
+      "zh": "在伊莎贝尔天主教女王街找 261 号。先看展，想参加品鉴再单独了解预约或费用。"
+    }
+  },
+  "kahkow-experience": {
+    "kind": "museum",
+    "minutes": "35–60",
+    "plan": {
+      "es": "Localiza Las Damas 102 y elige la actividad antes de entrar. Si tienes una sesión reservada, deja la visita a la fortaleza para después.",
+      "en": "Find Las Damas 102 and choose an activity before entering. If you have booked a session, visit the fortress afterward.",
+      "zh": "到贵妇街 102 号，先选想参加的活动。若已预约场次，可把奥萨马堡垒安排在活动之后。"
+    }
   }
 }

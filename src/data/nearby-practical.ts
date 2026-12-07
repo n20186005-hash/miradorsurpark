@@ -19,6 +19,32 @@ export const admissions: Record<string, Admission | undefined> = {
     phone: '+1 809-687-1436',
     price: { es: 'Entrada gratuita.', en: 'Free admission.', zh: '免费参观。' },
   },
+  'kahkow-experience': {
+    source: 'https://kahkow.do/tiendas/',
+    hours: {
+      es: 'Local: lunes a sábado 10:00–21:00, domingo 10:00–19:00. Elige la actividad para ver sus turnos.',
+      en: 'Venue: Monday to Saturday 10:00–21:00, Sunday 10:00–19:00. Select an activity for its session times.',
+      zh: '场馆周一至周六 10:00–21:00、周日 10:00–19:00。体验活动场次按所选项目查看。',
+    },
+    price: {
+      es: 'Consulta el precio de la experiencia o taller que elijas.',
+      en: 'Check the price of your chosen experience or workshop.',
+      zh: '体验和工坊按所选项目查看价格。',
+    },
+  },
+  'museo-del-ron': {
+    source: 'https://museodelron.do/',
+    hours: {
+      es: 'Consulta el horario del museo diurno y el del bar por separado.',
+      en: 'Check the daytime museum and bar hours separately.',
+      zh: '日间博物馆和酒吧的开放时间分别查看。',
+    },
+    price: {
+      es: 'Consulta la ficha de la experiencia para ver si requiere reserva y qué incluye.',
+      en: 'Check the experience listing for reservations and what is included.',
+      zh: '预约和包含项目以所选体验页面为准。',
+    },
+  },
   'centro-cultural-espana': {
     source: 'https://www.aecid.es/web/cce-santo-domingo/cce/contacta-con-el-cce',
     phone: '+1 809-686-8212',
