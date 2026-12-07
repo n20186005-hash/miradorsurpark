@@ -13,6 +13,28 @@ function schedule(days: Localized, times: string): Localized {
 }
 
 export const admissions: Record<string, Admission | undefined> = {
+  'centro-cultural-espana': {
+    source: 'https://www.aecid.es/web/cce-santo-domingo/cce/contacta-con-el-cce',
+    phone: '+1 809-686-8212',
+    hours: {
+      es: 'Lunes a sábado 09:00–21:00, domingo 09:00–18:00. Las actividades tienen su propio horario.',
+      en: 'Monday to Saturday 09:00–21:00, Sunday 09:00–18:00. Events follow their own schedules.',
+      zh: '周一至周六 09:00–21:00，周日 09:00–18:00。各项活动时间以节目表为准。',
+    },
+    price: {
+      es: 'Consulta la ficha de cada actividad para ver si requiere inscripción.',
+      en: 'Check the event listing for any registration requirements.',
+      zh: '查看所选活动页面是否需要报名。',
+    },
+  },
+  'iglesia-santa-barbara': {
+    source: 'https://mirex.gob.do/wp-content/uploads/2024/01/Un-Paseo-por-la-Ciudad-Colonial.pdf',
+    price: {
+      es: 'La fachada se visita desde la vía pública sin entrada.',
+      en: 'The façade can be viewed from the public street without a ticket.',
+      zh: '从公共道路看教堂外观无需购票。',
+    },
+  },
   'fuerte-san-gil': {
     source: 'https://old.cultura.gob.do/index.php/dependencias/item/download/42_a1d446fac80dac63d6c827a6d199e22b',
   },

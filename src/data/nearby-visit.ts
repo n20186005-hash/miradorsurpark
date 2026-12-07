@@ -36,6 +36,14 @@ const culturePlaza = {
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
   ...newVisitDetails,
+  'centro-cultural-espana': {
+    website: 'https://ccesd.aecid.es/cce/sobre-el-cce',
+    operator: {
+      es: 'Agencia Española de Cooperación Internacional para el Desarrollo',
+      en: 'Spanish Agency for International Development Cooperation',
+      zh: '西班牙国际发展合作署',
+    },
+  },
   'parque-hostos': municipality,
   'parque-las-praderas': municipality,
   'museo-de-arte-moderno': {

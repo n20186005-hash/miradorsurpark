@@ -94,4 +94,28 @@ export const nearbyConnections: Record<string, Connection | undefined> = {
       zh: '想在维拉杜阿尔特再安排一处历史景点，可乘车前往',
     },
   },
+  'parque-hostos': {
+    destination: 'obelisco-hembra',
+    lead: {
+      es: 'Para continuar por el Malecón hacia el casco antiguo, haz una parada en',
+      en: 'To continue along the Malecón toward the old city, stop at',
+      zh: '想沿滨海大道继续走向老城，可停下来看看',
+    },
+  },
+  'fuerte-san-gil': {
+    destination: 'centro-cultural-espana',
+    lead: {
+      es: 'Si prefieres seguir por las calles del casco antiguo, dirígete a la entrada de',
+      en: 'If you want to continue through the old city streets, head to the entrance of',
+      zh: '想从海边转入老城街巷，可步行前往',
+    },
+  },
+  'plaza-de-espana': {
+    destination: 'iglesia-santa-barbara',
+    lead: {
+      es: 'Para conocer el antiguo barrio de los canteros, continúa a pie hasta',
+      en: 'To explore the old quarry workers’ neighborhood, walk on to',
+      zh: '想逛过去的采石工匠街区，可从广场步行前往',
+    },
+  },
 };

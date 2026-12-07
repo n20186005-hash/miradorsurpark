@@ -448,5 +448,32 @@
       "en": "Start with the front of the chapel. If a service is in progress, view it from outside and keep the entrance clear.",
       "zh": "先看小堂正面。若遇礼拜，在外参观即可，给入口留出通道。"
     }
+  },
+  "obelisco-hembra": {
+    "kind": "facade",
+    "minutes": "10–15",
+    "plan": {
+      "es": "Mira la silueta desde la acera antes de seguir hacia San Gil.",
+      "en": "Take in its silhouette from the pavement before continuing toward San Gil.",
+      "zh": "先从人行道看纪念碑的轮廓，再往圣希尔堡走。"
+    }
+  },
+  "centro-cultural-espana": {
+    "kind": "museum",
+    "minutes": "25–50",
+    "plan": {
+      "es": "Revisa la actividad del día antes de salir y deja tiempo para mirar el patio después de la muestra.",
+      "en": "Check the day’s program before setting out and leave time to see the courtyard after the exhibition.",
+      "zh": "出发前先看当天活动，看完展记得留时间走到庭院。"
+    }
+  },
+  "iglesia-santa-barbara": {
+    "kind": "church",
+    "minutes": "15–25",
+    "plan": {
+      "es": "Empieza por el exterior y busca el arco que abre la entrada. Si hay oficio, deja libre el paso y continúa el paseo.",
+      "en": "Start outside and look for the arch that opens to the entrance. If a service is underway, keep the entrance clear and continue your walk.",
+      "zh": "先看外观，辨认正中通向入口的拱门。若遇礼拜，给入口让出通道，再继续步行。"
+    }
   }
 }

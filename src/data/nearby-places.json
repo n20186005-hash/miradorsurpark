@@ -1249,5 +1249,80 @@
       "en": "Start with the front of the chapel. If a service is in progress, view it from outside and keep the entrance clear.",
       "zh": "先看小堂正面。若遇礼拜，在外参观即可，给入口留出通道。"
     }
+  },
+  {
+    "slug": "obelisco-hembra",
+    "area": "west",
+    "type": "facade",
+    "address": "Av. George Washington, Santo Domingo, Distrito Nacional",
+    "name": {
+      "es": "Obelisco Hembra",
+      "en": "Obelisco Hembra",
+      "zh": "金融独立纪念碑"
+    },
+    "guide": {
+      "es": "El monumento a la independencia financiera es una parada corta del Malecón, entre el paseo costero y el acceso al casco antiguo.",
+      "en": "The Financial Independence Monument makes a short stop on the Malecón between the waterfront walk and the approach to the old city.",
+      "zh": "金融独立纪念碑位于滨海步道通往老城的一段，适合在沿海散步时短暂停留。"
+    },
+    "image": "/nearby/obelisco-hembra.webp",
+    "source": "https://airial.travel/attractions/dominican-republic/santo-domingo/obelisco-hembra-Hg6nhLhO",
+    "width": 1000,
+    "height": 754,
+    "tip": {
+      "es": "Mira la silueta desde la acera antes de seguir hacia San Gil.",
+      "en": "Take in its silhouette from the pavement before continuing toward San Gil.",
+      "zh": "先从人行道看纪念碑的轮廓，再往圣希尔堡走。"
+    }
+  },
+  {
+    "slug": "centro-cultural-espana",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Arzobispo Meriño 2 esq. Arzobispo Portes, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Centro Cultural de España en Santo Domingo",
+      "en": "Spanish Cultural Center in Santo Domingo",
+      "zh": "圣多明各西班牙文化中心"
+    },
+    "guide": {
+      "es": "En el antiguo Colegio Gorjón, las exposiciones y actividades culturales hacen una buena pausa entre el Malecón y Parque Colón.",
+      "en": "Exhibitions and cultural events in the former Colegio Gorjón make a good stop between the Malecón and Parque Colón.",
+      "zh": "文化中心设在昔日的戈尔洪学院内，走滨海大道和哥伦布公园之间的路线时，可以顺路看展。"
+    },
+    "image": "/nearby/centro-cultural-espana.webp",
+    "source": "https://www.diariohispaniola.com/noticia/96612/agenda/proximos-eventos-del-centro-cultural-de-espana.html",
+    "width": 1000,
+    "height": 668,
+    "tip": {
+      "es": "Revisa la actividad del día antes de salir y deja tiempo para mirar el patio después de la muestra.",
+      "en": "Check the day’s program before setting out and leave time to see the courtyard after the exhibition.",
+      "zh": "出发前先看当天活动，看完展记得留时间走到庭院。"
+    }
+  },
+  {
+    "slug": "iglesia-santa-barbara",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle Isabel La Católica, barrio Santa Bárbara, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Iglesia de Santa Bárbara",
+      "en": "Santa Bárbara Church",
+      "zh": "圣芭芭拉教堂"
+    },
+    "guide": {
+      "es": "En el antiguo barrio de los canteros, la iglesia de Santa Bárbara destaca por sus dos torres desiguales.",
+      "en": "In the old quarry workers’ neighborhood, Santa Bárbara Church stands out for its unequal towers.",
+      "zh": "在过去的采石工匠街区，两座高低不同的塔楼标出了圣芭芭拉教堂。"
+    },
+    "image": "/nearby/iglesia-santa-barbara.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_Santa_Barbara_restaurada_CCSD_06_2019_6090.jpg",
+    "width": 1000,
+    "height": 667,
+    "tip": {
+      "es": "Empieza por el exterior y busca el arco que abre la entrada. Si hay oficio, deja libre el paso y continúa el paseo.",
+      "en": "Start outside and look for the arch that opens to the entrance. If a service is underway, keep the entrance clear and continue your walk.",
+      "zh": "先看外观，辨认正中通向入口的拱门。若遇礼拜，给入口让出通道，再继续步行。"
+    }
   }
 ]

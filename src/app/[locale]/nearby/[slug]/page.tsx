@@ -83,6 +83,7 @@ export default async function NearbyDetail({ params }: Props) {
   const walkable = (place.area === 'old' && next.area === 'old')
     || (place.address.startsWith('Plaza de la Cultura') && next.address.startsWith('Plaza de la Cultura'))
     || (place.slug === 'plaza-de-la-cultura' && next.address.startsWith('Plaza de la Cultura'))
+    || place.slug === 'obelisco-hembra'
     || place.slug === 'parque-hostos'
     || place.slug === 'fuerte-san-gil'
     || (place.slug === 'monumento-montesinos' && next.slug === 'regina-angelorum')

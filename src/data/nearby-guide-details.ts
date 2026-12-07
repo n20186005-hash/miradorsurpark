@@ -285,4 +285,73 @@ export const expandedGuides: Record<string, Record<Locale, GuideDetails> | undef
       "answer": "小堂在奥萨马河东岸的维拉杜阿尔特。建议乘车过河，再按本页的专属导航找入口。"
     }
   },
+  "obelisco-hembra": {
+    "es": {
+      "architecture": "Sus dos puntas dan al monumento un perfil distinto en la avenida.",
+      "observation": "Busca el espacio entre las dos puntas al mirarlo de frente y compara la silueta desde un ángulo lateral.",
+      "approach": "En el Malecón, busca el pin de Obelisco Hembra en George Washington y utiliza la acera pública.",
+      "question": "¿Es el mismo monumento que el Obelisco Macho?",
+      "answer": "Son dos paradas del Malecón. Para ver el monumento de dos puntas, abre el mapa de Obelisco Hembra."
+    },
+    "en": {
+      "architecture": "Its two tips give the monument a distinctive profile along the avenue.",
+      "observation": "Look for the gap between the two tips head-on, then compare the silhouette from the side.",
+      "approach": "On the Malecón, use the Obelisco Hembra pin on George Washington and stay on the public pavement.",
+      "question": "Is it the same monument as Obelisco Macho?",
+      "answer": "They are two stops on the Malecón. For the two-tipped monument, open the Obelisco Hembra map."
+    },
+    "zh": {
+      "architecture": "双尖端使纪念碑在滨海大道上很容易辨认。",
+      "observation": "正面看两道尖端之间的空隙，再换到侧面看整个轮廓。",
+      "approach": "沿滨海大道到乔治·华盛顿大道上的 Obelisco Hembra 地图标点，从公共人行道到访。",
+      "question": "它和滨海方尖碑是同一座吗？",
+      "answer": "两座都在滨海大道上。想看双尖端的这座，请打开金融独立纪念碑的地图。"
+    }
+  },
+  "centro-cultural-espana": {
+    "es": {
+      "architecture": "El patio conserva una sucesión de columnas que permite leer la distribución del antiguo colegio.",
+      "observation": "Pasa de la muestra contemporánea al patio para apreciar el cambio de escala dentro del mismo edificio.",
+      "approach": "Desde Parque Colón, baja por Arzobispo Meriño hasta el número 2, en la esquina de Arzobispo Portes.",
+      "question": "¿El horario del centro es el mismo que el de cada actividad?",
+      "answer": "Consulta la ficha de la actividad para ver su hora de inicio y las condiciones de acceso."
+    },
+    "en": {
+      "architecture": "The courtyard’s row of columns shows how the former college was laid out.",
+      "observation": "Move from a contemporary exhibition into the courtyard to see how the scale changes within the same building.",
+      "approach": "From Parque Colón, follow Arzobispo Meriño downhill to number 2 at Arzobispo Portes.",
+      "question": "Do events follow the center’s general opening hours?",
+      "answer": "Check the individual event listing for its start time and entry arrangements."
+    },
+    "zh": {
+      "architecture": "庭院里的一列柱子保留了旧学院的空间格局。",
+      "observation": "从当代展厅走到庭院，感受同一栋建筑里室内外尺度的变化。",
+      "approach": "从哥伦布公园沿大主教梅里尼奥街下行，到大主教波尔特斯街交角的 2 号。",
+      "question": "文化中心开放时，所有活动都能直接参加吗？",
+      "answer": "先查所选活动的节目页，以活动公布的开始时间和入场方式为准。"
+    }
+  },
+  "iglesia-santa-barbara": {
+    "es": {
+      "architecture": "La fachada reúne tres arcos de ladrillo: dos son ciegos y el otro abre el paso.",
+      "observation": "Compara la altura de las torres y fíjate en el cambio de textura entre la piedra y el ladrillo.",
+      "approach": "Desde Plaza de España, continúa hacia el barrio de Santa Bárbara y usa el mapa de la iglesia para identificar la entrada.",
+      "question": "¿Qué puedo ver desde la calle si hay una misa?",
+      "answer": "Las dos torres y los tres arcos se distinguen desde fuera. Continúa a Plaza de España si vas a enlazar más paradas."
+    },
+    "en": {
+      "architecture": "The façade has three brick arches. Two are blind and the third opens to the entrance.",
+      "observation": "Compare the towers’ heights and notice the change in texture between stone and brick.",
+      "approach": "From Plaza de España, continue toward the Santa Bárbara neighborhood and use the church’s map to find the entrance.",
+      "question": "What can I see from the street during a service?",
+      "answer": "Both towers and all three arches are visible outside. Continue to Plaza de España if you are linking more stops."
+    },
+    "zh": {
+      "architecture": "立面有三道砖拱，其中两道是盲拱，另一道通向教堂入口。",
+      "observation": "对照两座塔楼的高度，再细看砖与石料交接处的质感。",
+      "approach": "从西班牙广场往圣芭芭拉街区走，用教堂自己的地图定位入口。",
+      "question": "如果正在举行弥撒，从街上能看到什么？",
+      "answer": "从街上就能辨认两座塔楼和三道拱门。想接着逛，可步行回西班牙广场。"
+    }
+  },
 };

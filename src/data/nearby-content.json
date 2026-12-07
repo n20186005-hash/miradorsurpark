@@ -648,5 +648,44 @@
       "en": "Frame the chapel from the approach, keeping the entrance clear and staying out of the roadway.",
       "zh": "在入口前的公共空间取景，给出入口留出通道，并避开车行道。"
     }
+  },
+  "obelisco-hembra": {
+    "next": "fuerte-san-gil",
+    "history": {
+      "es": "El monumento conmemora la independencia financiera dominicana y es conocido localmente como Obelisco Hembra.",
+      "en": "The monument commemorates Dominican financial independence and is known locally as Obelisco Hembra.",
+      "zh": "纪念碑纪念多米尼加的金融独立，当地人也称它为 Obelisco Hembra。"
+    },
+    "camera": {
+      "es": "Retrocede dentro del tramo peatonal hasta que entren las dos puntas en el encuadre.",
+      "en": "Step back within the pedestrian area until both tips fit in the frame.",
+      "zh": "在人行区内稍微后退，将两道尖端拍进同一个画面。"
+    }
+  },
+  "centro-cultural-espana": {
+    "next": "parque-colon",
+    "history": {
+      "es": "La AECID creó el centro en 1990 para fomentar la cooperación cultural entre España y la República Dominicana.",
+      "en": "AECID founded the center in 1990 to foster cultural cooperation between Spain and the Dominican Republic.",
+      "zh": "西班牙国际发展合作署于 1990 年创办文化中心，推动西班牙与多米尼加共和国的文化合作。"
+    },
+    "camera": {
+      "es": "Desde la acera de Meriño, encuadra la entrada y deja libre el paso a los asistentes.",
+      "en": "Frame the entrance from the Meriño pavement without blocking visitors.",
+      "zh": "从梅里尼奥街的人行道拍入口，给参加活动的访客留出通道。"
+    }
+  },
+  "iglesia-santa-barbara": {
+    "next": "plaza-de-espana",
+    "history": {
+      "es": "El templo se levantó en el barrio de los canteros y fue reconstruido tras daños de huracán. Aquí fue bautizado Juan Pablo Duarte.",
+      "en": "The church was built in the quarry workers’ district and rebuilt after hurricane damage. Juan Pablo Duarte was baptized here.",
+      "zh": "教堂建在旧采石工匠街区，曾在飓风受损后重建。胡安·巴勃罗·杜阿尔特曾在这里受洗。"
+    },
+    "camera": {
+      "es": "Encuadra las dos torres desde un punto despejado de la acera.",
+      "en": "Frame both towers from a clear position on the pavement.",
+      "zh": "在人行道上找视线开阔的位置，把两座塔楼一起拍入画面。"
+    }
   }
 }
