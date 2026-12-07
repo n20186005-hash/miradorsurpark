@@ -86,6 +86,10 @@ export default async function NearbyDetail({ params }: Props) {
   const walkable = (place.area === 'old' && next.area === 'old')
     || (place.address.startsWith('Plaza de la Cultura') && next.address.startsWith('Plaza de la Cultura'))
     || (place.slug === 'plaza-de-la-cultura' && next.address.startsWith('Plaza de la Cultura'))
+    || (place.slug === 'plaza-guibia' && next.slug === 'palacio-de-bellas-artes')
+    || (place.slug === 'mercado-modelo' && next.slug === 'barrio-chino')
+    || (place.slug === 'barrio-chino' && next.slug === 'mercado-modelo')
+    || (place.slug === 'fuerte-san-jose' && next.slug === 'monumento-montesinos')
     || place.slug === 'obelisco-hembra'
     || place.slug === 'parque-hostos'
     || place.slug === 'fuerte-san-gil'
@@ -264,7 +268,7 @@ export default async function NearbyDetail({ params }: Props) {
           <li>{copy.first} <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{editorial.map.replace('{name}', name)}</a></li>
           {expanded && <li>{expanded.approach}</li>}
           <li>{plan.plan[locale]}</li>
-          {notes && <li>{notes.walk[locale]}</li>}
+          {notes && notes.walk[locale] !== plan.plan[locale] && <li>{notes.walk[locale]}</li>}
           <li>
             {copy.last} {nextLink}
             <a href={onward} className={`block mt-1 ${nearbyLink}`} style={nearbyLinkStyle}>
@@ -286,7 +290,7 @@ export default async function NearbyDetail({ params }: Props) {
       <section>
         <h2 className={nearbyHeading}>{editorial.camera}</h2>
         <p>{detail.camera[locale]}</p>
-        {notes && <p className="mt-3">{notes.photo[locale]}</p>}
+        {notes && notes.photo[locale] !== detail.camera[locale] && <p className="mt-3">{notes.photo[locale]}</p>}
         {extraPhoto && (
           <figure className="mt-4">
             <img src={extraPhoto.image} alt={extraPhoto.alt[locale]} width={extraPhoto.width} height={extraPhoto.height} loading="lazy" className="w-full max-w-3xl h-auto rounded-xl" />

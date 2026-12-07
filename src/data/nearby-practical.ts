@@ -12,7 +12,24 @@ function schedule(days: Localized, times: string): Localized {
   return { es: `${days.es} · ${times}`, en: `${days.en} · ${times}`, zh: `${days.zh} · ${times}` };
 }
 
+const exteriorChurchVisit = {
+  hours: {
+    es: 'Haz la parada exterior de día. Para entrar, sigue el horario publicado en el templo.',
+    en: 'Make the exterior stop in daylight. For interior access, follow the hours posted at the church.',
+    zh: '外观参观安排在白天，入内按教堂现场公布的时段。',
+  },
+  price: {
+    es: 'No se necesita entrada para ver la fachada desde la vía pública.',
+    en: 'No ticket is needed to see the façade from the public street.',
+    zh: '从公共道路看教堂外观无需购票。',
+  },
+};
+
 export const admissions: Record<string, Admission | undefined> = {
+  'iglesia-santa-clara': { ...exteriorChurchVisit, source: 'https://old.cultura.gob.do/index.php/sobre-nosotros/quienes-somos/item/download/43_0b143e3c626ba4d1b1670f95bc2fd3f5' },
+  'capilla-los-remedios': { ...exteriorChurchVisit, source: 'https://es.godominicanrepublic.com/que-hacer/capilla-de-los-remedios' },
+  'iglesia-san-lazaro': { ...exteriorChurchVisit, source: 'https://www.visitdominicanrepublic.org/church-and-hospital-san-lazaro-santo-domingo' },
+  'santuario-altagracia': { ...exteriorChurchVisit, source: 'https://laguiadelasiglesias.org/iglesias/distrito-nacional/santuario-nuestra-senora-de-la-altagracia' },
   'museo-juan-pablo-duarte': {
     source: 'https://institutoduartiano.gob.do/servicios/visitas-al-museo-juan-pablo-duarte/',
     hours: schedule(tueSun, '09:00–17:00'),
