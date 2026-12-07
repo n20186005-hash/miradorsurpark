@@ -1,3 +1,6 @@
+import { expandedGuides } from '@/data/nearby-guide-details';
+import { nearbyPath, nearbyPlaces } from '@/data/nearby';
+import type { Locale } from '@/i18n/routing';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -22,10 +25,14 @@ import Footer from '@/components/Footer';
 export default async function HomePage({
   params,
 }: {
-  params: Promise<{ locale: string }>;
+  params: Promise<{ locale: Locale }>;
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const nearbyLinks = nearbyPlaces.filter(({ slug }) => expandedGuides[slug]).map(({ slug, name }) => ({
+    href: nearbyPath(locale, slug),
+    name: name[locale],
+  }));
 
   return (
     <>
@@ -36,7 +43,7 @@ export default async function HomePage({
         <BasicInfo />
         <HistoryTimeline />
         <RouteSection />
-        <TopicLinks />
+        <TopicLinks nearbyLinks={nearbyLinks} />
         <HoursSection />
         <WeatherSection locale={locale} />
         <TicketsSection />

@@ -6,8 +6,9 @@ export const editorialDetails: Record<string, (typeof details)[keyof typeof deta
 export const editorialCopy = {
   es: {
     about: 'Sobre este lugar',
-    park: 'Administración del Parque Mirador Sur',
-    parkText: 'El Ayuntamiento del Distrito Nacional administra y mantiene el Parque Mirador Sur a través de su gobernación. Los paseos arbolados y la avenida que bordea el parque conectan distintos accesos para caminar y hacer ejercicio en el sur de Santo Domingo.',
+    currentPhoto: 'Fuente de la foto actual',
+    park: 'Sobre el Parque Mirador Sur',
+    parkText: 'El Ayuntamiento del Distrito Nacional administra y mantiene el Parque Mirador Sur a través de su gobernación. El parque se extiende entre las avenidas Winston Churchill y Luperón, en el sur de Santo Domingo. Los senderos arbolados y la avenida paralela al mar enlazan varios accesos para caminar, correr o recorrer el parque en bicicleta.',
     parkOffice: 'Gobernación del Parque Mirador Sur',
     camera: 'Dónde tomar fotos',
     cameraQuestion: '¿Desde dónde conviene tomar una foto?',
@@ -19,8 +20,9 @@ export const editorialCopy = {
   },
   en: {
     about: 'About this place',
-    park: 'Who manages Mirador Sur Park',
-    parkText: 'Santo Domingo’s National District City Hall manages and maintains Mirador Sur through the park administration. Tree-lined paths and the avenue alongside the park connect several entrances for walking and exercise in southern Santo Domingo.',
+    currentPhoto: 'Current photo source',
+    park: 'About Mirador Sur Park',
+    parkText: 'Santo Domingo’s National District City Hall manages and maintains Mirador Sur through the park administration. The park extends between Winston Churchill and Luperón avenues in southern Santo Domingo. Its tree-lined paths and the avenue running parallel to the coast connect several entrances for walking, running and cycling.',
     parkOffice: 'Mirador Sur Park Administration',
     camera: 'Where to take photos',
     cameraQuestion: 'Where is a good spot for a photo?',
@@ -32,8 +34,9 @@ export const editorialCopy = {
   },
   zh: {
     about: '关于这处景点',
-    park: '南观景公园的管理主体',
-    parkText: '南观景公园由圣多明各国家特区市政府通过公园管理处负责管理与维护。林荫步道和沿园大道串起多个入口，是圣多明各南部散步和运动的公共空间。',
+    currentPhoto: '当前照片来源',
+    park: '关于南观景公园',
+    parkText: '南观景公园由圣多明各国家特区市政府通过公园管理处负责管理与维护。公园位于圣多明各南部，从温斯顿·丘吉尔大道延伸到卢佩龙大道。沿海岸平行展开的林荫步道与沿园大道串起多个入口，适合散步、跑步和骑行。',
     parkOffice: '南观景公园管理处',
     camera: '拍照机位',
     cameraQuestion: '站在哪里拍照比较合适？',

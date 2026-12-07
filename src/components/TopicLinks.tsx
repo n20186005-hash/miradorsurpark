@@ -5,7 +5,9 @@ import { nearbyPath } from '@/data/nearby-path';
 import { nearbyCopy } from '@/data/nearby-copy';
 import { Link, type Locale } from '@/i18n/routing';
 
-export default function TopicLinks() {
+type NearbyLink = { href: string; name: string };
+
+export default function TopicLinks({ nearbyLinks }: { nearbyLinks: NearbyLink[] }) {
   const t = useTranslations('topicLink');
   const locale = useLocale() as Locale;
 
@@ -57,6 +59,15 @@ export default function TopicLinks() {
         <div className="rounded-2xl p-6 sm:p-8 mt-6" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)', boxShadow: 'var(--card-shadow)' }}>
           <h2 className="font-display text-xl sm:text-2xl font-semibold mb-2">{nearbyCopy[locale].title}</h2>
           <p className="text-sm mb-3" style={{ color: 'var(--text-muted)' }}>{nearbyCopy[locale].description}</p>
+          <ul className="grid gap-x-6 gap-y-2 mb-4 sm:grid-cols-2 lg:grid-cols-3">
+            {nearbyLinks.map(({ href, name }) => (
+              <li key={href}>
+                <a href={href} className="text-sm underline underline-offset-4" style={{ color: 'var(--accent)' }}>
+                  {name}
+                </a>
+              </li>
+            ))}
+          </ul>
           <a href={nearbyPath(locale)} className="inline-block text-sm font-medium underline underline-offset-4" style={{ color: 'var(--accent)' }}>
             {nearbyCopy[locale].directory}
           </a>
