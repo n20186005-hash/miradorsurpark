@@ -421,5 +421,32 @@
       "en": "Find the statue of Juan Pablo Duarte and make a circuit of the square before continuing to the Dominican Convent.",
       "zh": "找到胡安·巴勃罗·杜阿尔特雕像，绕广场走一圈，再去多明我会修道院。"
     }
+  },
+  "parque-hostos": {
+    "kind": "garden",
+    "minutes": "20–35",
+    "plan": {
+      "es": "Rodea primero la fuente y deja unos minutos para sentarte antes de retomar el paseo hacia la Ciudad Colonial.",
+      "en": "Walk around the fountain first, then rest for a few minutes before continuing toward the Colonial City.",
+      "zh": "先绕喷泉走一圈，坐一会儿，再沿滨海大道往殖民城方向走。"
+    }
+  },
+  "fuerte-san-gil": {
+    "kind": "facade",
+    "minutes": "10–20",
+    "plan": {
+      "es": "Reserva la parada para ver el exterior. Cambia de ángulo en el paseo público para distinguir la forma del muro frente al mar.",
+      "en": "Plan an exterior stop. Change your angle on the public promenade to see the shape of the seaward wall.",
+      "zh": "按外观参观安排时间，在公共步道上换个角度，观察面海墙体的轮廓。"
+    }
+  },
+  "capilla-rosario-villa-duarte": {
+    "kind": "church",
+    "minutes": "15–25",
+    "plan": {
+      "es": "Haz de la portada la primera parada. Si hay culto, limita la visita al exterior y deja el acceso libre.",
+      "en": "Start with the front of the chapel. If a service is in progress, view it from outside and keep the entrance clear.",
+      "zh": "先看小堂正面。若遇礼拜，在外参观即可，给入口留出通道。"
+    }
   }
 }

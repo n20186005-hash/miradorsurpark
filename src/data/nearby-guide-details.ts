@@ -216,4 +216,73 @@ export const expandedGuides: Record<string, Record<Locale, GuideDetails> | undef
       answer: '多明我会修道院就在广场旁，适合接着步行参观。',
     },
   },
+  "parque-hostos": {
+    "es": {
+      "architecture": "La fuente ordena el espacio central y los paseos del perímetro permiten rodear las áreas de juego.",
+      "observation": "Compara el espacio abierto alrededor de la fuente con los senderos arbolados del borde antes de volver a la avenida.",
+      "approach": "Desde el Malecón, usa un cruce señalizado hacia el lado urbano de la avenida George Washington.",
+      "question": "¿Dónde hago una pausa antes de seguir por la costa?",
+      "answer": "Usa los bancos junto a los paseos del parque. Para retomar la ruta costera, vuelve al cruce señalizado."
+    },
+    "en": {
+      "architecture": "The fountain anchors the center, and paths around the perimeter lead past the play areas.",
+      "observation": "Compare the open space around the fountain with the tree-lined paths at the edge before returning to the avenue.",
+      "approach": "From the Malecón, use a marked crossing to reach the city side of Avenida George Washington.",
+      "question": "Where can I rest before continuing along the coast?",
+      "answer": "Use the benches along the park paths. Return to a marked crossing to rejoin the coast route."
+    },
+    "zh": {
+      "architecture": "喷泉位于公园中央，沿外围步道可绕过儿童游乐区。",
+      "observation": "回到大道前，留意喷泉周边的开阔空间与公园边缘林荫步道的变化。",
+      "approach": "从滨海步道走有标线的过街处，到乔治·华盛顿大道靠城区的一侧。",
+      "question": "沿海步行时可以在哪里歇脚？",
+      "answer": "可在园内步道旁的长椅休息，继续沿海走时再从有标线的路口过街。"
+    }
+  },
+  "fuerte-san-gil": {
+    "es": {
+      "architecture": "La forma baja del baluarte contrasta con las puertas altas del recinto amurallado.",
+      "observation": "Antes de seguir al este, observa cómo la esquina del baluarte se orienta hacia el mar.",
+      "approach": "Desde el Parque Independencia, baja por Palo Hincado hasta George Washington y usa la acera pública.",
+      "question": "¿Hace falta entrar para ver el fuerte?",
+      "answer": "La parada se puede hacer desde el paseo público. Desde allí se ve el muro exterior y su relación con la costa."
+    },
+    "en": {
+      "architecture": "The low bastion contrasts with the tall gates of the walled city.",
+      "observation": "Before continuing east, look at how the corner of the bastion faces the sea.",
+      "approach": "From Independence Park, follow Palo Hincado downhill to George Washington and stay on the public pavement.",
+      "question": "Do I need to go inside to see the fort?",
+      "answer": "You can make this stop from the public promenade, where you can see the outer wall and its position on the coast."
+    },
+    "zh": {
+      "architecture": "低矮的海防堡垒与城墙上高耸的城门形成对照。",
+      "observation": "继续往东前，先看看堡垒转角如何朝向海面。",
+      "approach": "从独立公园沿帕洛因卡多街下行至乔治·华盛顿大道，在公共人行道上看堡垒。",
+      "question": "要进入堡垒才能参观吗？",
+      "answer": "在公共步道上就能看到外墙和它在海岸的位置，可以按外观短停来安排。"
+    }
+  },
+  "capilla-rosario-villa-duarte": {
+    "es": {
+      "architecture": "La escala reducida del templo permite leer su volumen desde la entrada sin recorrer un recinto amplio.",
+      "observation": "Relaciona la ubicación de la capilla en Villa Duarte con la Ciudad Colonial al otro lado del Ozama.",
+      "approach": "Desde la Ciudad Colonial, cruza el Ozama en vehículo y fija Calle Olegario Vargas, en Villa Duarte, como destino.",
+      "question": "¿Está junto a las iglesias de la Ciudad Colonial?",
+      "answer": "La capilla está en Villa Duarte, en la orilla oriental del Ozama. Organiza el cruce en vehículo y usa la ruta específica de la ficha."
+    },
+    "en": {
+      "architecture": "The chapel’s small scale lets you take in the building from the approach without walking around a large site.",
+      "observation": "Set the chapel’s Villa Duarte location in context by tracing the Ozama toward the Colonial City on the opposite bank.",
+      "approach": "From the Colonial City, cross the Ozama by vehicle and set Calle Olegario Vargas in Villa Duarte as your destination.",
+      "question": "Is it beside the churches in the Colonial City?",
+      "answer": "The chapel is in Villa Duarte, on the east bank of the Ozama. Plan a vehicle transfer and follow this page’s directions."
+    },
+    "zh": {
+      "architecture": "小堂体量紧凑，在入口附近就能看清建筑整体。",
+      "observation": "看完小堂，可在地图上沿奥萨马河对照两岸，看看维拉杜阿尔特与西岸殖民城的位置关系。",
+      "approach": "从殖民城乘车过奥萨马河，目的地设为维拉杜阿尔特的奥莱加里奥·巴尔加斯街。",
+      "question": "小堂和殖民城内的教堂在同一边吗？",
+      "answer": "小堂在奥萨马河东岸的维拉杜阿尔特。建议乘车过河，再按本页的专属导航找入口。"
+    }
+  },
 };

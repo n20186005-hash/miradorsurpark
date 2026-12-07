@@ -1174,5 +1174,80 @@
       "en": "Find the statue of Juan Pablo Duarte and make a circuit of the square before continuing to the Dominican Convent.",
       "zh": "找到胡安·巴勃罗·杜阿尔特雕像，绕广场走一圈，再去多明我会修道院。"
     }
+  },
+  {
+    "slug": "parque-hostos",
+    "area": "west",
+    "type": "park",
+    "address": "Av. George Washington, Santo Domingo, Distrito Nacional",
+    "name": {
+      "es": "Parque Eugenio María de Hostos",
+      "en": "Eugenio María de Hostos Park",
+      "zh": "欧亨尼奥·马里亚·德·奥斯托斯公园"
+    },
+    "guide": {
+      "es": "Haz una pausa en el lado urbano del Malecón: el parque reúne una fuente, bancos y zonas de juego y ejercicio.",
+      "en": "Take a break on the city side of the Malecón. The park has a fountain, benches, play areas and exercise equipment.",
+      "zh": "沿滨海大道走累了，可以到靠城区一侧的公园歇脚。园内有喷泉、长椅、儿童游乐区和健身设施。"
+    },
+    "image": "/nearby/parque-hostos.webp",
+    "source": "https://www.diariohispaniola.com/noticia/75241/e-xclusivos/adn-y-banreservas-entregan-renovado-el-emblematico-parque-eugenio-maria-de-hostos.html",
+    "width": 1000,
+    "height": 666,
+    "tip": {
+      "es": "Rodea primero la fuente y deja unos minutos para sentarte antes de retomar el paseo hacia la Ciudad Colonial.",
+      "en": "Walk around the fountain first, then rest for a few minutes before continuing toward the Colonial City.",
+      "zh": "先绕喷泉走一圈，坐一会儿，再沿滨海大道往殖民城方向走。"
+    }
+  },
+  {
+    "slug": "fuerte-san-gil",
+    "area": "old",
+    "type": "facade",
+    "address": "Av. George Washington esq. Calle Palo Hincado, Santo Domingo, Distrito Nacional",
+    "name": {
+      "es": "Fuerte de San Gil",
+      "en": "Fort San Gil",
+      "zh": "圣希尔堡"
+    },
+    "guide": {
+      "es": "Busca el baluarte costero de San Gil donde Palo Hincado desemboca en el Malecón.",
+      "en": "Look for the coastal bastion where Palo Hincado meets the Malecón.",
+      "zh": "走到帕洛因卡多街与滨海大道交会处，就能看到圣希尔堡的海防工事。"
+    },
+    "image": "/nearby/fuerte-san-gil.webp",
+    "source": "https://www.airial.travel/attractions/dominican-republic/santo-domingo/fuerte-san-gil-lZ2Z6yfr",
+    "width": 685,
+    "height": 800,
+    "tip": {
+      "es": "Reserva la parada para ver el exterior. Cambia de ángulo en el paseo público para distinguir la forma del muro frente al mar.",
+      "en": "Plan an exterior stop. Change your angle on the public promenade to see the shape of the seaward wall.",
+      "zh": "按外观参观安排时间，在公共步道上换个角度，观察面海墙体的轮廓。"
+    }
+  },
+  {
+    "slug": "capilla-rosario-villa-duarte",
+    "area": "east",
+    "type": "facade",
+    "address": "Calle Olegario Vargas, Los Molinos, Villa Duarte, Santo Domingo Este",
+    "name": {
+      "es": "Capilla de Nuestra Señora del Rosario",
+      "en": "Our Lady of the Rosary Chapel",
+      "zh": "维拉杜阿尔特玫瑰圣母小堂"
+    },
+    "guide": {
+      "es": "En Villa Duarte, detente junto a la capilla del Rosario para situar el primer asentamiento colonial en la orilla oriental del Ozama.",
+      "en": "Stop at the Rosary Chapel in Villa Duarte to see the east-bank setting of Santo Domingo’s first colonial settlement.",
+      "zh": "到维拉杜阿尔特的玫瑰圣母小堂停一站，就能把圣多明各最早的殖民聚落放回奥萨马河东岸的地理背景里。"
+    },
+    "image": "/nearby/capilla-rosario-villa-duarte.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Capilla_del_Rosario_Colonial_SDE_08_2019_0313.jpg",
+    "width": 1000,
+    "height": 667,
+    "tip": {
+      "es": "Haz de la portada la primera parada. Si hay culto, limita la visita al exterior y deja el acceso libre.",
+      "en": "Start with the front of the chapel. If a service is in progress, view it from outside and keep the entrance clear.",
+      "zh": "先看小堂正面。若遇礼拜，在外参观即可，给入口留出通道。"
+    }
   }
 ]

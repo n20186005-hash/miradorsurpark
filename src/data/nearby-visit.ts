@@ -36,6 +36,7 @@ const culturePlaza = {
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
   ...newVisitDetails,
+  'parque-hostos': municipality,
   'parque-las-praderas': municipality,
   'museo-de-arte-moderno': {
     ...culturePlaza,

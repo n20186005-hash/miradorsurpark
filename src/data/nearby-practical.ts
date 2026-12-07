@@ -13,6 +13,22 @@ function schedule(days: Localized, times: string): Localized {
 }
 
 export const admissions: Record<string, Admission | undefined> = {
+  'fuerte-san-gil': {
+    source: 'https://old.cultura.gob.do/index.php/dependencias/item/download/42_a1d446fac80dac63d6c827a6d199e22b',
+  },
+  'capilla-rosario-villa-duarte': {
+    source: 'https://ayuntamientosde.gob.do/asde-soluciona-conflicto-por-cierre-de-calle-da-acceso-a-iglesia-en-villa-duarte/',
+    hours: {
+      es: 'Para ver el exterior, haz la parada de día. El interior se visita de acuerdo con las actividades de la capilla.',
+      en: 'Visit in daylight for the exterior. Access to the interior follows the chapel’s activities.',
+      zh: '看外观可在白天到访。进入小堂按当天礼拜和活动安排。',
+    },
+    price: {
+      es: 'Ver la fachada desde el acceso público no requiere entrada.',
+      en: 'No ticket is needed to view the façade from the public approach.',
+      zh: '从公共通道看小堂外观无需买票。',
+    },
+  },
   'casa-del-cordon': {
     source: 'https://casadelcordon.com/index.php?page=informacion-general',
     hours: schedule(tueSun, '09:30–18:30'),

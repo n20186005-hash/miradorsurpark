@@ -609,5 +609,44 @@
       "en": "From the edge of the square, frame the statue with the tree canopy.",
       "zh": "从广场边缘取景，把雕像与树冠一起拍进去。"
     }
+  },
+  "parque-hostos": {
+    "next": "fuerte-san-gil",
+    "history": {
+      "es": "El parque ha acogido ferias y actividades de la ciudad. El Ayuntamiento del Distrito Nacional y Banreservas reinauguraron el espacio en 2021 tras renovar la fuente y los paseos peatonales.",
+      "en": "The park has hosted city fairs and events. The National District City Hall and Banreservas reopened it in 2021 after renovating the fountain and pedestrian paths.",
+      "zh": "这里曾举办城市展会和各类活动。圣多明各国家特区市政府与多米尼加储备银行修复喷泉和步道后，于 2021 年重新开放公园。"
+    },
+    "camera": {
+      "es": "Desde un sendero lateral, encuadra la fuente con los árboles del parque al fondo.",
+      "en": "From a side path, frame the fountain with the park’s trees behind it.",
+      "zh": "从侧边步道取景，把喷泉和后方树木一起拍进去。"
+    }
+  },
+  "fuerte-san-gil": {
+    "next": "monumento-montesinos",
+    "history": {
+      "es": "San Gil formaba parte de la defensa marítima de Santo Domingo. El fuerte visible incorpora una reconstrucción; la historia del lugar se entiende mejor junto al trazado costero.",
+      "en": "San Gil formed part of Santo Domingo’s seaward defenses. The visible fort includes reconstructed work and is best understood in its coastal setting.",
+      "zh": "圣希尔堡曾是圣多明各海防的一环。今天看到的堡体包含重建部分，结合海岸走向更容易理解它的防御位置。"
+    },
+    "camera": {
+      "es": "Desde la acera pública, encuadra la esquina del muro y deja un tramo de costa en la imagen.",
+      "en": "From the public pavement, frame the corner of the wall with a stretch of coastline in the shot.",
+      "zh": "从公共人行道拍堡墙转角，同时在画面中留一段海岸线。"
+    }
+  },
+  "capilla-rosario-villa-duarte": {
+    "next": "faro-a-colon",
+    "history": {
+      "es": "La capilla ocupa el entorno del antiguo asentamiento en la margen oriental. La ciudad se trasladó a la orilla occidental en 1502 y el lugar conserva la memoria de esa primera etapa.",
+      "en": "The chapel stands near the early settlement on the east bank. The city moved to the west bank in 1502, and the site recalls that earlier chapter.",
+      "zh": "小堂位于早期东岸聚落一带。圣多明各于 1502 年迁往西岸，这处地点保留了最早聚落的历史记忆。"
+    },
+    "camera": {
+      "es": "Encuadra la capilla desde el espacio de llegada, dejando libre el acceso y sin atravesar la calzada para tomar la foto.",
+      "en": "Frame the chapel from the approach, keeping the entrance clear and staying out of the roadway.",
+      "zh": "在入口前的公共空间取景，给出入口留出通道，并避开车行道。"
+    }
   }
 }

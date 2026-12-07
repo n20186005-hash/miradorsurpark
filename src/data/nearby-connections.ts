@@ -62,4 +62,36 @@ export const nearbyConnections: Record<string, Connection | undefined> = {
       zh: '若想继续游览奥萨马河东岸，可乘车过河前往',
     },
   },
+  'palacio-de-bellas-artes': {
+    destination: 'parque-hostos',
+    lead: {
+      es: 'Después del palacio, continúa hacia el Malecón y reserva una pausa junto a la fuente de',
+      en: 'After Bellas Artes, head toward the Malecón and take a break by the fountain in',
+      zh: '看完美术宫，可往滨海大道方向走，在喷泉旁休息一会儿。下一站是',
+    },
+  },
+  'parque-independencia': {
+    destination: 'fuerte-san-gil',
+    lead: {
+      es: 'Para enlazar las defensas de tierra y mar, baja por Palo Hincado hasta',
+      en: 'To connect the city’s land and sea defenses, follow Palo Hincado downhill to',
+      zh: '想把陆上城防和海防工事串起来，可沿帕洛因卡多街下行至',
+    },
+  },
+  'monumento-montesinos': {
+    destination: 'capilla-rosario-villa-duarte',
+    lead: {
+      es: 'Para seguir la historia de los primeros asentamientos al otro lado del río Ozama, cruza en vehículo hacia',
+      en: 'To follow the city’s early settlement history across the Ozama, take a vehicle to',
+      zh: '想接着看圣多明各的早期聚落，可乘车过奥萨马河前往',
+    },
+  },
+  'faro-a-colon': {
+    destination: 'capilla-rosario-villa-duarte',
+    lead: {
+      es: 'Para sumar una parada histórica en Villa Duarte, continúa en vehículo hacia',
+      en: 'For another historic stop in Villa Duarte, continue by vehicle to',
+      zh: '想在维拉杜阿尔特再安排一处历史景点，可乘车前往',
+    },
+  },
 };
