@@ -152,7 +152,10 @@ export default async function NearbyDetail({ params }: Props) {
         <h2 className={nearbyHeading}>{editorial.park}</h2>
         <p className="leading-relaxed mb-2">{editorial.parkText}</p>
         <p className="leading-relaxed mb-2">{editorial.parkHistory}</p>
-        <a href="https://adn.gob.do/3442-2/" className={nearbyLink} style={nearbyLinkStyle}>{editorial.parkOffice}</a>
+        <div className="flex flex-wrap gap-x-4 gap-y-2">
+          <a href="https://adn.gob.do/3442-2/" className={nearbyLink} style={nearbyLinkStyle}>{editorial.parkOffice}</a>
+          <a href="tel:+18094826135" className={nearbyLink} style={nearbyLinkStyle}>+1 809-482-6135</a>
+        </div>
       </section>
       {place.image && (
         <figure>
@@ -320,6 +323,12 @@ export default async function NearbyDetail({ params }: Props) {
             <details className="rounded-xl p-5" style={nearbyCardStyle}>
               <summary className="cursor-pointer font-medium">{notes.question[locale]}</summary>
               <div className="mt-2">{notes.answer[locale]}</div>
+            </details>
+          )}
+          {notes?.extraQuestion && notes.extraAnswer && (
+            <details className="rounded-xl p-5" style={nearbyCardStyle}>
+              <summary className="cursor-pointer font-medium">{notes.extraQuestion[locale]}</summary>
+              <div className="mt-2">{notes.extraAnswer[locale]}</div>
             </details>
           )}
           {questions.map((question, index) => (

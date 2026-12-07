@@ -691,9 +691,9 @@
   "iglesia-san-miguel": {
     "next": "monasterio-de-san-francisco",
     "history": {
-      "es": "El templo fue reconstruido a mediados del siglo XVIII. Los portales muestran acentos barrocos y la nave tiene bóveda de cañón.",
-      "en": "Rebuilt in the mid-eighteenth century, the church has doorways with Baroque touches and a barrel-vaulted nave.",
-      "zh": "教堂于 18 世纪中叶重建，门廊带有巴洛克细节，内殿采用筒形拱顶。"
+      "es": "El templo fue reconstruido a mediados del siglo XVIII. Los portales muestran acentos barrocos y la nave tiene bóveda de cañón. En 2025 volvió a abrir tras una restauración que incluyó sus espacios interiores.",
+      "en": "Rebuilt in the mid-eighteenth century, the church has doorways with Baroque touches and a barrel-vaulted nave. It reopened in 2025 after restoration work that included the interior.",
+      "zh": "教堂于 18 世纪中叶重建，门廊带有巴洛克细节，内殿采用筒形拱顶。 2025 年，教堂在完成包括室内空间在内的修复后重新开放。"
     },
     "camera": {
       "es": "Desde la acera opuesta, encuadra la espadaña y la textura de la piedra.",
@@ -704,9 +704,9 @@
   "iglesia-del-carmen": {
     "next": "regina-angelorum",
     "history": {
-      "es": "Una cofradía solicitó permiso para levantar la iglesia en 1615. El templo se amplió en el siglo XVIII; la portada de ladrillo conserva acentos barrocos.",
-      "en": "A confraternity sought permission to build the church in 1615. The church expanded in the eighteenth century, and its brick doorway retains Baroque details.",
-      "zh": "1615 年，一个宗教兄弟会申请建造教堂。教堂在 18 世纪扩建，砖砌门廊保留了巴洛克细节。"
+      "es": "Una cofradía solicitó permiso para levantar la iglesia en 1615. El templo se amplió en el siglo XVIII; la portada de ladrillo conserva acentos barrocos. La iglesia se levantó en terrenos del antiguo hospital de San Andrés. El ábside conserva parte de la obra primitiva.",
+      "en": "A confraternity sought permission to build the church in 1615. The church expanded in the eighteenth century, and its brick doorway retains Baroque details. The church was built on the grounds of the former San Andrés hospital. The apse retains part of the original work.",
+      "zh": "1615 年，一个宗教兄弟会申请建造教堂。教堂在 18 世纪扩建，砖砌门廊保留了巴洛克细节。 教堂建在旧圣安德烈斯医院的用地上，后殿保留了早期建筑的一部分。"
     },
     "camera": {
       "es": "Encuadra la portada y la hornacina desde la plazoleta, dejando libre el paso al templo.",
@@ -717,9 +717,9 @@
   "museo-juan-pablo-duarte": {
     "next": "iglesia-santa-barbara",
     "history": {
-      "es": "El conjunto reúne la casa vinculada a la familia Duarte, el Instituto Duartiano y el museo. Las salas interpretan su vida y su papel en la independencia dominicana.",
-      "en": "The complex brings together the Duarte family home, the Instituto Duartiano and the museum. The galleries interpret his life and role in Dominican independence.",
-      "zh": "馆区包括与杜阿尔特家族相关的旧宅、杜阿尔特研究院和博物馆。展厅介绍他的生平及他在多米尼加独立中的角色。"
+      "es": "El conjunto reúne la casa vinculada a la familia Duarte, el Instituto Duartiano y el museo. Las salas interpretan su vida y su papel en la independencia dominicana. El antiguo entorno doméstico da contexto a las escenas de cera, los dioramas y la Plaza Patriótica de la Libertad.",
+      "en": "The complex brings together the Duarte family home, the Instituto Duartiano and the museum. The galleries interpret his life and role in Dominican independence. The former domestic setting gives context to the wax tableaux, dioramas and Plaza Patriótica de la Libertad.",
+      "zh": "馆区包括与杜阿尔特家族相关的旧宅、杜阿尔特研究院和博物馆。展厅介绍他的生平及他在多米尼加独立中的角色。 旧宅的家庭空间为蜡像、立体模型和馆内的自由爱国广场提供了历史背景。"
     },
     "camera": {
       "es": "Desde Isabel La Católica, encuadra el rótulo del Instituto y la entrada histórica.",

@@ -3,6 +3,9 @@ import type { Locale } from '@/i18n/routing';
 type Localized = Record<Locale, string>;
 type VisitNotes = {
   mapName: string;
+  featured?: boolean;
+  extraQuestion?: Localized;
+  extraAnswer?: Localized;
   focus: Localized;
   walk: Localized;
   photo: Localized;
@@ -230,9 +233,9 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
   "iglesia-san-miguel": {
     "mapName": "Iglesia de San Miguel, Ciudad Colonial",
     "focus": {
-      "es": "Empieza por la fachada y rodea la esquina por la acera para comparar los dos accesos.",
-      "en": "Start at the façade and follow the pavement around the corner to compare the two entrances.",
-      "zh": "从正面看起，再沿人行道转到街角另一侧，对照两处入口。"
+      "es": "Las dos portadas son sobrias. Desde la esquina, busca los perfiles de piedra y la espadaña antes de seguir hacia San Francisco.",
+      "en": "Both doorways are restrained. From the corner, look for the stone profiles and bell gable before continuing toward San Francisco.",
+      "zh": "两道门廊装饰简洁。从街角先看石雕轮廓和钟墙，再接着走向圣弗朗西斯科修道院遗址。"
     },
     "walk": {
       "es": "Desde las ruinas de San Francisco, sigue Juan Isidro Pérez hasta José Reyes.",
@@ -240,9 +243,9 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "zh": "从圣弗朗西斯科修道院遗址沿胡安·伊西德罗·佩雷斯街走到何塞·雷耶斯街。"
     },
     "photo": {
-      "es": "Desde la acera opuesta, encuadra la espadaña y la textura de la piedra.",
-      "en": "From across the street, frame the bell gable and the texture of the stone.",
-      "zh": "从对面人行道取景，把钟墙和石墙纹理一起拍进去。"
+      "es": "Primero encuadra la espadaña desde la acera opuesta. En una toma más cerrada, muestra cómo cambia la piedra entre el marco del portal y el muro.",
+      "en": "Frame the bell gable from the opposite pavement first. For a closer shot, show how the stone changes from the doorway surround to the wall.",
+      "zh": "先从对面人行道拍钟墙，再取一张局部，表现门框石料与外墙的质感差异。"
     },
     "question": {
       "es": "¿Qué se aprecia sin entrar al templo?",
@@ -253,14 +256,25 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "La mampostería, la espadaña y las dos portadas se aprecian desde las aceras del cruce.",
       "en": "The masonry, bell gable and two doorways are visible from the pavements at the intersection.",
       "zh": "在交叉口两侧的人行道上，可以看石墙、钟墙和两道门廊。"
+    },
+    "featured": true,
+    "extraQuestion": {
+      "es": "¿Puedo enlazar la iglesia con las ruinas de San Francisco?",
+      "en": "Can I combine the church with the San Francisco ruins?",
+      "zh": "可以和圣弗朗西斯科修道院遗址一起走吗？"
+    },
+    "extraAnswer": {
+      "es": "Sí. Después de ver las dos portadas, sigue Juan Isidro Pérez hasta el entorno de las ruinas.",
+      "en": "Yes. After seeing the two doorways, follow Juan Isidro Pérez toward the ruins.",
+      "zh": "可以。看完两道门廊，沿胡安·伊西德罗·佩雷斯街走向修道院遗址。"
     }
   },
   "iglesia-del-carmen": {
     "mapName": "Iglesia Nuestra Señora del Carmen, Ciudad Colonial",
     "focus": {
-      "es": "Mira primero el conjunto desde la plazoleta y acércate por la acera para distinguir la hornacina sobre la puerta.",
-      "en": "Start with a view from the square, then move closer along the pavement to pick out the niche above the door.",
-      "zh": "先从小广场看整栋教堂，再沿人行道走近，辨认门上方的壁龛。"
+      "es": "El ladrillo tallado enmarca la puerta, la hornacina guarda la imagen de la Virgen y la reja marca el límite con la plazoleta.",
+      "en": "Carved brick frames the doorway, the niche holds the Virgin figure, and the iron railing marks the edge of the square.",
+      "zh": "砖雕围绕门廊，壁龛中安放圣母像，铁栏把教堂前庭与小广场分开。"
     },
     "walk": {
       "es": "Desde Puerta del Conde, entra en la Ciudad Colonial y busca la esquina de Sánchez con Arzobispo Nouel.",
@@ -268,9 +282,9 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "zh": "从孔德门进入殖民城，走到桑切斯街与大主教诺埃尔街的交角。"
     },
     "photo": {
-      "es": "Encuadra la portada y la hornacina desde la plazoleta, dejando libre el paso al templo.",
-      "en": "Frame the doorway and niche from the square without blocking access to the church.",
-      "zh": "从小广场把门廊和壁龛拍进同一画面，给入口留出通道。"
+      "es": "Desde la plazoleta, toma primero la fachada con su reja. Después encuadra en vertical el portal y la hornacina sin bloquear la entrada.",
+      "en": "From the square, take a wide view of the façade and railing first. Then frame the portal and niche vertically without blocking the entrance.",
+      "zh": "在小广场上先把立面和铁栏一起拍进去，再竖拍门廊与壁龛，给入口留出通道。"
     },
     "question": {
       "es": "¿Dónde está la imagen de la Virgen en la fachada?",
@@ -281,24 +295,35 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "Está en la hornacina de piedra encima de la portada. Puedes verla desde la plazoleta sin entrar al templo.",
       "en": "It sits in the stone niche above the doorway. You can see it from the square without entering the church.",
       "zh": "圣母像在入口上方的石质壁龛内，从小广场就能看到。"
+    },
+    "featured": true,
+    "extraQuestion": {
+      "es": "¿Puedo llegar a pie desde Puerta del Conde?",
+      "en": "Can I walk here from Puerta del Conde?",
+      "zh": "可以从孔德门步行过来吗？"
+    },
+    "extraAnswer": {
+      "es": "Sí. Entra en la Ciudad Colonial por El Conde, gira por Sánchez hacia Arzobispo Nouel y busca la plazoleta del Carmen.",
+      "en": "Yes. Enter the Colonial City via El Conde, take Sánchez toward Arzobispo Nouel and look for Plazoleta del Carmen.",
+      "zh": "可以。沿孔德街进入殖民城，转入桑切斯街往大主教诺埃尔街走，找到加尔默罗小广场。"
     }
   },
   "museo-juan-pablo-duarte": {
-    "mapName": "Museo Juan Pablo Duarte, Ciudad Colonial",
+    "mapName": "Museo Juan Pablo Duarte (Instituto Duartiano)",
     "focus": {
-      "es": "Empieza por los objetos y documentos antes de pasar a las escenas de cera. Después puedes caminar a la iglesia donde fue bautizado.",
-      "en": "Start with the objects and documents before moving to the wax scenes. Afterward, walk to the church where Duarte was baptized.",
-      "zh": "先看物件与历史文件，再看蜡像场景。参观后可步行到杜阿尔特受洗的教堂。"
+      "es": "Usa los documentos familiares para situar a Duarte en su época y recorre después las escenas de cera y los dioramas de la independencia.",
+      "en": "Use the family documents to place Duarte in his time, then move on to the wax scenes and independence dioramas.",
+      "zh": "先用家族文件理解杜阿尔特所处的时代，再看蜡像场景和讲述独立历程的立体模型。"
     },
     "walk": {
-      "es": "Desde Plaza de España, entra a Isabel La Católica y busca el número 304 y el rótulo del Instituto Duartiano.",
-      "en": "From Plaza de España, turn onto Isabel La Católica and look for number 304 and the Instituto Duartiano sign.",
-      "zh": "从西班牙广场转入伊莎贝尔天主教女王街，找 304 号和杜阿尔特研究院招牌。"
+      "es": "Desde Plaza de España, sigue Isabel La Católica hacia el barrio de Santa Bárbara y localiza el Instituto Duartiano en el número 308.",
+      "en": "From Plaza de España, follow Isabel La Católica toward Santa Bárbara and find the Instituto Duartiano at number 308.",
+      "zh": "从西班牙广场沿伊莎贝尔天主教女王街向圣芭芭拉街区走，找到 308 号的杜阿尔特研究院。"
     },
     "photo": {
-      "es": "Desde Isabel La Católica, encuadra el rótulo del Instituto y la entrada histórica.",
-      "en": "From Isabel La Católica, frame the institute’s sign with the historic entrance.",
-      "zh": "从伊莎贝尔天主教女王街取景，把研究院招牌和旧宅入口一起拍进去。"
+      "es": "Haz una toma amplia de la entrada con el rótulo del Instituto y el número 308. Si quieres fotografiar paneles o dioramas, pregunta en recepción antes de comenzar.",
+      "en": "Take a wide shot of the entrance with the institute sign and number 308. Ask at reception before photographing panels or dioramas.",
+      "zh": "先拍一个包含研究院招牌和 308 门牌的入口全景。想拍展板或立体模型，入馆时先问接待处。"
     },
     "question": {
       "es": "¿Hay que pagar entrada al museo?",
@@ -309,6 +334,17 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "El Instituto Duartiano ofrece la visita gratuita, de martes a domingo. Para una visita de grupo, usa el contacto del Instituto.",
       "en": "The Instituto Duartiano offers free visits Tuesday through Sunday. For a group visit, use the institute’s contact details.",
       "zh": "杜阿尔特研究院提供周二至周日的免费参观。团体到访可提前联系研究院。"
+    },
+    "featured": true,
+    "extraQuestion": {
+      "es": "¿Dónde está la entrada del museo de cera?",
+      "en": "Where is the entrance to the wax museum?",
+      "zh": "蜡像展从哪里进去？"
+    },
+    "extraAnswer": {
+      "es": "Dirígete a Isabel La Católica 308, sede del Instituto Duartiano. El museo de cera forma parte de ese conjunto.",
+      "en": "Go to the Instituto Duartiano at Isabel La Católica 308. The wax museum is part of that complex.",
+      "zh": "到伊莎贝尔天主教女王街 308 号的杜阿尔特研究院，蜡像馆位于同一馆区内。"
     }
   },
 };

@@ -1,3 +1,4 @@
+import { nearbyVisitNotes } from '@/data/nearby-visit-notes';
 import { expandedGuides } from '@/data/nearby-guide-details';
 import { nearbyPath, nearbyPlaces } from '@/data/nearby';
 import type { Locale } from '@/i18n/routing';
@@ -29,7 +30,7 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const nearbyLinks = nearbyPlaces.filter(({ slug }) => expandedGuides[slug]).map(({ slug, name }) => ({
+  const nearbyLinks = nearbyPlaces.filter(({ slug }) => expandedGuides[slug] || nearbyVisitNotes[slug]?.featured).map(({ slug, name }) => ({
     href: nearbyPath(locale, slug),
     name: name[locale],
   }));
