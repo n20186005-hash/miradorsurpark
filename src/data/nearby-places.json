@@ -1098,5 +1098,80 @@
       "en": "Compare rough samples with polished pieces first, then ask about visiting the workshop if you want to see the craft behind them.",
       "zh": "先对照原石与抛光成品；对手工加工感兴趣，再向馆方咨询工坊参观。"
     }
+  },
+  {
+    "slug": "monumento-montesinos",
+    "area": "west",
+    "type": "facade",
+    "address": "Av. George Washington esq. Calle 19 de Marzo, Santo Domingo",
+    "name": {
+      "es": "Monumento a Fray Antón de Montesinos",
+      "en": "Monumento a Fray Antón de Montesinos",
+      "zh": "蒙特西诺斯纪念碑"
+    },
+    "guide": {
+      "es": "El monumento se alza junto al mar, entre el Malecón y la entrada sur de la Ciudad Colonial.",
+      "en": "The monument rises by the sea between the Malecón and the southern edge of the Colonial City.",
+      "zh": "纪念碑立在海边，位于滨海步道和殖民城南缘之间。"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Monumento_de_Fray_Ant%C3%B3n_de_Montesinos_%2832555983904%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monumento_de_Fray_Ant%C3%B3n_de_Montesinos_%2832555983904%29.jpg",
+    "width": 1024,
+    "height": 768,
+    "tip": {
+      "es": "Mira primero el perfil de la escultura desde el paseo y después cruza por un paso señalizado si continúas hacia Calle 19 de Marzo.",
+      "en": "View the sculpture in profile from the promenade, then use a marked crossing if you continue toward Calle 19 de Marzo.",
+      "zh": "先从滨海步道看雕像侧面，再走有标线的过街处前往 3 月 19 日街。"
+    }
+  },
+  {
+    "slug": "regina-angelorum",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle Padre Billini esq. Calle José Reyes, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Iglesia del Convento Regina Angelorum",
+      "en": "Iglesia del Convento Regina Angelorum",
+      "zh": "天使之后修道院教堂"
+    },
+    "guide": {
+      "es": "Detente en la esquina de Padre Billini y José Reyes para leer la fachada de piedra de la iglesia conventual.",
+      "en": "Stop at the corner of Padre Billini and José Reyes to take in the convent church’s stone façade.",
+      "zh": "在帕德雷·比利尼街与何塞·雷耶斯街交叉口停步，细看修道院教堂的石砌立面。"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Church_and_Convent_Regina_Angelorum_CCSD_07_2018_0762.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_and_Convent_Regina_Angelorum_CCSD_07_2018_0762.jpg",
+    "width": 3500,
+    "height": 2800,
+    "tip": {
+      "es": "Distingue el arco de acceso de los dos arcos ciegos y busca la espadaña de dos campanas. Si hay oficio, continúa por Padre Billini.",
+      "en": "Pick out the entrance arch and the two blind arches, then look for the two-bell gable. If a service is in progress, continue along Padre Billini.",
+      "zh": "分辨入口拱门与两侧盲拱，再找双钟钟墙。若遇礼拜，可沿帕德雷·比利尼街继续步行。"
+    }
+  },
+  {
+    "slug": "parque-duarte",
+    "area": "old",
+    "type": "square",
+    "address": "Calle Padre Billini esq. Calle Duarte, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Parque Duarte",
+      "en": "Parque Duarte",
+      "zh": "杜阿尔特公园"
+    },
+    "guide": {
+      "es": "La plaza arbolada de Padre Billini ofrece un descanso breve entre las iglesias y las casas históricas del casco antiguo.",
+      "en": "This tree-lined square on Padre Billini makes a short rest stop between the old city’s churches and historic houses.",
+      "zh": "帕德雷·比利尼街旁的树荫广场，适合在走访老城教堂和历史宅邸之间休息片刻。"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/DOM_Santo_Domingo,_Ciudad_Colonial,_Parque_Duarte_0001.jpg/1280px-DOM_Santo_Domingo,_Ciudad_Colonial,_Parque_Duarte_0001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DOM_Santo_Domingo%2C_Ciudad_Colonial%2C_Parque_Duarte_0001.jpg",
+    "width": 1280,
+    "height": 960,
+    "tip": {
+      "es": "Busca la estatua de Juan Pablo Duarte y rodea la plaza antes de seguir al convento de los Dominicos.",
+      "en": "Find the statue of Juan Pablo Duarte and make a circuit of the square before continuing to the Dominican Convent.",
+      "zh": "找到胡安·巴勃罗·杜阿尔特雕像，绕广场走一圈，再去多明我会修道院。"
+    }
   }
 ]

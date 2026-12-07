@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import { routing, type Locale } from '@/i18n/routing';
 import { baseUrl, mapsQuery, nearbyAlternates, nearbyPath, nearbyPlaces, photoUrl } from '@/data/nearby';
+import { nearbyConnections } from '@/data/nearby-connections';
 import { nearbyCopy } from '@/data/nearby-copy';
 import { nearbyRatings } from '@/data/nearby-ratings';
 import { visitDetails } from '@/data/nearby-visit';
@@ -71,10 +72,13 @@ export default async function NearbyDetail({ params }: Props) {
   const editorial = editorialCopy[locale];
   const detail = editorialDetails[slug];
   const next = getPlace(detail.next);
+  const connection = nearbyConnections[slug];
+  const connectedPlace = connection ? getPlace(connection.destination) : undefined;
   const nextPath = nearbyPath(locale, next.slug);
   const walkable = (place.area === 'old' && next.area === 'old')
     || (place.address.startsWith('Plaza de la Cultura') && next.address.startsWith('Plaza de la Cultura'))
     || (place.slug === 'plaza-de-la-cultura' && next.address.startsWith('Plaza de la Cultura'))
+    || (place.slug === 'monumento-montesinos' && next.slug === 'regina-angelorum')
     || place.slug === 'teatro-nacional-eduardo-brito'
     || place.slug === 'obelisco-macho';
   const onward = `https://www.google.com/maps/dir/?api=1&origin=${query}&destination=${mapsQuery(next)}${walkable ? '&travelmode=walking' : ''}`;
@@ -150,6 +154,15 @@ export default async function NearbyDetail({ params }: Props) {
       <section>
         <h2 className={nearbyHeading}>{practical.intro}</h2>
         <p className="leading-relaxed">{guide}</p>
+        {connection && connectedPlace && (
+          <p className="mt-3 leading-relaxed">
+            {connection.lead[locale]}{locale === 'zh' ? '' : ' '}
+            <a href={nearbyPath(locale, connectedPlace.slug)} className={nearbyLink} style={nearbyLinkStyle}>
+              {connectedPlace.name[locale]}
+            </a>
+            {locale === 'zh' ? '。' : '.'}
+          </p>
+        )}
       </section>
       <section>
         <h2 className={nearbyHeading}>{practical.advice}</h2>

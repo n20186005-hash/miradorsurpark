@@ -1,0 +1,65 @@
+import type { Locale } from '@/i18n/routing';
+
+type Connection = {
+  destination: string;
+  lead: Record<Locale, string>;
+};
+
+export const nearbyConnections: Record<string, Connection | undefined> = {
+  'malecon-de-santo-domingo': {
+    destination: 'monumento-montesinos',
+    lead: {
+      es: 'Al llegar al extremo del paseo junto a la Ciudad Colonial, haz una parada en',
+      en: 'At the Colonial City end of the promenade, stop at',
+      zh: '沿滨海步道走到殖民城一端，可停下来看看',
+    },
+  },
+  'obelisco-macho': {
+    destination: 'monumento-montesinos',
+    lead: {
+      es: 'Para continuar por la costa hacia la Ciudad Colonial, sigue el Malecón hasta',
+      en: 'To continue along the coast toward the Colonial City, follow the Malecón to',
+      zh: '想沿海走向殖民城，可顺着滨海步道前往',
+    },
+  },
+  'puerta-de-la-misericordia': {
+    destination: 'regina-angelorum',
+    lead: {
+      es: 'Desde la puerta, toma Padre Billini hacia el interior de la Ciudad Colonial hasta',
+      en: 'From the gate, follow Padre Billini into the Colonial City to',
+      zh: '从慈悲门沿帕德雷·比利尼街向殖民城内走，可到达',
+    },
+  },
+  'quinta-dominica': {
+    destination: 'regina-angelorum',
+    lead: {
+      es: 'Después de la galería, sigue por Padre Billini para ver la portada de',
+      en: 'After the gallery, continue on Padre Billini to see the façade of',
+      zh: '看完展览后，沿帕德雷·比利尼街继续走，可看',
+    },
+  },
+  'convento-de-los-dominicos': {
+    destination: 'parque-duarte',
+    lead: {
+      es: 'Al salir del conjunto conventual, haz una pausa bajo los árboles de',
+      en: 'After leaving the convent complex, pause under the trees at',
+      zh: '走出修道院建筑群后，可到树荫下歇一歇，下一站是',
+    },
+  },
+  'parque-colon': {
+    destination: 'parque-duarte',
+    lead: {
+      es: 'Para seguir el paseo por las plazas de la Ciudad Colonial, baja por Meriño y continúa por Padre Billini hasta',
+      en: 'To continue exploring the Colonial City’s squares, take Meriño to Padre Billini and follow it to',
+      zh: '想继续逛殖民城的广场，可沿梅里尼奥街走到帕德雷·比利尼街，再前往',
+    },
+  },
+  'fortaleza-ozama': {
+    destination: 'faro-a-colon',
+    lead: {
+      es: 'Para continuar la visita en la orilla oriental del Ozama, cruza en vehículo y pon rumbo a',
+      en: 'To continue the visit on the east bank of the Ozama, cross by vehicle and head to',
+      zh: '若想继续游览奥萨马河东岸，可乘车过河前往',
+    },
+  },
+};

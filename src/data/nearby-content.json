@@ -570,5 +570,44 @@
       "en": "From across the street, frame the sign and blue doorways together.",
       "zh": "站在街对面，将招牌和蓝色门面一并拍入画面。"
     }
+  },
+  "monumento-montesinos": {
+    "next": "regina-angelorum",
+    "history": {
+      "es": "La figura recuerda el sermón de 1511 en defensa de los pueblos indígenas. La obra de bronce y piedra caliza de Antonio Castellanos Basich se inauguró en 1983.",
+      "en": "The figure recalls the 1511 sermon defending Indigenous peoples. Antonio Castellanos Basich’s bronze and limestone work was inaugurated in 1983.",
+      "zh": "雕像纪念 1511 年为原住民发声的布道。安东尼奥·卡斯特利亚诺斯·巴西奇创作的青铜与石灰岩纪念碑于 1983 年落成。"
+    },
+    "camera": {
+      "es": "Desde el tramo peatonal, separa la silueta de la estatua del fondo de edificios.",
+      "en": "Use the pedestrian promenade to separate the statue’s silhouette from the buildings behind it.",
+      "zh": "在步道上调整站位，让雕像轮廓避开后方建筑。"
+    }
+  },
+  "regina-angelorum": {
+    "next": "parque-duarte",
+    "history": {
+      "es": "El conjunto conventual se remonta al siglo XVI. En la portada, la fábrica de piedra permite distinguir el cuerpo de la iglesia de la espadaña lateral.",
+      "en": "The convent complex dates back to the sixteenth century. The stone façade makes it easy to distinguish the body of the church from the bell gable to one side.",
+      "zh": "修道院建筑群可追溯到 16 世纪。从石砌立面可以清楚分辨教堂主体和一侧的钟墙。"
+    },
+    "camera": {
+      "es": "Desde la esquina opuesta, gira la cámara lo suficiente para incluir la espadaña y los tres arcos.",
+      "en": "From the opposite corner, angle your camera to include the bell gable and all three arches.",
+      "zh": "从斜对面的街角拍摄，把钟墙和三个拱门一起收入画面。"
+    }
+  },
+  "parque-duarte": {
+    "next": "convento-de-los-dominicos",
+    "history": {
+      "es": "La estatua de Duarte identifica esta plaza de la Ciudad Colonial, junto al conjunto histórico de los Dominicos.",
+      "en": "Duarte’s statue marks this Colonial City square beside the historic Dominican complex.",
+      "zh": "杜阿尔特雕像是这座殖民城广场的地标，旁边就是多明我会历史建筑群。"
+    },
+    "camera": {
+      "es": "Desde un borde de la plaza, incluye la estatua y las copas de los árboles en el mismo encuadre.",
+      "en": "From the edge of the square, frame the statue with the tree canopy.",
+      "zh": "从广场边缘取景，把雕像与树冠一起拍进去。"
+    }
   }
 }
