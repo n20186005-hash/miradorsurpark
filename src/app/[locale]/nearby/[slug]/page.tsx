@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import { routing, type Locale } from '@/i18n/routing';
 import { baseUrl, mapsQuery, nearbyAlternates, nearbyPath, nearbyPlaces, photoUrl } from '@/data/nearby';
+import { visitorCopy } from '@/data/nearby-visitor-copy';
 import { expandedGuides } from '@/data/nearby-guide-details';
 import { nearbyConnections } from '@/data/nearby-connections';
 import { nearbyCopy } from '@/data/nearby-copy';
@@ -46,6 +47,7 @@ export default async function NearbyDetail({ params }: Props) {
   setRequestLocale(locale);
   const place = getPlace(slug);
   const copy = nearbyCopy[locale];
+  const visitor = visitorCopy[locale];
   const area = copy.areas[place.area as keyof typeof copy.areas];
   const visit = visitDetails[slug];
   const rating = nearbyRatings[slug];
@@ -90,7 +92,7 @@ export default async function NearbyDetail({ params }: Props) {
   const canonical = baseUrl + nearbyPath(locale, slug);
   const nextLink = <a href={nextPath} className={nearbyLink} style={nearbyLinkStyle}>{next.name[locale]}</a>;
   const questions = [...copy.questions.slice(0, 4), editorial.routeQuestion, editorial.cameraQuestion,
-    practical.timingQuestion, practical.ticketQuestion, practical.lodgingQuestion];
+    practical.timingQuestion, practical.ticketQuestion, practical.lodgingQuestion, visitor.arrivalQuestion, visitor.connectionQuestion];
   const answers = [
     tip,
     hours,
@@ -101,6 +103,15 @@ export default async function NearbyDetail({ params }: Props) {
     duration,
     tickets,
     lodging,
+    <p key="driver-address">
+      {visitor.arrivalHint}{' '}<span translate="no">{place.address}</span>{' '}
+      <a href={arrival} className={nearbyLink} style={nearbyLinkStyle}>{visitor.location}</a>
+    </p>,
+    <p key="next-transport">
+      {walkable ? visitor.walkHint : visitor.transferHint}{locale === 'zh' ? '' : ' '}
+      <a href={onward} className={nearbyLink} style={nearbyLinkStyle}>{next.name[locale]}</a>
+      {locale === 'zh' ? '。' : '.'}
+    </p>,
   ];
   const data = {
     '@context': 'https://schema.org',
@@ -125,10 +136,10 @@ export default async function NearbyDetail({ params }: Props) {
         <a href={nearbyPath(locale)} className={nearbyLink} style={nearbyLinkStyle}>{copy.directory}</a>
         <h1 className="font-display text-3xl sm:text-5xl font-semibold mt-4 mb-3">{name}</h1>
         <p className="text-lg leading-relaxed mb-4">{practical.types[kind]} · {area[0]}</p>
-        <p className="mb-4">{hours}</p>
+        <p className="mb-4">{hours} · {duration}</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2">
           <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{editorial.map.replace('{name}', name)}</a>
-          <a href="#visitor-reviews" className={nearbyLink} style={nearbyLinkStyle}>{ratingScore ?? copy.reviews}</a>
+          <a href="#visitor-reviews" className={nearbyLink} style={nearbyLinkStyle}>{ratingScore ? `Tripadvisor · ${ratingScore}` : copy.reviews}</a>
         </div>
       </div>
       <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
@@ -150,16 +161,6 @@ export default async function NearbyDetail({ params }: Props) {
           </figcaption>
         </figure>
       )}
-      <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
-        <h2 className={nearbyHeading}>{editorial.about}</h2>
-        <p className="leading-relaxed">{detail.history[locale]}</p>
-        {visit?.operator && (
-          <p className="mt-3">
-            <span className="font-semibold mr-2">{copy.operator}</span>
-            <a href={visit.website} className={nearbyLink} style={nearbyLinkStyle}>{visit.operator[locale]}</a>
-          </p>
-        )}
-      </section>
       <section>
         <h2 className={nearbyHeading}>{practical.intro}</h2>
         <p className="leading-relaxed">{guide}</p>
@@ -177,19 +178,38 @@ export default async function NearbyDetail({ params }: Props) {
         <h2 className={nearbyHeading}>{practical.advice}</h2>
         <p className="leading-relaxed">{plan.plan[locale]}</p>
       </section>
+      <section>
+        <h2 className={nearbyHeading}>{visitor.highlights}</h2>
+        <p className="leading-relaxed">{tip}</p>
+      </section>
+      <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
+        <h2 className={nearbyHeading}>{editorial.about}</h2>
+        <p className="leading-relaxed">{detail.history[locale]}</p>
+        {visit?.operator && (
+          <p className="mt-3">
+            <span className="font-semibold mr-2">{copy.operator}</span>
+            <a href={visit.website} className={nearbyLink} style={nearbyLinkStyle}>{visit.operator[locale]}</a>
+          </p>
+        )}
+      </section>
       <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
         <h2 className={nearbyHeading}>{copy.basics}</h2>
-        <dl className="space-y-4">
+        <dl className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
+          <div><dt className="font-semibold">{visitor.officialName}</dt><dd lang="es" translate="no">{place.name.es}</dd></div>
+          <div><dt className="font-semibold">{visitor.city}</dt><dd>{place.area === 'east' ? visitor.east : visitor.local}</dd></div>
+          <div><dt className="font-semibold">{visitor.country}</dt><dd>{visitor.countryName}</dd></div>
           <div><dt className="font-semibold">{copy.address}</dt><dd translate="no">{place.address}</dd></div>
           <div><dt className="font-semibold">{practical.area}</dt><dd>{area[0]}</dd></div>
           <div><dt className="font-semibold">{practical.kind}</dt><dd>{practical.types[kind]}</dd></div>
           <div><dt className="font-semibold">{practical.duration}</dt><dd>{duration}</dd></div>
           <div><dt className="font-semibold">{copy.access}</dt><dd>{access}</dd></div>
-          {(admission?.hours || visit?.hours) && (
-            <div><dt className="font-semibold">{practical.hours}</dt><dd>{hours}</dd></div>
-          )}
-          {admission?.price && (
-            <div><dt className="font-semibold">{practical.tickets}</dt><dd>{tickets}</dd></div>
+          <div><dt className="font-semibold">{practical.hours}</dt><dd>{hours}</dd></div>
+          <div><dt className="font-semibold">{practical.tickets}</dt><dd>{tickets}</dd></div>
+          {admission?.phone && (
+            <div>
+              <dt className="font-semibold">{visitor.phone}</dt>
+              <dd><a href={`tel:${admission.phone.replace(/[ -]/g, '')}`} className={nearbyLink} style={nearbyLinkStyle}>{admission.phone}</a></dd>
+            </div>
           )}
           {visit && (
             <div>
@@ -202,6 +222,7 @@ export default async function NearbyDetail({ params }: Props) {
       <section>
         <h2 className={nearbyHeading}>{practical.hours}</h2>
         <p>{hours}</p>
+        {admission?.hoursSource && <a href={admission.hoursSource} className={nearbyLink} style={nearbyLinkStyle}>{practical.source}</a>}
       </section>
       <section>
         <h2 className={nearbyHeading}>{practical.tickets}</h2>
@@ -216,14 +237,16 @@ export default async function NearbyDetail({ params }: Props) {
       </section>
       <section>
         <h2 className={nearbyHeading}>{practical.experience}</h2>
-        <h3 className="font-display text-xl font-semibold mb-2">{practical.highlights}</h3>
-        <p>{tip}</p>
+        <h3 className="font-display text-xl font-semibold mb-2">{visitor.history}</h3>
+        <p>{detail.history[locale]}</p>
         {expanded && (
           <>
-            <p className="mt-3">{expanded.architecture}</p>
-            <p className="mt-3">{expanded.observation}</p>
+            <h3 className="font-display text-xl font-semibold mt-4 mb-2">{visitor.architecture}</h3>
+            <p>{expanded.architecture}</p>
           </>
         )}
+        <h3 className="font-display text-xl font-semibold mt-4 mb-2">{visitor.experience}</h3>
+        <p>{expanded?.observation ?? plan.plan[locale]}</p>
       </section>
       <section>
         <h2 className={nearbyHeading}>{copy.route}</h2>

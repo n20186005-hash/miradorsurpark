@@ -3,7 +3,7 @@ import planning from './nearby-planning.json';
 
 export const plans: Record<string, (typeof planning)[keyof typeof planning]> = planning;
 type Localized = Record<Locale, string>;
-type Admission = { source: string; hours?: Localized; price?: Localized };
+type Admission = { source: string; hours?: Localized; hoursSource?: string; price?: Localized; phone?: string };
 
 const daily = { es: 'Todos los días', en: 'Daily', zh: '每天' };
 const tueSun = { es: 'De martes a domingo', en: 'Tuesday to Sunday', zh: '周二至周日' };
@@ -24,6 +24,8 @@ export const admissions: Record<string, Admission | undefined> = {
   },
   'atarazanas-reales': {
     source: 'https://museosrd.gob.do/museos/museo-de-las-atarazanas-reales-mar/',
+    hours: schedule(tueSun, '10:00–18:00'),
+    phone: '+1 809-508-8717',
     price: {
       es: 'Adultos residentes RD$200 y adultos no residentes US$7. Consulta la ficha del museo para tarifas reducidas.',
       en: 'Resident adults RD$200 and nonresident adults US$7. See the museum listing for reduced rates.',
@@ -40,6 +42,13 @@ export const admissions: Record<string, Admission | undefined> = {
   },
   'museo-infantil-trampolin': {
     source: 'https://museosrd.gob.do/museos/museo-infantil-trampolin/',
+    hoursSource: 'https://trampolin.org.do/contactenos/',
+    phone: '+1 809-685-5551',
+    hours: {
+      es: 'Martes a viernes 08:30–16:00, sábados y domingos 09:30–17:30. Lunes cerrado.',
+      en: 'Tuesday to Friday 08:30–16:00, Saturday and Sunday 09:30–17:30. Closed Monday.',
+      zh: '周二至周五 08:30–16:00，周六和周日 09:30–17:30。周一闭馆。',
+    },
     price: {
       es: 'Entrada general RD$150. Escuelas públicas, iglesias y ONG RD$75.',
       en: 'General admission RD$150. Public schools, churches and NGOs RD$75.',
@@ -51,11 +60,8 @@ export const admissions: Record<string, Admission | undefined> = {
   },
   'museo-del-larimar': {
     source: 'https://es.godominicanrepublic.com/que-hacer/museo-del-larimar',
-    hours: {
-      es: 'Para elegir la hora de visita, consulta el sitio del museo o llama al 809-682-3309.',
-      en: 'To choose a visiting time, check the museum website or call 809-682-3309.',
-      zh: '安排参观时间可查询馆方网站，或致电 809-682-3309。',
-    },
+    hours: schedule(daily, '09:00–18:00'),
+    phone: '+1 809-682-3309',
   },
   'palacio-de-bellas-artes': { source: 'https://www.bellasartesrd.gob.do/' },
   'museo-del-hombre-dominicano': {
