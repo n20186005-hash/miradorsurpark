@@ -1,6 +1,7 @@
 import { nearbyPath } from './nearby-path';
 export { nearbyPath } from './nearby-path';
 import records from './nearby-places.json';
+import { nearbyVisitNotes } from './nearby-visit-notes';
 
 export const baseUrl = 'https://www.miradorsurpark.com';
 export const nearbyPlaces = records;
@@ -19,7 +20,8 @@ export function nearbyAlternates(locale: string, slug?: string) {
 }
 
 export function mapsQuery(place: NearbyPlace) {
-  return encodeURIComponent(`${place.name.es}, ${place.address}, República Dominicana`);
+  const name = nearbyVisitNotes[place.slug]?.mapName ?? place.name.es;
+  return encodeURIComponent(`${name}, ${place.address}, República Dominicana`);
 }
 
 export function photoUrl(image: string) {

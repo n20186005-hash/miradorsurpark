@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import { routing, type Locale } from '@/i18n/routing';
 import { baseUrl, mapsQuery, nearbyAlternates, nearbyPath, nearbyPlaces, photoUrl } from '@/data/nearby';
+import { nearbyVisitNotes } from '@/data/nearby-visit-notes';
 import { visitorCopy } from '@/data/nearby-visitor-copy';
 import { expandedGuides } from '@/data/nearby-guide-details';
 import { nearbyConnections } from '@/data/nearby-connections';
@@ -76,6 +77,8 @@ export default async function NearbyDetail({ params }: Props) {
   const editorial = editorialCopy[locale];
   const detail = editorialDetails[slug];
   const expanded = expandedGuides[slug]?.[locale];
+  const notes = nearbyVisitNotes[slug];
+  const extraPhoto = notes?.extraPhoto;
   const next = getPlace(detail.next);
   const connection = nearbyConnections[slug];
   const connectedPlace = connection ? getPlace(connection.destination) : undefined;
@@ -148,6 +151,7 @@ export default async function NearbyDetail({ params }: Props) {
       <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
         <h2 className={nearbyHeading}>{editorial.park}</h2>
         <p className="leading-relaxed mb-2">{editorial.parkText}</p>
+        <p className="leading-relaxed mb-2">{editorial.parkHistory}</p>
         <a href="https://adn.gob.do/3442-2/" className={nearbyLink} style={nearbyLinkStyle}>{editorial.parkOffice}</a>
       </section>
       {place.image && (
@@ -183,7 +187,7 @@ export default async function NearbyDetail({ params }: Props) {
       </section>
       <section>
         <h2 className={nearbyHeading}>{visitor.highlights}</h2>
-        <p className="leading-relaxed">{tip}</p>
+        <p className="leading-relaxed">{notes?.focus[locale] ?? tip}</p>
       </section>
       <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
         <h2 className={nearbyHeading}>{editorial.about}</h2>
@@ -257,6 +261,7 @@ export default async function NearbyDetail({ params }: Props) {
           <li>{copy.first} <a href={map} className={nearbyLink} style={nearbyLinkStyle}>{editorial.map.replace('{name}', name)}</a></li>
           {expanded && <li>{expanded.approach}</li>}
           <li>{plan.plan[locale]}</li>
+          {notes && <li>{notes.walk[locale]}</li>}
           <li>
             {copy.last} {nextLink}
             <a href={onward} className={`block mt-1 ${nearbyLink}`} style={nearbyLinkStyle}>
@@ -278,6 +283,15 @@ export default async function NearbyDetail({ params }: Props) {
       <section>
         <h2 className={nearbyHeading}>{editorial.camera}</h2>
         <p>{detail.camera[locale]}</p>
+        {notes && <p className="mt-3">{notes.photo[locale]}</p>}
+        {extraPhoto && (
+          <figure className="mt-4">
+            <img src={extraPhoto.image} alt={extraPhoto.alt[locale]} width={extraPhoto.width} height={extraPhoto.height} loading="lazy" className="w-full max-w-3xl h-auto rounded-xl" />
+            <figcaption className="mt-2 text-sm">
+              {extraPhoto.alt[locale]} · <a href={extraPhoto.source} className={nearbyLink} style={nearbyLinkStyle}>{editorial.currentPhoto}</a>
+            </figcaption>
+          </figure>
+        )}
       </section>
       <section>
         <h2 className={nearbyHeading}>{practical.stays}</h2>
@@ -300,6 +314,12 @@ export default async function NearbyDetail({ params }: Props) {
             <details className="rounded-xl p-5" style={nearbyCardStyle}>
               <summary className="cursor-pointer font-medium">{expanded.question}</summary>
               <div className="mt-2">{expanded.answer}</div>
+            </details>
+          )}
+          {notes && (
+            <details className="rounded-xl p-5" style={nearbyCardStyle}>
+              <summary className="cursor-pointer font-medium">{notes.question[locale]}</summary>
+              <div className="mt-2">{notes.answer[locale]}</div>
             </details>
           )}
           {questions.map((question, index) => (

@@ -652,9 +652,9 @@
   "obelisco-hembra": {
     "next": "fuerte-san-gil",
     "history": {
-      "es": "El monumento conmemora la independencia financiera dominicana y es conocido localmente como Obelisco Hembra.",
-      "en": "The monument commemorates Dominican financial independence and is known locally as Obelisco Hembra.",
-      "zh": "纪念碑纪念多米尼加的金融独立，当地人也称它为 Obelisco Hembra。"
+      "es": "El monumento conmemora la independencia financiera dominicana y es conocido localmente como Obelisco Hembra. Sus dos monolitos recuerdan una conmemoración oficial de la época de Trujillo, mientras que el obelisco de una sola punta responde al cambio de nombre de la ciudad.",
+      "en": "The monument commemorates Dominican financial independence and is known locally as Obelisco Hembra. Its twin monoliths date to an official commemoration from the Trujillo era. The single-point obelisk on the waterfront marks the city’s renaming.",
+      "zh": "纪念碑纪念多米尼加的金融独立，当地人也称它为 Obelisco Hembra。 这对石构竖立于特鲁希略时期，用于当时的官方纪念。滨海大道上另一座单尖方尖碑纪念的是城市更名。"
     },
     "camera": {
       "es": "Retrocede dentro del tramo peatonal hasta que entren las dos puntas en el encuadre.",
@@ -665,9 +665,9 @@
   "centro-cultural-espana": {
     "next": "parque-colon",
     "history": {
-      "es": "La AECID creó el centro en 1990 para fomentar la cooperación cultural entre España y la República Dominicana.",
-      "en": "AECID founded the center in 1990 to foster cultural cooperation between Spain and the Dominican Republic.",
-      "zh": "西班牙国际发展合作署于 1990 年创办文化中心，推动西班牙与多米尼加共和国的文化合作。"
+      "es": "La AECID creó el centro en 1990 para fomentar la cooperación cultural entre España y la República Dominicana. Su sede ocupa el antiguo Colegio Gorjón, cuyo patio permite situar el uso cultural actual dentro de un edificio histórico.",
+      "en": "AECID founded the center in 1990 to foster cultural cooperation between Spain and the Dominican Republic. It occupies the former Colegio Gorjón, whose courtyard places today’s cultural program in the context of the historic building.",
+      "zh": "西班牙国际发展合作署于 1990 年创办文化中心，推动西班牙与多米尼加共和国的文化合作。 中心入驻旧戈尔洪学院，庭院保留了旧建筑的格局，也把今天的展览和演出连到殖民城的建筑史。"
     },
     "camera": {
       "es": "Desde la acera de Meriño, encuadra la entrada y deja libre el paso a los asistentes.",
@@ -678,9 +678,9 @@
   "iglesia-santa-barbara": {
     "next": "plaza-de-espana",
     "history": {
-      "es": "El templo se levantó en el barrio de los canteros y fue reconstruido tras daños de huracán. Aquí fue bautizado Juan Pablo Duarte.",
-      "en": "The church was built in the quarry workers’ district and rebuilt after hurricane damage. Juan Pablo Duarte was baptized here.",
-      "zh": "教堂建在旧采石工匠街区，曾在飓风受损后重建。胡安·巴勃罗·杜阿尔特曾在这里受洗。"
+      "es": "El templo se levantó en el barrio de los canteros y fue reconstruido tras daños de huracán. Aquí fue bautizado Juan Pablo Duarte. La fachada restaurada en 2019 vuelve a mostrar el contraste entre el ladrillo de los arcos y la piedra de las torres.",
+      "en": "The church was built in the quarry workers’ district and rebuilt after hurricane damage. Juan Pablo Duarte was baptized here. The façade restored in 2019 shows the contrast between the brick arches and the stone towers.",
+      "zh": "教堂建在旧采石工匠街区，曾在飓风受损后重建。胡安·巴勃罗·杜阿尔特曾在这里受洗。 2019 年修复后的立面显露出砖拱和石塔的鲜明对比。"
     },
     "camera": {
       "es": "Encuadra las dos torres desde un punto despejado de la acera.",
