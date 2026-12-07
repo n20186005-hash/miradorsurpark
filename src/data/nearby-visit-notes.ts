@@ -226,4 +226,89 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "zh": "公布的票价为儿童、私立学校及大学学生 RD$20，公立学校学生 RD$10。"
     }
   },
+
+  "iglesia-san-miguel": {
+    "mapName": "Iglesia de San Miguel, Ciudad Colonial",
+    "focus": {
+      "es": "Empieza por la fachada y rodea la esquina por la acera para comparar los dos accesos.",
+      "en": "Start at the façade and follow the pavement around the corner to compare the two entrances.",
+      "zh": "从正面看起，再沿人行道转到街角另一侧，对照两处入口。"
+    },
+    "walk": {
+      "es": "Desde las ruinas de San Francisco, sigue Juan Isidro Pérez hasta José Reyes.",
+      "en": "From the San Francisco ruins, follow Juan Isidro Pérez to José Reyes.",
+      "zh": "从圣弗朗西斯科修道院遗址沿胡安·伊西德罗·佩雷斯街走到何塞·雷耶斯街。"
+    },
+    "photo": {
+      "es": "Desde la acera opuesta, encuadra la espadaña y la textura de la piedra.",
+      "en": "From across the street, frame the bell gable and the texture of the stone.",
+      "zh": "从对面人行道取景，把钟墙和石墙纹理一起拍进去。"
+    },
+    "question": {
+      "es": "¿Qué se aprecia sin entrar al templo?",
+      "en": "What can I see without entering the church?",
+      "zh": "从外面参观能看到什么？"
+    },
+    "answer": {
+      "es": "La mampostería, la espadaña y las dos portadas se aprecian desde las aceras del cruce.",
+      "en": "The masonry, bell gable and two doorways are visible from the pavements at the intersection.",
+      "zh": "在交叉口两侧的人行道上，可以看石墙、钟墙和两道门廊。"
+    }
+  },
+  "iglesia-del-carmen": {
+    "mapName": "Iglesia Nuestra Señora del Carmen, Ciudad Colonial",
+    "focus": {
+      "es": "Mira primero el conjunto desde la plazoleta y acércate por la acera para distinguir la hornacina sobre la puerta.",
+      "en": "Start with a view from the square, then move closer along the pavement to pick out the niche above the door.",
+      "zh": "先从小广场看整栋教堂，再沿人行道走近，辨认门上方的壁龛。"
+    },
+    "walk": {
+      "es": "Desde Puerta del Conde, entra en la Ciudad Colonial y busca la esquina de Sánchez con Arzobispo Nouel.",
+      "en": "From Puerta del Conde, enter the Colonial City and head for Sánchez at Arzobispo Nouel.",
+      "zh": "从孔德门进入殖民城，走到桑切斯街与大主教诺埃尔街的交角。"
+    },
+    "photo": {
+      "es": "Encuadra la portada y la hornacina desde la plazoleta, dejando libre el paso al templo.",
+      "en": "Frame the doorway and niche from the square without blocking access to the church.",
+      "zh": "从小广场把门廊和壁龛拍进同一画面，给入口留出通道。"
+    },
+    "question": {
+      "es": "¿Dónde está la imagen de la Virgen en la fachada?",
+      "en": "Where is the Virgin figure on the façade?",
+      "zh": "立面上的圣母像在哪里？"
+    },
+    "answer": {
+      "es": "Está en la hornacina de piedra encima de la portada. Puedes verla desde la plazoleta sin entrar al templo.",
+      "en": "It sits in the stone niche above the doorway. You can see it from the square without entering the church.",
+      "zh": "圣母像在入口上方的石质壁龛内，从小广场就能看到。"
+    }
+  },
+  "museo-juan-pablo-duarte": {
+    "mapName": "Museo Juan Pablo Duarte, Ciudad Colonial",
+    "focus": {
+      "es": "Empieza por los objetos y documentos antes de pasar a las escenas de cera. Después puedes caminar a la iglesia donde fue bautizado.",
+      "en": "Start with the objects and documents before moving to the wax scenes. Afterward, walk to the church where Duarte was baptized.",
+      "zh": "先看物件与历史文件，再看蜡像场景。参观后可步行到杜阿尔特受洗的教堂。"
+    },
+    "walk": {
+      "es": "Desde Plaza de España, entra a Isabel La Católica y busca el número 304 y el rótulo del Instituto Duartiano.",
+      "en": "From Plaza de España, turn onto Isabel La Católica and look for number 304 and the Instituto Duartiano sign.",
+      "zh": "从西班牙广场转入伊莎贝尔天主教女王街，找 304 号和杜阿尔特研究院招牌。"
+    },
+    "photo": {
+      "es": "Desde Isabel La Católica, encuadra el rótulo del Instituto y la entrada histórica.",
+      "en": "From Isabel La Católica, frame the institute’s sign with the historic entrance.",
+      "zh": "从伊莎贝尔天主教女王街取景，把研究院招牌和旧宅入口一起拍进去。"
+    },
+    "question": {
+      "es": "¿Hay que pagar entrada al museo?",
+      "en": "Is there an admission charge?",
+      "zh": "博物馆收费吗？"
+    },
+    "answer": {
+      "es": "El Instituto Duartiano ofrece la visita gratuita, de martes a domingo. Para una visita de grupo, usa el contacto del Instituto.",
+      "en": "The Instituto Duartiano offers free visits Tuesday through Sunday. For a group visit, use the institute’s contact details.",
+      "zh": "杜阿尔特研究院提供周二至周日的免费参观。团体到访可提前联系研究院。"
+    }
+  },
 };

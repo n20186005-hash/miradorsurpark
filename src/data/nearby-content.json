@@ -687,5 +687,44 @@
       "en": "Frame both towers from a clear position on the pavement.",
       "zh": "在人行道上找视线开阔的位置，把两座塔楼一起拍入画面。"
     }
+  },
+  "iglesia-san-miguel": {
+    "next": "monasterio-de-san-francisco",
+    "history": {
+      "es": "El templo fue reconstruido a mediados del siglo XVIII. Los portales muestran acentos barrocos y la nave tiene bóveda de cañón.",
+      "en": "Rebuilt in the mid-eighteenth century, the church has doorways with Baroque touches and a barrel-vaulted nave.",
+      "zh": "教堂于 18 世纪中叶重建，门廊带有巴洛克细节，内殿采用筒形拱顶。"
+    },
+    "camera": {
+      "es": "Desde la acera opuesta, encuadra la espadaña y la textura de la piedra.",
+      "en": "From across the street, frame the bell gable and the texture of the stone.",
+      "zh": "从对面人行道取景，把钟墙和石墙纹理一起拍进去。"
+    }
+  },
+  "iglesia-del-carmen": {
+    "next": "regina-angelorum",
+    "history": {
+      "es": "Una cofradía solicitó permiso para levantar la iglesia en 1615. El templo se amplió en el siglo XVIII; la portada de ladrillo conserva acentos barrocos.",
+      "en": "A confraternity sought permission to build the church in 1615. The church expanded in the eighteenth century, and its brick doorway retains Baroque details.",
+      "zh": "1615 年，一个宗教兄弟会申请建造教堂。教堂在 18 世纪扩建，砖砌门廊保留了巴洛克细节。"
+    },
+    "camera": {
+      "es": "Encuadra la portada y la hornacina desde la plazoleta, dejando libre el paso al templo.",
+      "en": "Frame the doorway and niche from the square without blocking access to the church.",
+      "zh": "从小广场把门廊和壁龛拍进同一画面，给入口留出通道。"
+    }
+  },
+  "museo-juan-pablo-duarte": {
+    "next": "iglesia-santa-barbara",
+    "history": {
+      "es": "El conjunto reúne la casa vinculada a la familia Duarte, el Instituto Duartiano y el museo. Las salas interpretan su vida y su papel en la independencia dominicana.",
+      "en": "The complex brings together the Duarte family home, the Instituto Duartiano and the museum. The galleries interpret his life and role in Dominican independence.",
+      "zh": "馆区包括与杜阿尔特家族相关的旧宅、杜阿尔特研究院和博物馆。展厅介绍他的生平及他在多米尼加独立中的角色。"
+    },
+    "camera": {
+      "es": "Desde Isabel La Católica, encuadra el rótulo del Instituto y la entrada histórica.",
+      "en": "From Isabel La Católica, frame the institute’s sign with the historic entrance.",
+      "zh": "从伊莎贝尔天主教女王街取景，把研究院招牌和旧宅入口一起拍进去。"
+    }
   }
 }

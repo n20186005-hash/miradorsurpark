@@ -118,4 +118,29 @@ export const nearbyConnections: Record<string, Connection | undefined> = {
       zh: '想逛过去的采石工匠街区，可从广场步行前往',
     },
   },
+
+  "monasterio-de-san-francisco": {
+    "destination": "iglesia-san-miguel",
+    "lead": {
+      "es": "Desde las ruinas, continúa por Juan Isidro Pérez hasta",
+      "en": "From the ruins, follow Juan Isidro Pérez to",
+      "zh": "从修道院遗址沿胡安·伊西德罗·佩雷斯街继续走，可到"
+    }
+  },
+  "puerta-del-conde": {
+    "destination": "iglesia-del-carmen",
+    "lead": {
+      "es": "Sigue por el interior de la Ciudad Colonial hasta la plazoleta de",
+      "en": "Continue into the Colonial City to the square by",
+      "zh": "从孔德门进入殖民城后，可以步行前往"
+    }
+  },
+  "iglesia-santa-barbara": {
+    "destination": "museo-juan-pablo-duarte",
+    "lead": {
+      "es": "Para seguir la historia de Duarte, baja por Isabel La Católica hasta",
+      "en": "To continue Duarte’s story, follow Isabel La Católica toward",
+      "zh": "想继续了解杜阿尔特，可沿伊莎贝尔天主教女王街前往"
+    }
+  },
 };

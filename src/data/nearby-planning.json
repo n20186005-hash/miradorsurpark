@@ -475,5 +475,32 @@
       "en": "Start outside and look for the arch that opens to the entrance. If a service is underway, keep the entrance clear and continue your walk.",
       "zh": "先看外观，辨认正中通向入口的拱门。若遇礼拜，给入口让出通道，再继续步行。"
     }
+  },
+  "iglesia-san-miguel": {
+    "kind": "church",
+    "minutes": "15–20",
+    "plan": {
+      "es": "Empieza por la fachada y rodea la esquina por la acera para comparar los dos accesos.",
+      "en": "Start at the façade and follow the pavement around the corner to compare the two entrances.",
+      "zh": "从正面看起，再沿人行道转到街角另一侧，对照两处入口。"
+    }
+  },
+  "iglesia-del-carmen": {
+    "kind": "church",
+    "minutes": "15–25",
+    "plan": {
+      "es": "Mira primero el conjunto desde la plazoleta y acércate por la acera para distinguir la hornacina sobre la puerta.",
+      "en": "Start with a view from the square, then move closer along the pavement to pick out the niche above the door.",
+      "zh": "先从小广场看整栋教堂，再沿人行道走近，辨认门上方的壁龛。"
+    }
+  },
+  "museo-juan-pablo-duarte": {
+    "kind": "museum",
+    "minutes": "35–55",
+    "plan": {
+      "es": "Empieza por los objetos y documentos antes de pasar a las escenas de cera. Después puedes caminar a la iglesia donde fue bautizado.",
+      "en": "Start with the objects and documents before moving to the wax scenes. Afterward, walk to the church where Duarte was baptized.",
+      "zh": "先看物件与历史文件，再看蜡像场景。参观后可步行到杜阿尔特受洗的教堂。"
+    }
   }
 }

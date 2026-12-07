@@ -1324,5 +1324,80 @@
       "en": "Start outside and look for the arch that opens to the entrance. If a service is underway, keep the entrance clear and continue your walk.",
       "zh": "先看外观，辨认正中通向入口的拱门。若遇礼拜，给入口让出通道，再继续步行。"
     }
+  },
+  {
+    "slug": "iglesia-san-miguel",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle José Reyes esq. Juan Isidro Pérez, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Iglesia de San Miguel",
+      "en": "San Miguel Church",
+      "zh": "圣米格尔教堂"
+    },
+    "guide": {
+      "es": "Busca los dos portales sencillos de la iglesia en la esquina de José Reyes y Juan Isidro Pérez.",
+      "en": "Look for the church’s two simple doorways at José Reyes and Juan Isidro Pérez.",
+      "zh": "走到何塞·雷耶斯街和胡安·伊西德罗·佩雷斯街交会处，找教堂的两道朴素门廊。"
+    },
+    "image": "/nearby/iglesia-san-miguel.webp",
+    "source": "https://www.diariolibre.com/actualidad/ciudad/2025/09/12/reinauguracion-de-la-iglesia-san-miguel-en-ciudad-colonial/3243099",
+    "width": 950,
+    "height": 633,
+    "tip": {
+      "es": "Empieza por la fachada y rodea la esquina por la acera para comparar los dos accesos.",
+      "en": "Start at the façade and follow the pavement around the corner to compare the two entrances.",
+      "zh": "从正面看起，再沿人行道转到街角另一侧，对照两处入口。"
+    }
+  },
+  {
+    "slug": "iglesia-del-carmen",
+    "area": "old",
+    "type": "facade",
+    "address": "Calle Arzobispo Nouel esq. Calle Sánchez, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Iglesia Nuestra Señora del Carmen",
+      "en": "Our Lady of Mount Carmel Church",
+      "zh": "加尔默罗圣母教堂"
+    },
+    "guide": {
+      "es": "En la plazoleta del Carmen, detente ante el pequeño templo y su portada de ladrillo.",
+      "en": "Stop by the small church and its brick doorway on Plazoleta del Carmen.",
+      "zh": "到加尔默罗小广场停一站，看看这座小教堂的砖雕门廊。"
+    },
+    "image": "/nearby/iglesia-del-carmen.webp",
+    "source": "https://www.tripadvisor.nl/Attraction_Review-g147289-d7212540-Reviews-Our_Lady_of_Carmel_Church-Santo_Domingo_Santo_Domingo_Province_Dominican_Republic.html",
+    "width": 760,
+    "height": 760,
+    "tip": {
+      "es": "Mira primero el conjunto desde la plazoleta y acércate por la acera para distinguir la hornacina sobre la puerta.",
+      "en": "Start with a view from the square, then move closer along the pavement to pick out the niche above the door.",
+      "zh": "先从小广场看整栋教堂，再沿人行道走近，辨认门上方的壁龛。"
+    }
+  },
+  {
+    "slug": "museo-juan-pablo-duarte",
+    "area": "old",
+    "type": "venue",
+    "address": "Calle Isabel La Católica 304, Ciudad Colonial, Santo Domingo",
+    "name": {
+      "es": "Museo Juan Pablo Duarte",
+      "en": "Juan Pablo Duarte Museum",
+      "zh": "胡安·巴勃罗·杜阿尔特博物馆"
+    },
+    "guide": {
+      "es": "En la antigua casa familiar, el recorrido reúne documentos, objetos y escenas de cera sobre Juan Pablo Duarte.",
+      "en": "Inside the former family home, documents, objects and wax tableaux tell the story of Juan Pablo Duarte.",
+      "zh": "沿杜阿尔特家族旧居参观，可通过文件、物件和蜡像场景了解胡安·巴勃罗·杜阿尔特的经历。"
+    },
+    "image": "/nearby/museo-juan-pablo-duarte.webp",
+    "source": "https://santodomingo.viajarelm.es/museo-de-cera-juan-pablo-duarte/",
+    "width": 950,
+    "height": 712,
+    "tip": {
+      "es": "Empieza por los objetos y documentos antes de pasar a las escenas de cera. Después puedes caminar a la iglesia donde fue bautizado.",
+      "en": "Start with the objects and documents before moving to the wax scenes. Afterward, walk to the church where Duarte was baptized.",
+      "zh": "先看物件与历史文件，再看蜡像场景。参观后可步行到杜阿尔特受洗的教堂。"
+    }
   }
 ]

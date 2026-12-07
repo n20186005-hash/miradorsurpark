@@ -13,6 +13,12 @@ function schedule(days: Localized, times: string): Localized {
 }
 
 export const admissions: Record<string, Admission | undefined> = {
+  'museo-juan-pablo-duarte': {
+    source: 'https://institutoduartiano.gob.do/servicios/visitas-al-museo-juan-pablo-duarte/',
+    hours: schedule(tueSun, '09:00–17:00'),
+    phone: '+1 809-687-1436',
+    price: { es: 'Entrada gratuita.', en: 'Free admission.', zh: '免费参观。' },
+  },
   'centro-cultural-espana': {
     source: 'https://www.aecid.es/web/cce-santo-domingo/cce/contacta-con-el-cce',
     phone: '+1 809-686-8212',
