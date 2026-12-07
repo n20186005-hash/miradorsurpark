@@ -64,7 +64,9 @@ export default async function NearbyDetail({ params }: Props) {
   const hours = admission?.hours?.[locale] ?? visit?.hours?.[locale] ?? practical.hoursByKind[kind];
   const tickets = admission?.price?.[locale] ?? practical.priceByKind[kind];
   const access = copy.types[place.type as keyof typeof copy.types];
+  const notes = nearbyVisitNotes[slug];
   const transport = visit?.transport?.[locale] ?? area[1];
+  const approach = expandedGuides[slug]?.[locale]?.approach ?? notes?.walk[locale];
   const duration = `${plan.minutes} ${practical.minutes}`;
   const lodging = practical.lodging[place.area as keyof typeof practical.lodging];
   const name = place.name[locale];
@@ -77,8 +79,8 @@ export default async function NearbyDetail({ params }: Props) {
   const editorial = editorialCopy[locale];
   const detail = editorialDetails[slug];
   const expanded = expandedGuides[slug]?.[locale];
-  const notes = nearbyVisitNotes[slug];
   const extraPhoto = notes?.extraPhoto;
+  const architecture = expanded?.architecture ?? notes?.architecture?.[locale];
   const next = getPlace(detail.next);
   const connection = nearbyConnections[slug];
   const connectedPlace = connection ? getPlace(connection.destination) : undefined;
@@ -106,7 +108,7 @@ export default async function NearbyDetail({ params }: Props) {
   const answers = [
     tip,
     hours,
-    transport,
+    approach ?? transport,
     <a key="map" href={map} className={nearbyLink} style={nearbyLinkStyle}>{copy.reviewsLink}</a>,
     nextLink,
     detail.camera[locale],
@@ -246,21 +248,21 @@ export default async function NearbyDetail({ params }: Props) {
       <section>
         <h2 className={nearbyHeading}>{copy.transport}</h2>
         <p className="mb-3">{transport}</p>
-        {expanded && expanded.approach !== transport && <p className="mb-3">{expanded.approach}</p>}
+        {approach && approach !== transport && <p className="mb-3">{approach}</p>}
         <a href={directions} className={nearbyLink} style={nearbyLinkStyle}>{editorial.directions.replace('{name}', name)}</a>
       </section>
       <section>
         <h2 className={nearbyHeading}>{practical.experience}</h2>
         <h3 className="font-display text-xl font-semibold mb-2">{visitor.history}</h3>
         <p>{detail.history[locale]}</p>
-        {expanded && (
+        {architecture && (
           <>
             <h3 className="font-display text-xl font-semibold mt-4 mb-2">{visitor.architecture}</h3>
-            <p>{expanded.architecture}</p>
+            <p>{architecture}</p>
           </>
         )}
         <h3 className="font-display text-xl font-semibold mt-4 mb-2">{visitor.experience}</h3>
-        <p>{expanded?.observation ?? plan.plan[locale]}</p>
+        <p>{expanded?.observation ?? notes?.experience?.[locale] ?? plan.plan[locale]}</p>
       </section>
       <section>
         <h2 className={nearbyHeading}>{copy.route}</h2>

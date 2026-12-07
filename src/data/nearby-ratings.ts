@@ -6,6 +6,18 @@ type Rating = {
 };
 
 export const nearbyRatings: Record<string, Rating | undefined> = {
+  'kahkow-experience': {
+    score: 4.5,
+    count: 404,
+    url: 'https://www.tripadvisor.com/Attraction_Review-g147289-d11982132-Reviews-Kahkow_Experience-Santo_Domingo_Santo_Domingo_Province_Dominican_Republic.html',
+    readOn: '2026-12-07',
+  },
+  'mercado-modelo': {
+    score: 3.7,
+    count: 186,
+    url: 'https://www.tripadvisor.com/Attraction_Review-g147289-d546318-Reviews-Mercado_Modelo-Santo_Domingo_Santo_Domingo_Province_Dominican_Republic.html',
+    readOn: '2026-12-07',
+  },
   'museo-de-las-casas-reales': {
     score: 4.4,
     count: 471,

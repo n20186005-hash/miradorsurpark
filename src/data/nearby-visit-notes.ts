@@ -8,6 +8,8 @@ type VisitNotes = {
   extraAnswer?: Localized;
   questionSource?: string;
   focus: Localized;
+  architecture?: Localized;
+  experience?: Localized;
   walk: Localized;
   photo: Localized;
   question: Localized;
@@ -540,6 +542,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "Haz la parada en la esquina de Padre Billini e Isabel La Católica. Desde la acera puedes ver la portada sin ocupar el acceso.",
       "en": "Stop at Padre Billini and Isabel La Católica. The doorway is visible from the pavement without standing in the entrance.",
       "zh": "在帕德雷·比利尼街与伊莎贝尔天主教女王街交角停留，从人行道就能看到门廊。"
+    },
+    "architecture": {
+      "es": "La iglesia conventual tiene una nave y un coro alto; la fachada sobria se lee mejor desde el cruce de las dos calles.",
+      "en": "The convent church has a single nave and a high choir. The restrained street front is best read from the intersection.",
+      "zh": "修道院教堂采用单殿布局，设有高处唱诗席。从两街交角看，临街立面尤其简洁。"
+    },
+    "experience": {
+      "es": "Haz una parada breve para mirar la portada y luego sigue por Padre Billini hacia Parque Duarte.",
+      "en": "Take a short stop to look closely at the doorway, then follow Padre Billini toward Parque Duarte.",
+      "zh": "停下来细看门廊，再沿帕德雷·比利尼街走向杜阿尔特公园。"
     }
   },
   "capilla-los-remedios": {
@@ -579,6 +591,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "Están frente a frente. La capilla perteneció a la familia Dávila; el edificio de las Casas Reales albergaba instituciones coloniales.",
       "en": "They face each other. The chapel belonged to the Dávila family, while the Royal Houses accommodated colonial institutions.",
       "zh": "两处隔街相望。小堂曾属达维拉家族，皇家宫殿建筑则曾是殖民机构所在地。"
+    },
+    "architecture": {
+      "es": "El ladrillo del arco destaca dentro de la fachada compacta. El tamaño del recinto corresponde al origen familiar de la capilla de los Dávila.",
+      "en": "The brick arch stands out on the compact façade. The small scale reflects the chapel’s origins with the Dávila family.",
+      "zh": "砖拱在紧凑立面上很醒目。小堂的尺度与它原为达维拉家族礼拜空间的用途相符。"
+    },
+    "experience": {
+      "es": "Compara las entradas de la capilla y las Casas Reales desde la acera: una marca un recinto familiar y la otra un edificio de gobierno.",
+      "en": "Compare the chapel and Royal Houses entrances from the pavement: one served a household chapel and the other a government building.",
+      "zh": "站在人行道上对照小堂与皇家宫殿博物馆的入口，可以看出家族礼拜空间与殖民行政建筑的区别。"
     }
   },
   "iglesia-san-lazaro": {
@@ -618,6 +640,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "La visita exterior se centra en la iglesia y su atrio. Observa su escala y los muros para situar el templo dentro del antiguo conjunto.",
       "en": "The exterior stop centers on the church and its forecourt. Notice the scale and the walls to place it in the former complex.",
       "zh": "外观参观以教堂和前庭为主。观察它的尺度和墙体，可以理解教堂在旧医院建筑群中的位置。"
+    },
+    "architecture": {
+      "es": "Observa los contrafuertes y el cambio de materiales de los muros; ambos ayudan a leer las distintas intervenciones sobre la iglesia.",
+      "en": "Look for the buttresses and changes in wall materials. Both help you read the different phases of work on the church.",
+      "zh": "留意扶壁和墙体材料的变化，可以从外观读出教堂历次改建留下的痕迹。"
+    },
+    "experience": {
+      "es": "Rodea la esquina por la acera para ver el frente y el lateral, después sigue hacia la antigua muralla occidental.",
+      "en": "Walk around the corner on the pavement for front and side views, then continue toward the old western wall.",
+      "zh": "沿人行道绕过街角，分别看教堂正面和侧墙，再继续向旧城西侧防线走。"
     }
   },
   "santuario-altagracia": {
@@ -657,6 +689,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "Son dos paradas contiguas. Ve primero el santuario desde Hostos con Las Mercedes; después recorre el borde de las ruinas por el paso público.",
       "en": "They are two adjoining stops. See the sanctuary from Hostos and Las Mercedes, then follow the public path beside the ruins.",
       "zh": "两处紧挨着。先在奥斯托斯街与梅塞德斯街交角看圣堂，再沿公共通道走到医院遗址旁。"
+    },
+    "architecture": {
+      "es": "El campanario alto pertenece al templo moderno y contrasta con la escala de la capilla histórica incorporada al conjunto.",
+      "en": "The tall bell tower belongs to the modern church and contrasts with the scale of the historic chapel incorporated into the complex.",
+      "zh": "高钟楼属于较晚建成的教堂，与纳入建筑群的历史小堂形成明显的尺度对比。"
+    },
+    "experience": {
+      "es": "Recorre primero el frente del santuario y luego el tramo junto al hospital antiguo para ver los dos conjuntos en una misma caminata.",
+      "en": "See the sanctuary frontage first, then follow the stretch beside the former hospital to take in both sites in one walk.",
+      "zh": "先在街角看圣堂正面，再沿旧医院一侧步行，一段路就能看完两处。"
     }
   },
   "fuerte-de-la-concepcion": {
@@ -696,6 +738,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "Desde la puerta, toma Palo Hincado hacia Las Mercedes. Haz la parada en la acera junto al muro y regresa por el mismo eje si vuelves al parque.",
       "en": "From the gate, take Palo Hincado toward Las Mercedes. Stop on the pavement by the wall and retrace the route if returning to the park.",
       "zh": "从孔德门沿帕洛因卡多街往梅塞德斯街走，在堡墙旁的人行道短停。要回独立公园，沿原路折返。"
+    },
+    "architecture": {
+      "es": "La planta angular del baluarte se aprecia siguiendo el giro de la calle y el espesor visible de la mampostería.",
+      "en": "The bastion’s angular plan is easier to read as the street turns and the thickness of the masonry comes into view.",
+      "zh": "顺着街角走动，可以看清堡垒的折角平面与石墙厚度。"
+    },
+    "experience": {
+      "es": "Compara la función del baluarte con la de Puerta del Conde en la misma ruta por Palo Hincado.",
+      "en": "Compare the bastion’s function with Puerta del Conde on the same Palo Hincado walk.",
+      "zh": "沿帕洛因卡多街把堡垒和孔德门串起来，观察防御工事和城门各自的用途。"
     }
   },
   "puerta-de-san-diego": {
@@ -735,6 +787,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "Puedes ver el trazado y la bajada desde el nivel de Plaza de España. Para una vista frontal del arco, baja solo por el tramo peatonal habilitado.",
       "en": "You can see the layout and descent from Plaza de España. For a head-on view of the arch, take the designated pedestrian descent.",
       "zh": "留在西班牙广场上层，也能看清城门与下行路线。想正面看拱门，可走开放的步行石阶下去。"
+    },
+    "architecture": {
+      "es": "Un arco atraviesa la muralla hacia el antiguo acceso portuario. Los peldaños son parte de la lectura del conjunto.",
+      "en": "An arch cuts through the wall toward the former port approach. The stairs are part of how the ensemble reads.",
+      "zh": "拱门穿过城墙，朝向旧港口入口。石阶是理解这处城防建筑的重要线索。"
+    },
+    "experience": {
+      "es": "Empieza arriba en Plaza de España y baja únicamente por el paso habilitado si quieres encuadrar el arco de frente.",
+      "en": "Start at Plaza de España above and use the designated descent if you want a head-on view of the arch.",
+      "zh": "从上方的西班牙广场开始，想正面看拱门时，只走开放的下行步道。"
     }
   },
   "fuerte-san-jose": {
@@ -774,6 +836,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "Son paradas cercanas. En San José, busca la mampostería defensiva; en Montesinos, la escultura conmemorativa junto al mar.",
       "en": "They are nearby stops. At San José, look for the defensive masonry; at Montesinos, look for the commemorative sculpture by the sea.",
       "zh": "两处相邻。圣何塞堡主要看海防墙体，蒙特西诺斯纪念碑则看海边的纪念雕像。"
+    },
+    "architecture": {
+      "es": "La mampostería del bastión acompaña el perfil de la costa; el cambio de ángulo de su muro separa el frente terrestre del marítimo.",
+      "en": "The bastion masonry follows the waterfront profile. The change in wall angle distinguishes its landward and seaward sides.",
+      "zh": "石砌堡墙顺着海岸轮廓展开，墙体转角有助于辨认面向陆地和海面的两个方向。"
+    },
+    "experience": {
+      "es": "Haz la parada desde el paseo y continúa hacia Montesinos, donde el foco pasa de la defensa histórica a la escultura conmemorativa.",
+      "en": "Stop on the promenade and continue to Montesinos, where the focus shifts from historic defense to commemorative sculpture.",
+      "zh": "从滨海步道看完堡墙，再走到蒙特西诺斯纪念碑，把海防遗迹与纪念雕像放在同一段行程。"
     }
   },
   "mercado-modelo": {
@@ -813,6 +885,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "Sal a avenida Mella, sigue hacia Duarte y busca el arco del corredor comercial. Usa los cruces señalizados.",
       "en": "Exit onto Avenida Mella, walk toward Duarte and look for the arch marking the commercial corridor. Use marked crossings.",
       "zh": "从市场回到梅利亚大道，往杜阿尔特大道方向走，找商业街的牌楼。过街走有标线的位置。"
+    },
+    "architecture": {
+      "es": "El rótulo de la avenida Mella y la escalinata del acceso distinguen el frente del mercado de los comercios de la misma avenida.",
+      "en": "The Avenida Mella sign and entrance steps distinguish the market frontage from shops on the avenue.",
+      "zh": "梅利亚大道上的市场招牌和入口台阶，使这座市场很容易从沿街商铺中辨认。"
+    },
+    "experience": {
+      "es": "Da una primera vuelta sin comprar y vuelve a los puestos que te interesen para comparar tamaño, material y acabado.",
+      "en": "Make a first circuit before buying, then revisit the stalls you like to compare size, material and finish.",
+      "zh": "先绕一圈看各家卖什么，再回到中意的摊位比较尺寸、材质和做工。"
     }
   },
   "barrio-chino": {
@@ -852,6 +934,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "El arco y las aceras se recorren libremente. Si el plan incluye una comida, elige el restaurante y su horario por separado.",
       "en": "The arch and pavements are free to explore. If you plan to eat, choose a restaurant and check its hours separately.",
       "zh": "牌楼和公共人行道可直接步行游览。若还要吃饭，再按所选餐馆的营业时间安排行程。"
+    },
+    "architecture": {
+      "es": "El arco sirve de referencia urbana: encuadra el paso hacia el corredor comercial de Duarte sin cerrar el tránsito de la avenida.",
+      "en": "The arch is an urban landmark, framing the approach to Duarte’s commercial corridor while leaving avenue traffic open.",
+      "zh": "牌楼是街区的地标，为杜阿尔特大道商业走廊标出入口，车流仍从大道经过。"
+    },
+    "experience": {
+      "es": "Haz primero el tramo de escaparates a pie. Si quieres una comida, elige el restaurante según el horario y deja margen para llegar a Mella.",
+      "en": "Walk past the storefronts first. If you plan to eat, choose a restaurant by its hours and allow time to reach Mella.",
+      "zh": "先沿街步行看橱窗。要吃饭时按餐馆营业时间安排，再给步行到梅利亚大道留一些时间。"
     }
   },
   "plaza-guibia": {
@@ -891,6 +983,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "Cruza George Washington por el paso señalizado y toma Máximo Gómez hacia el interior, hasta la esquina de avenida Independencia.",
       "en": "Use the marked crossing on George Washington and take Máximo Gómez inland to Avenida Independencia.",
       "zh": "从标线处穿过乔治·华盛顿大道，沿马克西莫·戈麦斯大道往城区走到独立大道交角。"
+    },
+    "architecture": {
+      "es": "La explanada se abre entre George Washington y el Caribe; esa franja peatonal permite mirar el mar fuera de la calzada.",
+      "en": "The plaza opens between George Washington and the Caribbean. Its pedestrian space lets you watch the sea away from the road.",
+      "zh": "广场开在乔治·华盛顿大道与加勒比海之间，游客可在人行空间里看海，远离车行道。"
+    },
+    "experience": {
+      "es": "Haz una pausa para mirar el oleaje y vuelve por el cruce de Máximo Gómez si vas a seguir hacia el interior de Gazcue.",
+      "en": "Pause to watch the surf, then return via the Máximo Gómez crossing if heading inland into Gazcue.",
+      "zh": "留一小段时间看浪。接下来往加斯奎街区走，可从马克西莫·戈麦斯大道一侧的路口过街。"
     }
   },
   "museo-del-ron": {
@@ -930,6 +1032,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "El museo, el bar y las experiencias tienen formatos distintos. Para una degustación, abre su ficha y revisa el precio y la reserva de esa actividad.",
       "en": "The museum, bar and experiences have distinct formats. For a tasting, check that activity’s listing for pricing and reservations.",
       "zh": "博物馆、酒吧和体验活动的安排不同。要参加品鉴，应单独查看该活动的价格和预约方式。"
+    },
+    "architecture": {
+      "es": "La casona colonial reúne salas interiores y un patio. Ese cambio de espacio distingue la parte expositiva de una parada en el bar.",
+      "en": "The colonial house brings together indoor rooms and a courtyard. The change in setting distinguishes the exhibition from a stop at the bar.",
+      "zh": "殖民时期宅邸把室内展厅与庭院连在一起，逛展和在酒吧停留各有自己的空间。"
+    },
+    "experience": {
+      "es": "Empieza con la caña y la destilación en la visita guiada. Si vas a consumir algo, consulta las condiciones del museo y del bar al entrar.",
+      "en": "Start with sugar cane and distillation on the guided visit. If ordering something, check the museum and bar arrangements on arrival.",
+      "zh": "导览可先从甘蔗和蒸馏工艺看起。计划点饮料或餐点时，进门先问清博物馆和酒吧的入场安排。"
     }
   },
   "kahkow-experience": {
@@ -969,6 +1081,16 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       "es": "El local tiene un horario general. Las actividades funcionan por turnos: consulta la ficha del taller que te interesa antes de combinarlo con otra visita.",
       "en": "The venue has general opening hours. Activities run in sessions, so check the workshop listing before combining it with another visit.",
       "zh": "场馆有统一营业时间，工坊则按场次安排。和其他景点排在同一天之前，先查所选工坊的场次。"
+    },
+    "architecture": {
+      "es": "El local de Las Damas funciona como espacio de exposición y pequeña fábrica. Separa el recorrido didáctico de los talleres con horario propio.",
+      "en": "The Las Damas venue combines displays with a small working factory. The educational visit and scheduled workshops have separate formats.",
+      "zh": "贵妇街场馆结合展陈与小型巧克力工厂，常规参观与有独立场次的工坊可分开安排。"
+    },
+    "experience": {
+      "es": "Elige primero la experiencia que incluye lo que quieres hacer: seguir el proceso del cacao o participar en un taller.",
+      "en": "Choose the experience that covers what you want to do, whether following cacao processing or taking a workshop.",
+      "zh": "先看哪项体验符合自己的兴趣：了解可可加工流程，或参加动手工坊。"
     }
   },
 };

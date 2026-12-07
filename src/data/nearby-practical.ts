@@ -26,6 +26,19 @@ const exteriorChurchVisit = {
 };
 
 export const admissions: Record<string, Admission | undefined> = {
+  'mercado-modelo': {
+    source: 'https://mirex.gob.do/wp-content/uploads/2024/01/Un-Paseo-por-la-Ciudad-Colonial.pdf#page=41',
+    hours: {
+      es: 'Horario de la guía de la Ciudad Colonial: lunes a sábado 08:00–18:00, domingo 08:00–12:00.',
+      en: 'Hours listed in the Colonial City guide: Monday to Saturday 08:00–18:00, Sunday 08:00–12:00.',
+      zh: '殖民城指南列出的时间为周一至周六 08:00–18:00，周日 08:00–12:00。',
+    },
+    price: {
+      es: 'La visita consiste en recorrer los puestos. Cada vendedor fija el precio de sus productos.',
+      en: 'The visit is a walk through the stalls. Each vendor sets the prices of their goods.',
+      zh: '市场以逛摊位为主，商品价格由各摊位标示。',
+    },
+  },
   'iglesia-santa-clara': { ...exteriorChurchVisit, source: 'https://old.cultura.gob.do/index.php/sobre-nosotros/quienes-somos/item/download/43_0b143e3c626ba4d1b1670f95bc2fd3f5' },
   'capilla-los-remedios': { ...exteriorChurchVisit, source: 'https://es.godominicanrepublic.com/que-hacer/capilla-de-los-remedios' },
   'iglesia-san-lazaro': { ...exteriorChurchVisit, source: 'https://www.visitdominicanrepublic.org/church-and-hospital-san-lazaro-santo-domingo' },
@@ -57,9 +70,9 @@ export const admissions: Record<string, Admission | undefined> = {
       zh: '日间博物馆和酒吧的开放时间分别查看。',
     },
     price: {
-      es: 'Consulta la ficha de la experiencia para ver si requiere reserva y qué incluye.',
-      en: 'Check the experience listing for reservations and what is included.',
-      zh: '预约和包含项目以所选体验页面为准。',
+      es: 'La entrada y la visita guiada se incluyen con el consumo de una bebida o tapa. Las degustaciones se consultan por separado.',
+      en: 'Admission and a guided visit are included with a drink or tapa purchase. Check tasting experiences separately.',
+      zh: '购买一份饮料或小吃即可享入场及导览。品鉴体验另查。',
     },
   },
   'centro-cultural-espana': {
