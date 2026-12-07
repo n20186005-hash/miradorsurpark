@@ -150,8 +150,14 @@ export const admissions: Record<string, Admission | undefined> = {
     },
   },
   'museo-de-historia-y-geografia': {
-    source: 'https://dgm.gob.do/los-4-elementos-inaugura-nuevo-espacio-de-exposiciones-temporales-del-museo-nacional-de-historia-y-geografia/',
+    source: 'https://museosrd.gob.do/museos/museo-de-historia-y-geografia/',
+    hoursSource: 'https://dgm.gob.do/los-4-elementos-inaugura-nuevo-espacio-de-exposiciones-temporales-del-museo-nacional-de-historia-y-geografia/',
     hours: schedule(tueSun, '10:00–18:00'),
+    price: {
+      es: 'Adultos RD$100. Niños y alumnos de colegios o universidades RD$20. Alumnos de escuelas públicas RD$10.',
+      en: 'Adults RD$100. Children and private-school or university students RD$20. Public-school students RD$10.',
+      zh: '成人 RD$100。儿童、私立学校及大学学生 RD$20。公立学校学生 RD$10。',
+    },
   },
   'faro-a-colon': {
     source: 'https://museosrd.gob.do/museos/museo-faro-a-colon/',
@@ -203,6 +209,7 @@ export const admissions: Record<string, Admission | undefined> = {
   },
   'casa-de-tostado': {
     source: 'https://museosrd.gob.do/museos/museo-de-la-familia-dominicana/',
+    phone: '+1 809-689-5000',
     hours: schedule(tueSun, '10:00–18:00'),
   },
 };

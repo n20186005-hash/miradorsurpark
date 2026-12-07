@@ -113,4 +113,117 @@ export const nearbyVisitNotes: Record<string, VisitNotes | undefined> = {
       zh: '杜阿尔特曾在这里受洗。想继续走访与他有关的地点，可把老城里以他命名的杜阿尔特公园也排进去。',
     },
   },
+
+  "museo-de-las-casas-reales": {
+    "mapName": "Museo de las Casas Reales",
+    "focus": {
+      "es": "El antiguo conjunto de la Real Audiencia conserva la escala de las instituciones coloniales. Observa el paso de la calle al patio antes de entrar a las salas.",
+      "en": "The former Royal Court complex conveys the scale of colonial institutions. Notice the transition from the street to the courtyard before entering the galleries.",
+      "zh": "皇家审理院旧址保留了殖民行政建筑的尺度。走进展厅前，先留意狭窄街道如何过渡到开阔庭院。"
+    },
+    "walk": {
+      "es": "Desde Plaza de España, sube por Las Damas hasta el museo. Al salir, continúa por la misma calle hacia el Panteón Nacional.",
+      "en": "From Plaza de España, follow Las Damas uphill to the museum. Afterward, continue along the same street to the National Pantheon.",
+      "zh": "从西班牙广场沿贵妇街上行至博物馆，出馆后沿同一条街继续走到国家先贤祠。"
+    },
+    "photo": {
+      "es": "Desde Las Damas, encuadra la portada con el muro de piedra y deja libre el acceso.",
+      "en": "From Las Damas, frame the doorway against the stone wall and keep the entrance clear.",
+      "zh": "从贵妇街拍石墙与门廊，给入口留出通道。"
+    },
+    "question": {
+      "es": "¿En qué se diferencia de las Atarazanas Reales?",
+      "en": "How does it differ from the Royal Shipyards Museum?",
+      "zh": "这里与皇家船坞博物馆看点有什么不同？"
+    },
+    "answer": {
+      "es": "Aquí la visita se centra en el gobierno y la vida colonial. En las Atarazanas, el recorrido gira alrededor de naufragios y arqueología subacuática.",
+      "en": "This museum focuses on colonial government and life. At the Royal Shipyards, the exhibits center on shipwrecks and underwater archaeology.",
+      "zh": "这里主要看殖民时期的行政与生活。皇家船坞博物馆则以沉船和水下考古为主。"
+    }
+  },
+  "casa-de-tostado": {
+    "mapName": "Museo de la Familia Dominicana (Casa de Tostado)",
+    "focus": {
+      "es": "Comienza en la esquina para localizar la ventana de dos arcos. La casa y su colección cuentan historias diferentes: la arquitectura es colonial y la exposición se dedica a la vida doméstica del siglo XIX.",
+      "en": "Start at the corner to find the two-arched window. The house and its collection tell different stories: the architecture is colonial and the exhibition focuses on nineteenth-century home life.",
+      "zh": "先从街角找双拱窗。建筑本身属于殖民时期，馆内收藏则聚焦 19 世纪的家庭生活，两段历史可以分开看。"
+    },
+    "walk": {
+      "es": "Desde Parque Colón, baja por Meriño hasta Padre Billini. Para continuar por el casco antiguo, sigue esa calle hacia el convento de los Dominicos.",
+      "en": "From Parque Colón, follow Meriño downhill to Padre Billini. Continue along Padre Billini toward the Dominican Convent to extend the old-city walk.",
+      "zh": "从哥伦布公园沿梅里尼奥街下行至帕德雷·比利尼街。看完后可沿比利尼街继续走向多明我会修道院。"
+    },
+    "photo": {
+      "es": "Desde la acera, separa la ventana doble del resto de la fachada con un encuadre vertical. Dentro del museo, evita el flash. Llama al museo antes de hacer un viaje solo para recorrer el interior.",
+      "en": "From the pavement, isolate the twin window in a vertical frame. Inside the museum, keep the flash off. Call the museum before making a trip specifically to see the interior.",
+      "zh": "在人行道上竖拍双拱窗，把它从立面的其他元素中突出出来。进馆拍照请关闭闪光灯。若专程来看室内展览，出门前先致电博物馆。"
+    },
+    "question": {
+      "es": "¿Puedo entrar con un bolso grande o un paraguas?",
+      "en": "Can I enter with a large bag or an umbrella?",
+      "zh": "可以带大包或雨伞进馆吗？"
+    },
+    "answer": {
+      "es": "El reglamento del museo excluye bolsos, paquetes y paraguas. Deja esos objetos en el alojamiento antes de hacer el recorrido a pie.",
+      "en": "The museum rules exclude bags, packages and umbrellas. Leave those items at your accommodation before setting out on foot.",
+      "zh": "馆方规定包袋、包裹和雨伞不能带入。步行出发前，可先把这些物品留在住宿处。"
+    }
+  },
+  "faro-a-colon": {
+    "mapName": "Faro a Colón, Avenida Mirador del Este",
+    "focus": {
+      "es": "El conjunto de hormigón se organiza en cruz. Desde la explanada se aprecia la longitud del edificio; en el interior, divide la visita entre el monumento conmemorativo y las salas de exposición.",
+      "en": "The concrete complex is laid out as a cross. From the forecourt, take in the length of the building; inside, divide your time between the memorial and the exhibition rooms.",
+      "zh": "混凝土建筑采用十字平面。先在前广场看建筑的长轴，进馆后，把时间分给纪念空间与展厅。"
+    },
+    "walk": {
+      "es": "Desde la Ciudad Colonial, cruza el Ozama en vehículo y pide que te dejen en el acceso del museo de la avenida Mirador del Este. Desde allí, cruza la explanada a pie.",
+      "en": "From the Colonial City, cross the Ozama by vehicle and ask for the museum entrance on Avenida Mirador del Este. Cross the forecourt on foot from there.",
+      "zh": "从殖民城乘车过奥萨马河，请司机在东观景大道的博物馆入口下客。到达后步行穿过前广场。"
+    },
+    "photo": {
+      "es": "Para captar el volumen, aléjate hacia el borde de la explanada. Un encuadre ligeramente lateral muestra mejor la longitud que una toma frontal cerrada.",
+      "en": "For a sense of scale, move toward the edge of the forecourt. A slightly angled view shows the building’s length better than a tight front-on shot.",
+      "zh": "想拍出体量，可退到前广场边缘。稍带侧角的画面比正面近拍更容易表现建筑长度。"
+    },
+    "question": {
+      "es": "¿Hay visitas guiadas en otros idiomas?",
+      "en": "Are guided visits available in other languages?",
+      "zh": "有其他语言的导览吗？"
+    },
+    "answer": {
+      "es": "El museo ofrece guías gratuitos en varios idiomas. Pregunta por el idioma que necesitas al llegar, antes de comenzar el recorrido por las salas.",
+      "en": "The museum offers free guiding in several languages. Ask for your preferred language on arrival before starting through the galleries.",
+      "zh": "博物馆提供多语种免费导览。到场后先询问所需语种，再开始走展厅。"
+    }
+  },
+  "museo-de-historia-y-geografia": {
+    "mapName": "Museo Nacional de Historia y Geografía, Plaza de la Cultura",
+    "focus": {
+      "es": "El recorrido abarca desde la época precolombina hasta la República. Elige primero un periodo y usa las salas siguientes para situarlo en una secuencia histórica.",
+      "en": "The galleries span the pre-Columbian era through the Dominican Republic. Pick one period first and use the following rooms to place it in historical sequence.",
+      "zh": "展览覆盖前哥伦布时期到共和国历史。先挑一个想了解的时期，再顺着后续展厅把它放进时间线。"
+    },
+    "walk": {
+      "es": "Desde la estación Casandra Damirón, entra a la Plaza de la Cultura y sigue las señales del Museo Nacional de Historia y Geografía. Si vas en taxi, indica el nombre completo para llegar al recinto correcto.",
+      "en": "From Casandra Damirón station, enter Plaza de la Cultura and follow the signs for the National Museum of History and Geography. If taking a taxi, give the full museum name to reach the right building.",
+      "zh": "从卡桑德拉·达米龙站进入文化广场，沿标牌找国家历史与地理博物馆。打车时说出全名，避免下错馆。"
+    },
+    "photo": {
+      "es": "Antes de entrar, toma una foto de la señal del museo y el frente del edificio desde el área peatonal de la plaza.",
+      "en": "Before going in, photograph the museum sign and frontage from the pedestrian area of the plaza.",
+      "zh": "入馆前可在广场步行区取景，把博物馆标牌与建筑正面一同拍进去。"
+    },
+    "question": {
+      "es": "¿Qué tarifa se aplica a los niños y estudiantes?",
+      "en": "What are the child and student prices?",
+      "zh": "儿童和学生票怎么收？"
+    },
+    "answer": {
+      "es": "La tarifa publicada es RD$20 para niños y estudiantes de colegios o universidades, y RD$10 para alumnos de escuelas públicas.",
+      "en": "The published rate is RD$20 for children and private-school or university students, and RD$10 for public-school students.",
+      "zh": "公布的票价为儿童、私立学校及大学学生 RD$20，公立学校学生 RD$10。"
+    }
+  },
 };

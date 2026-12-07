@@ -6,6 +6,18 @@ type Rating = {
 };
 
 export const nearbyRatings: Record<string, Rating | undefined> = {
+  'museo-de-las-casas-reales': {
+    score: 4.4,
+    count: 471,
+    url: 'https://www.tripadvisor.com/Attraction_Review-g147289-d149564-Reviews-Museo_De_Las_Casas_Reales-Santo_Domingo_Santo_Domingo_Province_Dominican_Republic.html',
+    readOn: '2026-12-07',
+  },
+  'faro-a-colon': {
+    score: 3.7,
+    count: 749,
+    url: 'https://www.tripadvisor.com/Attraction_Review-g147289-d149156-Reviews-Columbus_Lighthouse_Faro_A_Colon-Santo_Domingo_Santo_Domingo_Province_Dominican_Re.html',
+    readOn: '2026-12-07',
+  },
   'atarazanas-reales': {
     score: 4.8,
     count: 9,
