@@ -10,6 +10,7 @@ import { nearbyConnections } from '@/data/nearby-connections';
 import { nearbyCopy } from '@/data/nearby-copy';
 import { nearbyRatings } from '@/data/nearby-ratings';
 import { visitDetails } from '@/data/nearby-visit';
+import { managementLabels, nearbyManagement } from '@/data/nearby-management';
 import { admissions, plans, practicalCopy } from '@/data/nearby-practical';
 import { editorialCopy, editorialDetails } from '@/data/nearby-editorial';
 import NearbyLayout, { nearbyCardStyle, nearbyHeading, nearbyLink, nearbyLinkStyle } from '@/components/NearbyLayout';
@@ -51,6 +52,7 @@ export default async function NearbyDetail({ params }: Props) {
   const visitor = visitorCopy[locale];
   const area = copy.areas[place.area as keyof typeof copy.areas];
   const visit = visitDetails[slug];
+  const management = nearbyManagement[slug];
   const rating = nearbyRatings[slug];
   const ratingLocale = locale === 'es' ? 'es-DO' : locale;
   const formatRating = new Intl.NumberFormat(ratingLocale);
@@ -154,15 +156,12 @@ export default async function NearbyDetail({ params }: Props) {
           <a href="#visitor-reviews" className={nearbyLink} style={nearbyLinkStyle}>{ratingScore ? `Tripadvisor · ${ratingScore}` : copy.reviews}</a>
         </div>
       </div>
-      <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
-        <h2 className={nearbyHeading}>{editorial.park}</h2>
-        <p className="leading-relaxed mb-2">{editorial.parkText}</p>
-        <p className="leading-relaxed mb-2">{editorial.parkHistory}</p>
-        <div className="flex flex-wrap gap-x-4 gap-y-2">
-          <a href="https://adn.gob.do/3442-2/" className={nearbyLink} style={nearbyLinkStyle}>{editorial.parkOffice}</a>
-          <a href="tel:+18094826135" className={nearbyLink} style={nearbyLinkStyle}>+1 809-482-6135</a>
-        </div>
-      </section>
+      {management && (
+        <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
+          <h2 className={nearbyHeading}>{managementLabels[management.role][locale]}</h2>
+          <a href={management.source} className={nearbyLink} style={nearbyLinkStyle}>{management.name[locale]}</a>
+        </section>
+      )}
       {place.image && (
         <figure>
           <img src={place.image} alt={name} width={place.width} height={place.height} className="w-full max-h-[32rem] object-cover rounded-xl" />
@@ -201,12 +200,6 @@ export default async function NearbyDetail({ params }: Props) {
       <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
         <h2 className={nearbyHeading}>{editorial.about}</h2>
         <p className="leading-relaxed">{detail.history[locale]}</p>
-        {visit?.operator && (
-          <p className="mt-3">
-            <span className="font-semibold mr-2">{copy.operator}</span>
-            <a href={visit.website} className={nearbyLink} style={nearbyLinkStyle}>{visit.operator[locale]}</a>
-          </p>
-        )}
       </section>
       <section className="rounded-xl p-5 sm:p-7" style={nearbyCardStyle}>
         <h2 className={nearbyHeading}>{copy.basics}</h2>
@@ -227,10 +220,10 @@ export default async function NearbyDetail({ params }: Props) {
               <dd><a href={`tel:${admission.phone.replace(/[ -]/g, '')}`} className={nearbyLink} style={nearbyLinkStyle}>{admission.phone}</a></dd>
             </div>
           )}
-          {visit && (
+          {visit && visit.website !== management?.source && (
             <div>
-              <dt className="font-semibold">{visit.operator ? copy.operator : copy.official}</dt>
-              <dd><a href={visit.website} className={nearbyLink} style={nearbyLinkStyle}>{visit.operator?.[locale] ?? copy.official}</a></dd>
+              <dt className="font-semibold">{copy.official}</dt>
+              <dd><a href={visit.website} className={nearbyLink} style={nearbyLinkStyle}>{copy.official}</a></dd>
             </div>
           )}
         </dl>
