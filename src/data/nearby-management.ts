@@ -26,6 +26,11 @@ export const managementLabels = {
     "en": "Owner",
     "es": "Propiedad"
   },
+  "restoration": {
+    "zh": "2025 年外立面修缮项目",
+    "en": "2025 façade restoration project",
+    "es": "Proyecto de restauración de fachada de 2025"
+  },
   "permits": {
     "zh": "场地使用许可机构",
     "en": "Venue-use permits",
@@ -275,7 +280,15 @@ export const nearbyManagement: Partial<Record<string, Management | null>> = {
     },
     "source": "https://www.dominicos.org/noticia/inicio-prenoviciado-republica-dominicana-2026/"
   },
-  "iglesia-de-las-mercedes": null,
+  "iglesia-de-las-mercedes": {
+    "role": "church",
+    "name": {
+      "zh": "天主教圣多明各总教区",
+      "en": "Roman Catholic Archdiocese of Santo Domingo",
+      "es": "Arquidiócesis de Santo Domingo"
+    },
+    "source": "https://arquidiocesisd.org/solemnidad-de-nuestra-senora-de-las-mercedes-patrona-de-republica-dominicana-diario-catolico-2/"
+  },
   "casa-de-tostado": {
     "role": "management",
     "name": {
@@ -537,9 +550,33 @@ export const nearbyManagement: Partial<Record<string, Management | null>> = {
     },
     "source": "https://institutoduartiano.gob.do/quienes-somos/dependencias/museo-juan-pablo-duarte/"
   },
-  "iglesia-santa-clara": null,
-  "capilla-los-remedios": null,
-  "iglesia-san-lazaro": null,
+  "iglesia-santa-clara": {
+    "role": "management",
+    "name": {
+      "zh": "圣克拉拉学校（桑查枢机仁爱修女会）",
+      "en": "Santa Clara School (Sisters of Charity of Cardinal Sancha)",
+      "es": "Colegio Santa Clara (Hermanas de la Caridad del Cardenal Sancha)"
+    },
+    "source": "https://ccsanchasd.edu.do/portal/directorio-de-centros-sanchinos-republica-dominicana/"
+  },
+  "capilla-los-remedios": {
+    "role": "restoration",
+    "name": {
+      "zh": "多米尼加共和国旅游部",
+      "en": "Ministry of Tourism of the Dominican Republic",
+      "es": "Ministerio de Turismo de la República Dominicana"
+    },
+    "source": "https://ceiztur.gob.do/categoria/noticias/turismo-inaugura-la-restauracion-de-15-fachadas-patrimoniales-en-la-ciudad-colonial"
+  },
+  "iglesia-san-lazaro": {
+    "role": "restoration",
+    "name": {
+      "zh": "多米尼加共和国旅游部",
+      "en": "Ministry of Tourism of the Dominican Republic",
+      "es": "Ministerio de Turismo de la República Dominicana"
+    },
+    "source": "https://ceiztur.gob.do/categoria/noticias/turismo-inaugura-la-restauracion-de-15-fachadas-patrimoniales-en-la-ciudad-colonial"
+  },
   "santuario-altagracia": {
     "role": "church",
     "name": {
