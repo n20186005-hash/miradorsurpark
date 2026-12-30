@@ -11,6 +11,7 @@
     "check:i18n": "node scripts/check-i18n.mjs"
   },
   "dependencies": {
+    "@swc/helpers": "0.5.24",
     "next": "15.5.31",
     "next-intl": "4.9.2",
     "react": "^19.0.0",
