@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { mapPath } from '@/data/travel-map-path';
 import { nearbyAlternates, nearbyPlaces } from '@/data/nearby';
 
 export const dynamic = 'force-static';
@@ -33,6 +34,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const { canonical, languages } = nearbyAlternates(locale, slug);
       sitemap.push({ url: canonical, alternates: { languages } });
     }
+  }
+
+  const mapLanguages = Object.fromEntries(locales.map((locale) => [
+    locale === 'es' ? 'es-DO' : locale, `${baseUrl}/${locale}${mapPath}`,
+  ]));
+  mapLanguages['x-default'] = `${baseUrl}/es${mapPath}`;
+  for (const locale of locales) {
+    sitemap.push({ url: `${baseUrl}/${locale}${mapPath}`, alternates: { languages: mapLanguages } });
   }
 
   return sitemap;

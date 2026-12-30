@@ -23,6 +23,33 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  // Keep these pages out of the shared offline home cache.
+  const route = /^\/(es|en|zh)\/(?:travel-map|privacy-policy|terms-of-service)(?:\/|\.html|\/index\.html)?$/.exec(url.pathname);
+  if (route) {
+    const locale = route[1];
+    const messages = {
+      es: 'Sin conexión. Vuelve a conectarte e inténtalo de nuevo.',
+      en: 'You’re offline. Reconnect and try again.',
+      zh: '当前离线。请重新连接网络后再试。',
+    };
+    const message = messages[locale];
+    event.respondWith(
+      fetch(request, { cache: 'no-store' }).catch(() => new Response(
+        `<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>${message}</title></head><body><main><h1>${message}</h1></main></body></html>`,
+        {
+          status: 503,
+          headers: {
+            'Content-Type': 'text/html; charset=utf-8',
+            'Content-Language': locale,
+            'Cache-Control': 'no-store',
+            'X-Robots-Tag': 'noindex',
+          },
+        }
+      ))
+    );
+    return;
+  }
+
   // Network-first for navigation requests so visitors always get fresh content.
   if (request.mode === 'navigate') {
     event.respondWith(
